@@ -21,8 +21,5 @@ The game’s 9 November 2026 public release added main-story content and illustr
 
 The game was released publicly on 4 September 2026. See [Sleth’s official Public 14.6 announcement](https://sleths.itch.io/demons-within/devlog/1652147/demons-within-update-15-out-on-patreon-and-update-14-out-for-the-public-too).
 
-The guide launched and received the following updates.
-
-- **20 September 2026.** The Chinese and English guides first went live on [GitHub Pages](https://github.com/yangtaomijian/demons-within-fvn-guide/actions/runs/35519393617), covering main-story choices, Wheel inputs, CGs, the Memory Codex and Sprite Viewer.
-- **23 September 2026.** A [site search update](https://github.com/yangtaomijian/demons-within-fvn-guide/actions/runs/35813525032) improved results for scene names, checklist entries and common aliases.
-- **25 September 2026.** The site moved to its current custom domain. See the [domain migration deployment](https://github.com/yangtaomijian/demons-within-fvn-guide/actions/runs/36154332548).
+- **20 September 2026.** The Chinese and English guides first went live, covering main-story choices, Wheel inputs, CGs, the Memory Codex and Sprite Viewer.
+- **23 September 2026.** Site search improved results for scene names, checklist entries and common aliases.

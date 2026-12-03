@@ -21,8 +21,5 @@ search: false
 
 游戏于 2026 年 9 月 4 日公开。详见 [Sleth 的 Public 14.6 官方公告](https://sleths.itch.io/demons-within/devlog/1652147/demons-within-update-15-out-on-patreon-and-update-14-out-for-the-public-too)。
 
-本站首版与后续更新如下。
-
-- **2026 年 9 月 20 日**，中英文攻略在 [GitHub Pages](https://github.com/yangtaomijian/demons-within-fvn-guide/actions/runs/35519393617) 首次上线，覆盖主线选择、圆盘操作、CG 与辞书及立绘查漏。
-- **2026 年 9 月 23 日**，[站内搜索更新](https://github.com/yangtaomijian/demons-within-fvn-guide/actions/runs/35813525032)部署，改进按场景、条目和常用别名查找的结果。
-- **2026 年 9 月 25 日**，本站切换至当前自定义域名。见[域名切换部署](https://github.com/yangtaomijian/demons-within-fvn-guide/actions/runs/36154332548)。
+- **2026 年 9 月 20 日**，中英文攻略首次上线，覆盖主线选择、圆盘操作、CG 与辞书及立绘查漏。
+- **2026 年 9 月 23 日**，站内搜索改进了按场景名、收集条目和常用别名查找的结果。
