@@ -1,0 +1,243 @@
+/* Demons Within · Reading surfaces. Keep the footer and service controls on their own tokens. */
+body.nav-fixed:not(.dw-home) {
+  --dw-read-roman: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "STSong", serif;
+  --dw-read-sans: -apple-system, "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --dw-read-fixed: "SFMono-Regular", Menlo, Consolas, monospace;
+  --dw-read-narrow: "Avenir Next Condensed", "Arial Narrow", var(--dw-read-sans);
+  --dw-read-paper: #f9f8f6;
+  --dw-read-ink: #2d2a27;
+  --dw-read-ink2: #57544e;
+  --dw-read-deep: #201f1c;
+  --dw-read-fine: #d1cfc7;
+  --dw-read-rule: #8e8c84;
+  --dw-read-wash: #f1f0ea;
+  --dw-read-mark: #725274;
+  --dw-read-link: #614766;
+  background: var(--dw-read-paper) !important;
+  color: var(--dw-read-ink) !important;
+}
+body.nav-fixed:not(.dw-home).quarto-dark {
+  --dw-read-paper: #1c1b1d;
+  --dw-read-ink: #e4e2dc;
+  --dw-read-deep: #f7f5ec;
+  --dw-read-ink2: #bdbab0;
+  --dw-read-fine: #43433f;
+  --dw-read-rule: #87877f;
+  --dw-read-wash: #242422;
+  --dw-read-mark: #d9bbd9;
+  --dw-read-link: #dcc9de;
+}
+body.nav-fixed:not(.dw-home) :is(#quarto-header, #quarto-sidebar, #quarto-margin-sidebar, #dw-page-toc-panel, #quarto-document-content) {
+  --dw-bg: var(--dw-read-paper);
+  --dw-heading: var(--dw-read-deep);
+  --dw-text: var(--dw-read-ink);
+  --dw-link: var(--dw-read-link);
+  --dw-border: var(--dw-read-fine);
+  --dw-accent: var(--dw-read-link);
+}
+body.nav-fixed:not(.dw-home) :is(#quarto-header .navbar, #quarto-sidebar, #quarto-margin-sidebar, #dw-page-toc-panel) {
+  background: var(--dw-read-paper) !important;
+  border-color: var(--dw-read-fine) !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-header .navbar :is(.navbar-brand, .navbar-title, .nav-link.active) { color: var(--dw-read-deep) !important; }
+body.nav-fixed:not(.dw-home) :is(#quarto-sidebar, #quarto-margin-sidebar, #dw-page-toc-panel) #TOC a.active {
+  color: var(--dw-read-deep) !important;
+  border-left-color: var(--dw-read-mark) !important;
+  background: transparent !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* Article headings, links and tables. */
+body.nav-fixed:not(.dw-home) #quarto-document-content { color: var(--dw-read-ink); }
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(h1, h2, h3, h4) {
+  color: var(--dw-read-deep) !important;
+  text-shadow: none !important;
+  letter-spacing: .01em;
+  line-height: 1.38;
+  text-wrap: pretty;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content h1 { font: 600 clamp(1.74rem, 3.7vw, 2.45rem)/1.27 var(--dw-read-roman) !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(p, li, td) > a[href]:not([class*=btn], [class*=stage], .anchorjs-link) {
+  color: var(--dw-read-link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(.subtitle, .description, figcaption) { color: var(--dw-read-ink2) !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2 {
+  font-size: 1.44rem !important;
+  border-top: 1px solid var(--dw-read-rule) !important;
+  position: relative;
+  background: none !important;
+  border: none !important;
+  padding: .55em 0 !important;
+  margin: 1.75em 0 .58em !important;
+  display: flex;
+  align-items: center;
+  gap: .58em;
+  font: 500 clamp(1.45rem, 2.65vw, 1.83rem)/1.34 var(--dw-read-roman) !important;
+  letter-spacing: .006em;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2::before, body.nav-fixed:not(.dw-home) #quarto-document-content .level3 > h3::before {
+  content: none !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .level3 > h3 {
+  font-size: 1.15rem !important;
+  font-weight: 670;
+  margin: 1.36em 0 .5em !important;
+  padding: 0 !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(.level2, .level3) > p { line-height: 1.78; margin-bottom: .86em; }
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(.callout-note, .callout-header) {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  border-color: var(--dw-read-rule) !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content table.table {
+  --bs-table-bg: transparent;
+  --bs-table-striped-bg: transparent;
+  --bs-table-color: var(--dw-read-ink);
+  font-variant-numeric: tabular-nums;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content table.table :is(th, td) {
+  color: var(--dw-read-ink) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-color: var(--dw-read-fine) !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content table.table th {
+  background: var(--dw-read-wash) !important;
+  font-weight: 640 !important;
+  color: var(--dw-read-deep) !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content table.table tbody tr:hover td { background: var(--dw-read-wash) !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content a:focus-visible, body.nav-fixed:not(.dw-home) #quarto-document-content summary:focus-visible {
+  outline: 2px solid var(--dw-read-link);
+  outline-offset: 4px;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2, body.nav-fixed:not(.dw-home) #quarto-document-content .level3 > h3 {
+  font-kerning: normal;
+  text-wrap: pretty;
+  scroll-margin-top: 8rem;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(h2, h3) > .anchorjs-link {
+  position: absolute !important;
+  right: 0 !important;
+  top: .3em;
+  float: none !important;
+  margin: 0 !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(h2, h3).anchored { position: relative; padding-right: 1.05rem !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(td, th) { font-variant-numeric: tabular-nums; }
+body.nav-fixed:not(.dw-home) #quarto-document-content :is(summary, a, button):focus-visible { outline-offset: 3px; }
+body.nav-fixed:not(.dw-home) #quarto-document-content .reading-label {
+  display: inline-block !important;
+  user-select: none;
+  font-variant-numeric: tabular-nums;
+  text-indent: 0;
+}
+
+/* The day-off decision and the chapter rings. */
+body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2:after {
+  content: "";
+  height: 1px;
+  flex: 1 1 auto;
+  min-width: 1.3rem;
+  background: linear-gradient(90deg, var(--dw-read-rule), transparent);
+  margin-left: .24em;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .chapter-ring {
+  font: 500 .94rem var(--dw-read-roman);
+  position: relative;
+  min-width: 2.16rem;
+  height: 2.16rem;
+  line-height: 2.12rem;
+  text-align: center;
+  margin: 0;
+  color: var(--dw-read-mark);
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .chapter-ring:before, body.nav-fixed:not(.dw-home) #quarto-document-content .chapter-ring:after {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border: 1px solid var(--dw-read-mark);
+  border-top-color: transparent;
+  border-right-color: transparent;
+  border-radius: 50%;
+  transform: rotate(15deg);
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .chapter-ring:after {
+  inset: -3px;
+  border: 1px solid var(--dw-read-rule);
+  border-bottom-color: transparent;
+  border-left-color: transparent;
+  transform: rotate(-17deg);
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > p { line-height: 1.86; }
+body.nav-fixed:not(.dw-home) #quarto-document-content p.save-point {
+  padding-left: 1em;
+  position: relative;
+  border-left: 1px solid var(--dw-read-mark);
+  margin: 1em 0 1.05em !important;
+  font-weight: 510;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content p.save-point:before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  position: absolute;
+  background: var(--dw-read-paper);
+  border: 1px solid var(--dw-read-mark);
+  border-radius: 50%;
+  left: -4px;
+  top: .68em;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table th {
+  background: none !important;
+  text-align: left;
+  color: var(--dw-read-ink2) !important;
+  font-size: .92em;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table { table-layout: auto !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table col:first-child { width: 31% !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table col+col { width: 69% !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table td:first-child { font: 600 1.04em/1.55 var(--dw-read-roman); }
+body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table td { padding-block: .66em; }
+body.nav-fixed:not(.dw-home) #quarto-document-content .callout {
+  border: 1px solid var(--dw-read-fine) !important;
+  border-left-width: 1px !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .callout-header { color: var(--dw-read-ink2) !important; }
+@media (max-width: 540px) {
+  body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table col:first-child { width: 35% !important; }
+  body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table col+col { width: 65% !important; }
+  body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table td:first-child { font-size: .93em; }
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2 {
+  align-items: center;
+  font-weight: 550 !important;
+  letter-spacing: .008em;
+  gap: .85em;
+  padding: .46em 0 !important;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2 .chapter-ring {
+  flex-shrink: 0;
+  min-width: 2.2em;
+  height: 2.2em;
+  line-height: 2.2em;
+  letter-spacing: .04em;
+  position: relative;
+  font-size: .85rem;
+  font-style: normal;
+}
+body.nav-fixed:not(.dw-home) #quarto-document-content .chapter-ring:before { inset: 1px; transform: rotate(-13deg); }
+body.nav-fixed:not(.dw-home) #quarto-document-content .chapter-ring:after { inset: -3px; transform: rotate(-12deg); }
+body.nav-fixed:not(.dw-home) #quarto-document-content p.save-point { padding-left: .96em; margin: .95em 0 !important; }
+body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table td { padding-block: .58em; }
+@media (max-width: 540px) {
+  body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2 { font-size: 1.28rem !important; gap: .74em; }
+  body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2:after { min-width: 0; margin: 0; }
+  body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > p { line-height: 1.77; }
+}

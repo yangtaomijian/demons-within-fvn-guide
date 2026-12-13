@@ -1,0 +1,15 @@
+<script>
+(() => {
+  const main = document.getElementById("quarto-document-content");
+  if (!main || document.body.classList.contains("dw-home")) return;
+  main.querySelectorAll("section.level2 > h2").forEach((heading, index) => {
+    const ring = document.createElement("span");
+    ring.className = "reading-label chapter-ring";
+    ring.setAttribute("aria-hidden", "true");
+    ring.textContent = String(index + 1).padStart(2, "0");
+    heading.prepend(ring);
+  });
+  // The save instruction immediately precedes the invitation comparison.
+  main.querySelector("section.level2#day-off > p:has(+ table)")?.classList.add("save-point");
+})();
+</script>

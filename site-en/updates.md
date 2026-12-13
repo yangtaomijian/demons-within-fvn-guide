@@ -7,6 +7,13 @@ search: false
 
 This page records additions and corrections to the guide. Game release dates and guide update dates are listed separately.
 
+## Guide layout {#guide-layout}
+
+**Guide updated on 14 December 2026.**
+
+- Revised line spacing and clearer headings make longer walkthroughs easier to read. Circled section numbers help you find your place when you come back.
+- In [A Day Off with Edwin or Ludwig](guide/choices.qmd#day-off), the recommended save point now stands out just above the table showing what to do at each Wheel.
+
 ## Public 15.0 · Guide update {#public-15}
 
 **Guide updated on 10 November 2026.**
