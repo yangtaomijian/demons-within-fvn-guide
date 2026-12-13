@@ -7,7 +7,7 @@ const vm = require('node:vm');
 const { chromium, webkit } = require('playwright');
 const base = process.env.GUIDE_BASE_URL;
 assert(base && ['localhost', '127.0.0.1', '[::1]'].includes(new URL(base).hostname));
-const prefix = 'dw', current = 'Public 14.6', historical = 'Public 14.5';
+const prefix = 'dw', current = 'Public 15.0', historical = 'Public 14.6';
 const id = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 const sel = name => `.${prefix}-discussion-${name}`;
 async function remoteChecks() {

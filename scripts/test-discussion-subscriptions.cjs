@@ -5,7 +5,7 @@ const {chromium,webkit}=require('playwright');
 const assets=n=>fs.readFileSync(path.join(__dirname,'../assets',n),'utf8');
 const script=n=>assets(`dw-discussion-${n}.html`).match(/<script>([\s\S]*?)<\/script>/)[1];
 const id=n=>`00000000-0000-4000-8000-${String(n).padStart(12,'0')}`;
-const current='Public 14.6',historical='Public 14.5',email='reader@example.invalid';
+const current='Public 15.0',historical='Public 14.6',email='reader@example.invalid';
 const opt='.dw-discussion-subscription-optin',mail='.dw-discussion-subscription-email',panel='.dw-discussion-subscription-panel',status='.dw-discussion-subscription-status',request='.dw-discussion-subscription-request',check='.dw-discussion-subscription-check',correction='.dw-discussion-subscription-correction',body='#dw-discussion-new-body';
 const evidence=process.env.DISCUSSION_EVIDENCE_DIR||'/tmp';
 const states=['not_requested','verification_pending','verification_failed','verification_unknown','active','cancelled','expired'];

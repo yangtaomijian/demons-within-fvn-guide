@@ -123,7 +123,12 @@ async function auditCalls(p, label) {
           await p.keyboard.press('ArrowDown'); await p.waitForTimeout(100); await frames(p);
           visible(await metric(p), label + ': reading key resumes follow');
           // Collapsed panels do not follow; explicit expansion resumes it.
-          await p.locator('.' + id + '-panel-toggle' + (id === 'pw' ? '-right' : '')).click(); await frames(p);
+          const collapse = p.locator('.' + id + '-panel-toggle' + (id === 'pw' ? '-right' : ''));
+          assert(await collapse.evaluate(button => {
+            const r = button.getBoundingClientRect();
+            return button.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2));
+          }), label + ': scrolling branch cannot intercept the toolbar');
+          await collapse.click(); await frames(p);
           const collapsed = await metric(p); assert(collapsed.hidden, label + ': collapse state');
           const opener = p.locator(id === 'pw' ? '.pw-edge-toggle-right' : '.dw-edge-right');
           assert.equal(await opener.getAttribute('aria-expanded'), 'false', label + ': collapsed aria');

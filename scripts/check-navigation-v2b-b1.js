@@ -138,18 +138,40 @@ async (page) => {
   const desktopDayOff = await checkLanding('Desktop day-off native', 'day-off');
   if (desktopDayOff.scrollCalls > 1) fail('Desktop heading was corrected more than once', desktopDayOff);
   results.push('desktop day-off uses native history with at most one layout correction');
-  await go('en/collectibles/memorium.html', 390, 844);
-  const dayOffLink = page.locator('main.content a[href$="#day-off"]').first();
-  if (!((await dayOffLink.getAttribute('href')) || '').endsWith('#day-off'))
-    fail('Cross-page source lost hash', await dayOffLink.getAttribute('href'));
-  await dayOffLink.click();
-  await checkInitialStructural('Memory to day-off', 'day-off');
-  await page.goBack();
-  if (!page.url().endsWith('/en/collectibles/memorium.html')) fail('Cross-page Back', page.url());
-  await page.goForward();
-  await page.locator('.dw-map-enhanced').waitFor({state:'attached'});
-  await checkLanding('Cross-page Forward', 'day-off');
-  results.push('cross-page Memory to day-off, Back/Forward');
+  for (const prefix of ['', 'en/']) for (const width of [390, 1440]) {
+    const source = prefix + 'collectibles/memorium.html';
+    await go(source, width, 844);
+    const dayOffLink = page.locator('main.content a[href$="#day-off"]').first();
+    if (!((await dayOffLink.getAttribute('href')) || '').endsWith('#day-off'))
+      fail('Cross-page source lost hash', await dayOffLink.getAttribute('href'));
+    await dayOffLink.click();
+    await checkInitialStructural('Memory to day-off', 'day-off');
+    const roundTrip = async () => {
+      await page.goBack();
+      if (!page.url().endsWith('/' + source)) fail('Cross-page Back', page.url());
+      await page.goForward();
+      await page.locator('.dw-map-enhanced').waitFor({state:'attached'});
+    };
+    await roundTrip();
+    await checkInitialStructural('Cross-page Forward structure', 'day-off');
+    await checkLanding('Cross-page Forward', 'day-off');
+    results.push('cross-page Memory to day-off, Back/Forward ' + source + ' ' + width);
+    // Repeat after reading beyond the heading. Do not jump back to it.
+    await page.mouse.move(width / 2, 480);
+    await page.mouse.wheel(0, 490);
+    await page.waitForFunction(() => document.getElementById('day-off').getBoundingClientRect().top < 0);
+    await page.waitForTimeout(220);
+    const left = await page.evaluate(() => scrollY);
+    await roundTrip();
+    for (const ms of [80, 220]) {
+      await page.waitForTimeout(ms);
+      const data = await state();
+      const now = await page.evaluate(() => scrollY);
+      if (data.hash !== '#day-off' || !data.nativeHistory || !(data.top < 0) ||
+          Math.abs(now - left) > 2) fail('Forward lost reading position', {source,width,left,now,data});
+    }
+    results.push('forward at reading position ' + source + ' ' + width);
+  }
 
   for (const [path, width, keyboard] of [
     ['guide/choices.html', 1440, false],
@@ -253,6 +275,7 @@ async (page) => {
     ['guide/choices.html', 'Resnick', 'mem-resnick'],
     ['en/guide/choices.html', 'Ludwig: Sloth form', 'sprite-ludwig-sloth-form'],
     ['guide/choices.html', '破晓竞技赛', 'mem-dawn-tournament'],
+    ['en/guide/choices.html', 'Dawn Tournament', 'mem-dawn-tournament'],
     ['en/guide/choices.html', 'Gluttony Edwin', 'sprite-edwin-gluttony']
   ]) {
     await go(path, 1440);
@@ -260,7 +283,12 @@ async (page) => {
     await page.locator('.aa-Input').fill(query);
     const link = page.locator(`.search-result-link[href*="#${hash}"]`).first();
     await link.waitFor();
+    const target = new URL(await link.getAttribute('href'), page.url());
+    const arrival = page.waitForURL(u => u.pathname === target.pathname && u.hash === '#' + hash, {waitUntil:'load'});
     await link.click();
+    await arrival;
+    // The map and the Memory detail are attached after the document changes.
+    await page.locator(hash === 'warehouse' ? '.dw-map-enhanced' : '.dw-memory-enhanced').waitFor({state:'attached'});
     await page.waitForTimeout(120);
     data = await checkLanding(`Search ${hash}`, hash);
     if (hash === 'mem-resnick' && data.slot !== '#mem-resnick') fail('Search Memory state', data);
@@ -269,6 +297,8 @@ async (page) => {
     await page.goBack();
     if (!page.url().endsWith(path)) fail('Search Back destination', page.url());
     await page.goForward();
+    await page.waitForURL(u => u.pathname === target.pathname && u.hash === '#' + hash);
+    await page.locator('#' + hash).waitFor({state:'attached'});
     await checkLanding(`Search Forward ${hash}`, hash);
     results.push(`Search ${hash}, Back/Forward`);
   }

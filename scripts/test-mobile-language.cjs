@@ -23,10 +23,19 @@ async function run(name,type,options){
   for(const width of [320,360,390,768,991,992,1100,1440]){
    await p.setViewportSize({width,height:874});
    await p.waitForFunction(({prefix,narrow})=>!!document.querySelector(`.${prefix}-nav-language .${prefix}-language-switch`)===narrow,{prefix,narrow:width<992});
-   const s=await p.evaluate(prefix=>{
+   const s=await p.evaluate(async prefix=>{
     const link=document.querySelector(`.${prefix}-language-switch`),title=document.querySelector(`.${prefix}-masthead-name`),tools=document.querySelector('.quarto-navbar-tools');
     const controls=[...tools.querySelectorAll(`.quarto-color-scheme-toggle,.${prefix}-theme-auto,.${prefix}-search-launcher`)];
-    return{count:document.querySelectorAll(`.${prefix}-language-switch`).length,identity:link.dataset.identityProbe,href:link.href,
+    // A fractional Headroom translation can turn a 44px DOMRect into
+    // 43.999969px in WebKit. Check the layout immediately, then measure
+    // the unrounded visual target once the header has finished translating.
+    const layout=controls.map(c=>[parseFloat(getComputedStyle(c).width),parseFloat(getComputedStyle(c).height)]);
+    if (innerWidth<992) {
+     const header=document.getElementById('quarto-header');
+     const moving=header.getAnimations().filter(a=>a.transitionProperty==='transform');
+     await Promise.allSettled(moving.map(a=>a.finished));
+    }
+    return{layout,count:document.querySelectorAll(`.${prefix}-language-switch`).length,identity:link.dataset.identityProbe,href:link.href,
      titleRight:title.getBoundingClientRect().right,toolsLeft:tools.getBoundingClientRect().left,titleWidth:title.clientWidth,textWidth:title.scrollWidth,
      widths:controls.map(c=>c.getBoundingClientRect().width),heights:controls.map(c=>c.getBoundingClientRect().height),
      overflow:document.documentElement.scrollWidth>innerWidth+1};
@@ -34,6 +43,7 @@ async function run(name,type,options){
    assert.equal(s.count,1,'Single language entry');assert.equal(s.identity,'original','Same DOM link after reparenting');assert.equal(s.href,identity,'Responsive moves keep URL');assert.equal(s.overflow,false,'No page horizontal overflow');
    if(width<992){
     assert(s.titleRight<=s.toolsLeft+1,'Brand and controls must not overlap');assert(s.textWidth<=s.titleWidth+1,'Full game name fits narrow header');
+    assert(s.layout.every(([w,h])=>w>=44&&h>=44),'44px utility layout during resize');
     assert(s.widths.every(w=>w>=44)&&s.heights.every(h=>h>=44),'44px utility targets');assert.equal(s.widths.length,3,'Exactly three header controls');
    }
    checks++;

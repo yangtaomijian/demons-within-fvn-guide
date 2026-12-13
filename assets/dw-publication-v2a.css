@@ -331,6 +331,8 @@ footer.footer .dw-publication-footer > p { margin: 0; }
 @media (min-width: 1100px) {
   body #dw-page-toc-panel #TOC .guide-toc-branch[data-desktop-expanded="true"] { display: block !important; }
   body #dw-page-toc-panel #TOC .guide-toc-branch[data-desktop-expanded="false"] { display: none !important; }
+  /* Keep branch controls inside the scrolling tree, below the sticky toolbar. */
+  body #dw-page-toc-panel #TOC { isolation: isolate; }
   body #dw-page-toc-panel #TOC .guide-toc-branch-item { position: relative; }
   body #dw-page-toc-panel #TOC .guide-toc-branch-item > a.nav-link { padding-right: 1.7rem !important; }
   body #dw-page-toc-panel #TOC .guide-toc-branch-toggle {

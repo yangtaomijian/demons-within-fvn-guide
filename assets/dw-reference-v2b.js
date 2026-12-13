@@ -61,6 +61,17 @@
     update();
   }
 
+  // Match Quarto's Safari repaint path. WebKit can restore the correct
+  // position before layout listeners run, then re-apply the fragment as the
+  // map changes height. Other engines restore after that change.
+  const isHistoryRestore = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+  let restoredY = 0;
+  if (location.hash && navigator.userAgent.includes('Safari') && !navigator.userAgent.includes('Chrome') &&
+      isHistoryRestore) {
+    window.addEventListener('DOMContentLoaded', () => { restoredY = window.scrollY; },
+      {capture:true, once:true});
+  }
+
   function initStoryMap() {
     const map = document.querySelector('.dw-story-map');
     if (!map) return;
@@ -97,17 +108,16 @@
     let initialId = '';
     try { initialId = decodeURIComponent(initialHash.slice(1)); } catch {}
     const initialTarget = document.getElementById(initialId);
-    const isHistoryRestore = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
     const initialHeading = initialTarget?.matches('main.content section[id]') ?
       initialTarget.querySelector(':scope > h1, :scope > h2, :scope > h3, :scope > h4') : null;
     let initialChecked = false;
     let userInteracted = false;
     const markInteraction = () => { userInteracted = true; };
     const inputEvents = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
-    if (initialHeading && !isHistoryRestore) inputEvents.forEach(type =>
+    if (initialHeading && (!isHistoryRestore || restoredY > 0)) inputEvents.forEach(type =>
       addEventListener(type, markInteraction, {passive:true}));
     const checkInitialHeading = () => {
-      if (initialChecked || !initialHeading || isHistoryRestore) return;
+      if (initialChecked || !initialHeading || (isHistoryRestore && !restoredY)) return;
       if (document.readyState !== 'complete') {
         addEventListener('load', checkInitialHeading, {once:true});
         return;
@@ -116,6 +126,11 @@
       requestAnimationFrame(() => requestAnimationFrame(() => {
         inputEvents.forEach(type => removeEventListener(type, markInteraction));
         if (userInteracted || location.hash !== initialHash || !initialTarget.isConnected) return;
+        if (isHistoryRestore) {
+          if (Math.abs(window.scrollY - restoredY) > 1)
+            window.scrollTo({top: restoredY, behavior:'instant'});
+          return;
+        }
         const top = initialTarget.getBoundingClientRect().top;
         const clearance = parseFloat(getComputedStyle(initialTarget).scrollMarginTop) || 0;
         const usefulBottom = Math.max(clearance + 160, innerHeight * .45);
@@ -252,10 +267,11 @@
     let savedParent = null;
     let savedNext = null;
     let viewerClosing = false;
-    function openViewer() {
+    function openViewer(event) {
       const svg = scroller.querySelector('svg');
       if (!svg || dialog.open) return;
-      opener = document.activeElement;
+      // A pointer click need not focus the button in WebKit.
+      opener = event.currentTarget;
       savedParent = svg.parentNode;
       savedNext = svg.nextSibling;
       inlineSvg = svg;
@@ -343,6 +359,10 @@
         event.stopImmediatePropagation();
         suppressClick = false;
       }, true);
+      // Native link dragging can take the release away from a map pan.
+      surface.addEventListener('dragstart', event => {
+        if (gesture?.kind === 'pan' && event.target.closest?.('svg a')) event.preventDefault();
+      });
       surface.addEventListener('pointerdown', event => {
         if (event.pointerType === 'mouse' && event.button !== 0) return;
         if (pointers.has(event.pointerId) || pointers.size >= 2) return;
@@ -607,7 +627,8 @@
         const link = event.target.closest('a');
         if (!link?.hash.startsWith('#mem-') || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
-        selectRecord(link.hash.slice(1), true);
+        // This in-place selection keeps the next Tab at the chosen slot.
+        if (selectRecord(link.hash.slice(1), true)) link.focus({preventScroll:true});
       }));
     });
 

@@ -70,6 +70,16 @@ async (page) => {
     if (!await stage.evaluate(node=>node===document.activeElement)) throw Error('Viewer map did not receive focus');
     const sb=await stage.boundingBox(); const vx=sb.x+sb.width*.5,vy=sb.y+sb.height*.5;
     const viewerInitial=await valid(svg,path+' viewer initial');
+    // Drag on an actual linked node. Native link drag must not steal the release.
+    const nodeBox = await svg.locator('a').first().boundingBox();
+    if (!nodeBox) throw Error('No viewer link box');
+    const x = nodeBox.x + nodeBox.width/2, y = nodeBox.y + nodeBox.height/2;
+    await page.mouse.move(x,y); await page.mouse.down();
+    await page.mouse.move(x+42,y+24,{steps:4}); await page.mouse.up();
+    if (await stage.evaluate(n=>n.classList.contains('dw-map-dragging')) ||
+        !(await page.locator('.dw-map-viewer').evaluate(n=>n.open)) || page.url().includes('#'))
+      throw Error('Viewer linked drag did not end cleanly');
+    await valid(svg,path+' viewer linked drag');
     for (let i=0;i<3;i++) {
       await page.mouse.move(vx,vy); await page.mouse.down(); await page.mouse.move(vx+90,vy+60,{steps:4}); await page.mouse.up();
       await valid(svg,path+' viewer repeated drag');
@@ -123,11 +133,13 @@ async (page) => {
     const svg=inline.locator('svg');
     await page.locator('.dw-map-enhanced').waitFor();
     await valid(svg,path+' 1280 inline');
-    await page.locator('.dw-map-expand').click();
+    const trigger = page.locator('.dw-map-expand');
+    await trigger.focus(); await page.keyboard.press('Enter');
     const stage=page.locator('.dw-map-viewer-stage');
     await valid(stage.locator('svg'),path+' 1280 viewer');
     await page.keyboard.press('Escape');
     if (await page.locator('.dw-map-viewer').evaluate(node=>node.open)) throw Error('Escape did not close viewer');
+    if (!await trigger.evaluate(node=>node===document.activeElement)) throw Error('Escape lost keyboard opener');
     results.push({path,width:1280,inline:'valid',viewer:'valid',escape:'closed'});
   }
   return results;

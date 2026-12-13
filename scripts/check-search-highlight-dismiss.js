@@ -50,7 +50,11 @@ async (page) => {
     await page.locator('.aa-Input').fill(query);
     const result = page.locator('.search-result-link[href*="#warehouse"]').first();
     await result.waitFor();
+    // A full search navigation can return from click before the destination loads.
+    const destinationLoaded = page.waitForURL(u => u.pathname === '/' + path && u.hash === '#warehouse', {waitUntil:'load'});
     await result.click();
+    await destinationLoaded;
+    await page.locator('.dw-map-enhanced').waitFor({state:'attached'});
     await page.waitForTimeout(100);
     const fromSearch = await state(page);
     if (fromSearch.marks < 1 || fromSearch.hash !== '#warehouse' || fromSearch.url.includes('?q='))

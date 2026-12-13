@@ -9,7 +9,7 @@ const prefix = ['pw', 'dw', 'kt'].find(p => fs.existsSync(path.join(root, 'asset
 assert(prefix, 'Run inside a guide site or set GUIDE_ROOT');
 const config = {
   pw: { route: 'guide/route-overview.html', current: 'b0.85', historical: 'b0.7' },
-  dw: { route: 'guide/choices.html', current: 'Public 14.6', historical: 'Public 14.5' },
+  dw: { route: 'guide/choices.html', current: 'Public 15.0', historical: 'Public 14.6' },
   kt: { route: 'guide/redroot.html', current: 'Public v0.57a', historical: 'Public v0.56' },
 }[prefix];
 const id = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
@@ -173,6 +173,14 @@ async function run() {
             } else if (scenario === 'direct-hidden' || scenario === 'direct-hidden-root') {
               await page.waitForFunction(p => document.querySelector(`.${p}-discussion-post-notice`)?.textContent.includes(document.documentElement.lang === 'en' ? 'unavailable' : '不可用'), prefix);
               assert.equal(await find(1).count(), 0); assert.equal(await find(2).count(), 0);
+              // A failed lookup scans a copy without consuming the reader's ordinary page.
+              assert.equal(await page.locator('article[data-comment-id]').count(),0);
+              assert.equal(await empty.count(),0);assert.equal(await more.isVisible(),true);
+              console.log(engine,locale,scenario,'missing, original cursor preserved',await page.evaluate(()=>fixtureReads.map(r=>r.cursor||'-')));
+              for(let n=0;n<2;n++){
+                assert(await more.isVisible()); await more.click(); await settled();
+                assert.equal(await page.locator('article[data-comment-id]').count(),0);
+              }
               assert.equal(await empty.count(), 1); assert.equal(await more.isVisible(), false);
             } else if (scenario.startsWith('persistent') || scenario === 'direct-persistent') {
               if (scenario === 'direct-persistent') {

@@ -23,6 +23,22 @@ def main():
             continue
         text = page.read_text(encoding="utf-8")
         updated = normalize(text)
+        route = page.relative_to(output).as_posix()
+        if route in (
+                "reference/interventions.html", "en/reference/interventions.html",
+                "guide/choices.html", "en/guide/choices.html",
+                "collectibles/memorium.html", "en/collectibles/memorium.html"):
+            # Quarto's Safari scrollbar repaint schedules scrollTo(0, 0) after
+            # initial fragment navigation. Do not discard a linked reading position.
+            safari = "if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1)"
+            # The historical note is a plain anchor. Active Memory slots and
+            # Viewer panels already position themselves when they are revealed.
+            repaint = ("location.hash !== '#mem-dawn-tournament'"
+                       if route.endswith("collectibles/memorium.html") else "!location.hash")
+            guarded = safari.replace("if (", f"if ({repaint} && ")
+            if updated.count(safari) + updated.count(guarded) != 1:
+                raise ValueError(f"{page}: check the generated Safari repaint before normalizing")
+            updated = updated.replace(safari, guarded)
         count = updated.count(f'id="{PANEL_ID}"')
         if count > 1 or ('id="TOC"' in updated and count != 1):
             raise ValueError(f"{page}: expected one custom TOC panel, found {count}")

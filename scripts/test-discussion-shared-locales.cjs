@@ -8,7 +8,7 @@ const source = name => fs.readFileSync(path.join(__dirname, '../assets', `dw-dis
 const id = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 function installFixture() {
   const id = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
-  const version = 'Public 14.6';
+  const version = 'Public 15.0';
   window.sharedReads = []; window.sharedPosts = []; window.sharedSummaryReads = [];
   window.sharedLocked = false; window.sharedFail = false;
   const row = (n, locale) => ({ id: id(n), status: 'published', authorKind: 'guest', displayName: 'Synthetic',
@@ -75,7 +75,7 @@ async function run(name, engine) {
       assert.equal(await page.locator(`#dw-comment-${id(2)} .dw-discussion-fragment`).getAttribute('href'), '/en/guide/choices.html#source-section');
       for (const n of [3, 4]) assert.equal(await page.locator(`#dw-comment-${id(n)} .dw-discussion-fragment`).getAttribute('href'), pagePath + '#source-section');
       const marker = page.locator(`#dw-comment-${id(5)} > .dw-discussion-reply-to`);
-      assert.equal(await marker.getAttribute('href'), pagePath + `#dw-comment-${id(1)}`);
+      assert.equal(await marker.getAttribute('href'), pagePath + `?discussionVersion=Public+15.0#dw-comment-${id(1)}`);
       await marker.click(); await page.waitForFunction(() => document.activeElement?.id === 'dw-comment-00000000-0000-4000-8000-000000000001');
       assert.equal(await page.locator('#dw-discussion-title').innerText(), locale === 'en' ? 'Discussion' : '讨论');
       // Reply to a root originally published in the opposite language.

@@ -7,7 +7,7 @@ const vm = require('node:vm');
 const { chromium, webkit } = require('playwright');
 const base = process.env.GUIDE_BASE_URL;
 assert(base && ['localhost', '127.0.0.1', '[::1]'].includes(new URL(base).hostname));
-const current = 'Public 14.6', historical = 'Public 14.5';
+const current = 'Public 15.0', historical = 'Public 14.6';
 const id = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
 const article = n => `#dw-comment-${id(n)}`;
 const action = n => `${article(n)} > .dw-discussion-actions > .dw-discussion-reply-action`;
@@ -171,7 +171,7 @@ async function run(name, type, options) {
       await page.locator('.dw-discussion-confirm-unpublished').click(); await ready(page); cases++;
 
       await page.locator('.dw-discussion-version-buttons button').filter({ hasText: historical }).click(); await settled(page);
-      const historicMarker = page.locator(`${article(22)} > .dw-discussion-reply-to`); assert((await historicMarker.getAttribute('href')).includes('discussionVersion=Public+14.5'));
+      const historicMarker = page.locator(`${article(22)} > .dw-discussion-reply-to`); assert((await historicMarker.getAttribute('href')).includes('discussionVersion=Public+14.6'));
       await historicMarker.click(); await page.waitForFunction(target => document.activeElement?.id === `dw-comment-${target}`, id(21));
       await openTarget(page, 21, 'Historical reply'); await page.evaluate(() => { window.postMode = 'success'; }); await page.locator('.dw-discussion-submit').click(); await page.waitForFunction(() => document.querySelector('.dw-discussion-composer-host')?.hidden);
       assert.deepEqual(await page.evaluate(() => [window.exactPosts.at(-1).parentCommentId, window.exactPosts.at(-1).replyToCommentId]), [id(20),id(21)]);
