@@ -25,6 +25,7 @@ def main():
         updated = normalize(text)
         route = page.relative_to(output).as_posix()
         if route in (
+                "updates.html", "en/updates.html",
                 "reference/interventions.html", "en/reference/interventions.html",
                 "guide/choices.html", "en/guide/choices.html",
                 "collectibles/memorium.html", "en/collectibles/memorium.html"):

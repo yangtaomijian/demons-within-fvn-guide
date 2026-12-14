@@ -3,18 +3,28 @@ title: "更新记录"
 description: "心魔在焉非官方攻略的主要更新，以及对应游戏 Public 版本的官方说明。"
 toc: false
 search: false
+include-after-body:
+  - assets/update-log.html
 ---
 
 这里记录本站攻略新增或修正的内容。游戏公开日期和攻略更新日期分别标注。
 
-## 攻略站界面更新 {#guide-layout}
+## 界面与排版 {#layout-updates .update-group}
 
-**攻略更新于 2026 年 12 月 14 日。**
+### <time datetime="2026-12-15">2026 年 12 月 15 日</time> {#home-and-codex}
+
+- 在[辞书](collectibles/memorium.md#memorium)里查漏时，窗口够宽就能在左边选格子、右边看解锁条件。换到另一格时，说明仍从右栏顶部开始。
+- [首页](index.md)四个入口的标题换了字体。「快速查找」和下方的文字链接也改用了正文里的紫色。
+- 修正了深色模式下「本页目录」标题背后多出一块底色的问题。
+
+### <time datetime="2026-12-14">2026 年 12 月 14 日</time> {#guide-layout}
 
 - 调整了正文行距和各级标题的排版。各节标题前加上了带圈的序号，方便在长篇攻略里找回刚才读到的地方。
 - [Edwin / Ludwig 的休假日](guide/choices.qmd#day-off)的存档建议在表格上方加了醒目标记，下方可对照两次邀请时本源之轮的操作。
 
-## Public 15.0 · 攻略更新 {#public-15}
+## 版本更新 {#guide-versions .update-group .major-update}
+
+### Public 15.0 · 攻略更新 {#public-15}
 
 **攻略更新于 2026 年 11 月 10 日。**
 
@@ -24,7 +34,7 @@ search: false
 - [CG](collectibles/cg.md)补上新章插画的剧情位置；[辞书与立绘](collectibles/memorium.md)更新版本差异和查漏说明。
 - 站内搜索新增新章和立绘定位，保留原有的场景和旧版条目入口。
 
-## Public 14.6 · 攻略首版 {#public-14-6}
+### Public 14.6 · 攻略首版 {#public-14-6}
 
 游戏于 2026 年 9 月 4 日公开。详见 [Sleth 的 Public 14.6 官方公告](https://sleths.itch.io/demons-within/devlog/1652147/demons-within-update-15-out-on-patreon-and-update-14-out-for-the-public-too)。
 

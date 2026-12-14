@@ -1,4 +1,20 @@
 /* Demons Within · Reading surfaces. Keep the footer and service controls on their own tokens. */
+body.nav-fixed { --dw-read-link: #614766; }
+body.nav-fixed.quarto-dark { --dw-read-link: #dcc9de; }
+
+/* The scene's title, edition and four illustrated entries retain their own colours. */
+/* Deepen the same plum over the forest, where the light backdrop is darker than paper. */
+body.dw-home.quarto-light .dw-home-fast-path { --dw-read-link: #3d2c40; }
+body.dw-home #quarto-document-content :is(.dw-home-fast-path, p, li) a[href]:not(.anchorjs-link, .btn) {
+  --dw-primary: var(--dw-read-link);
+  --dw-accent: var(--dw-read-link);
+  color: var(--dw-read-link);
+  &:is(:hover, :focus-visible) {
+    text-decoration-color: currentColor;
+    text-decoration-thickness: .1em;
+  }
+}
+
 body.nav-fixed:not(.dw-home) {
   --dw-read-roman: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "STSong", serif;
   --dw-read-sans: -apple-system, "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
@@ -12,7 +28,6 @@ body.nav-fixed:not(.dw-home) {
   --dw-read-rule: #8e8c84;
   --dw-read-wash: #f1f0ea;
   --dw-read-mark: #725274;
-  --dw-read-link: #614766;
   background: var(--dw-read-paper) !important;
   color: var(--dw-read-ink) !important;
 }
@@ -25,7 +40,6 @@ body.nav-fixed:not(.dw-home).quarto-dark {
   --dw-read-rule: #87877f;
   --dw-read-wash: #242422;
   --dw-read-mark: #d9bbd9;
-  --dw-read-link: #dcc9de;
 }
 body.nav-fixed:not(.dw-home) :is(#quarto-header, #quarto-sidebar, #quarto-margin-sidebar, #dw-page-toc-panel, #quarto-document-content) {
   --dw-bg: var(--dw-read-paper);
@@ -36,6 +50,7 @@ body.nav-fixed:not(.dw-home) :is(#quarto-header, #quarto-sidebar, #quarto-margin
   --dw-accent: var(--dw-read-link);
 }
 body.nav-fixed:not(.dw-home) :is(#quarto-header .navbar, #quarto-sidebar, #quarto-margin-sidebar, #dw-page-toc-panel) {
+  --dw-panel-surface: var(--dw-read-paper);
   background: var(--dw-read-paper) !important;
   border-color: var(--dw-read-fine) !important;
 }
@@ -240,4 +255,116 @@ body.nav-fixed:not(.dw-home) #quarto-document-content #day-off table td { paddin
   body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2 { font-size: 1.28rem !important; gap: .74em; }
   body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > h2:after { min-width: 0; margin: 0; }
   body.nav-fixed:not(.dw-home) #quarto-document-content .level2 > p { line-height: 1.77; }
+}
+
+/* Shared tabs. The memory grid keeps the game's three columns, including empty cells. */
+#quarto-document-content :is(.dw-viewer-tabs, .dw-memory-tabs) > :is(.dw-tab-list, .dw-tab-panel) {
+  padding-inline: 0;
+  background: transparent;
+  border: 0;
+  border-block: 1px solid var(--dw-read-rule);
+  border-radius: 0;
+}
+#quarto-document-content :is(.dw-viewer-tabs, .dw-memory-tabs) > .dw-tab-list {
+  border-bottom: 0;
+  & button {
+    min-height: 46px;
+    border: 0;
+    background: none;
+    font-size: .94rem;
+    font-weight: 500;
+  }
+  & button[aria-selected="true"] {
+    color: var(--dw-read-link);
+    font-weight: 740;
+    box-shadow: inset 0 -3px var(--dw-read-mark);
+  }
+  & button:hover { background: var(--dw-read-wash); }
+}
+#quarto-document-content .dw-memory-tabs {
+  container: memory / inline-size;
+  & .dw-memory-pages { width: 100%; margin-inline: 0; }
+  & .dw-slot-grid { gap: 0; border-block: 1px solid var(--dw-read-fine); }
+  & .dw-slot-grid > * {
+    min-height: 48px;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+  & .dw-slot-grid > :not(:nth-child(3n+1)) { border-inline-start: 1px solid var(--dw-read-fine); }
+  & .dw-slot-grid > :nth-child(n+4) { border-top: 1px solid var(--dw-read-fine); }
+  & .dw-slot-grid a {
+    padding-inline: .26rem;
+    line-height: 1.44;
+    text-decoration-thickness: .9px;
+    text-underline-offset: .18em;
+  }
+  & .dw-slot-grid a:is([aria-current="true"], :hover, :focus-visible) {
+    background: var(--dw-read-wash);
+    box-shadow: inset 0 -2px var(--dw-read-mark);
+  }
+  & .dw-slot-grid a[aria-current="true"] {
+    color: var(--dw-read-deep);
+    text-decoration-thickness: 1.3px;
+    font-weight: 650;
+  }
+  & :is(a, button):focus-visible { outline: 2px solid var(--dw-read-mark); outline-offset: -2px; }
+  & .dw-memory-detail { min-width: 0; overflow-wrap: break-word; }
+  & .dw-memory-detail-meta { font-variant-numeric: tabular-nums; }
+}
+
+/* Fit both columns to the actual reading measure, independent of the TOC. */
+@container memory (min-width: 730px) {
+  #quarto-document-content .dw-memory-tabs > .dw-tab-panel:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.24fr) minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    align-content: start;
+    align-items: start;
+    column-gap: 1.35rem;
+    & > :is(.dw-memory-pages, .dw-memory-page) { grid-column: 1; }
+    & .dw-slot-grid a {
+      font-family: var(--dw-read-roman) !important;
+      font-size: 1.015rem;
+      font-weight: 600;
+      overflow-wrap: break-word;
+      text-wrap: balance;
+    }
+    & :is(.dw-memory-detail, .dw-memory-page) h3 { font: 600 1.35rem/1.46 var(--dw-read-roman) !important; }
+    & > .dw-memory-detail {
+      grid-column: 2;
+      grid-row: 1 / 3;
+      align-self: stretch;
+      border-top: 0;
+      border-inline-start: 1px solid var(--dw-read-fine);
+      padding: 1rem 0 0 1.18rem;
+      margin: 0;
+    }
+    & .dw-memory-detail h3 { margin: 0 0 .3rem; text-wrap: balance; }
+    & .dw-memory-detail-meta { font-size: .85rem; margin: 0 0 .65rem; line-height: 1.55; }
+    & .dw-memory-detail-body { line-height: 1.74; text-wrap: pretty; }
+    & .dw-memory-detail-body p { line-height: inherit; }
+  }
+}
+@media (max-width: 575px) {
+  #quarto-document-content .dw-memory-tabs .dw-slot-grid a {
+    font-family: var(--dw-read-sans) !important;
+    font-size: .86rem;
+    font-weight: 540;
+    padding-inline: .14rem;
+    hyphens: manual;
+    -webkit-hyphens: manual;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+  html:lang(en) #quarto-document-content .dw-memory-tabs .dw-slot-grid a {
+    font-size: clamp(.785rem, 3.65vw, .88rem);
+    letter-spacing: -.009em;
+  }
+}
+@media (max-width: 376px) {
+  #quarto-document-content .dw-memory-tabs { width: calc(100% + 2.1rem); max-width: none; margin-inline: -1.05rem; }
+  #quarto-document-content .dw-memory-tabs .dw-slot-grid a { padding-inline: .08rem; }
+  html:lang(zh) #quarto-document-content .dw-memory-tabs .dw-slot-grid a { font-size: .82rem; letter-spacing: -.014em; }
 }

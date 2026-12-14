@@ -230,3 +230,21 @@ html:has(body.dw-home){overflow-x:clip}body.dw-home{overflow-x:clip}
 .memory-opening .dw-opening-actions button { min-height: 44px; }
 .memory-opening .dw-opening-actions .quiet { text-underline-offset: 3px; }
 .memory-opening .dw-opening-actions button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* Use the book face for the four entry headings, keeping the scene's sight lines. */
+body.dw-home .memory-scene-shell .dw-entry-grid .dw-entry h2 a:not(.anchorjs-link) {
+  font-family: "Iowan Old Style", Palatino, "Songti SC", serif !important;
+  font-weight: 600 !important;
+  letter-spacing: .018em;
+  line-height: 1.36;
+}
+@media (min-width: 900px) {
+  body.dw-home .memory-scene-shell .dw-entry-grid .dw-entry h2 {
+    font-size: clamp(1.34rem, 1.91vw, 1.68rem) !important;
+    margin-bottom: .58rem !important;
+  }
+  body.dw-home .memory-scene-shell .dw-entry-grid .dw-entry p {
+    text-wrap: balance;
+    line-height: 1.78;
+  }
+}
