@@ -88,6 +88,13 @@ def main() -> None:
 
     fingerprint_home_assets()
 
+    # A missing URL can be nested at any depth. Keep the saved cursor preference.
+    not_found = OUTPUT / "404.html"
+    head = '<link rel="stylesheet" href="/assets/dw-cursor.css">\n'
+    head += (ROOT / "assets/dw-cursor.html").read_text(encoding="utf-8")
+    html = not_found.read_text(encoding="utf-8")
+    not_found.write_text(html.replace("</head>", head + "</head>"), encoding="utf-8")
+
     normalize_home(OUTPUT / "sitemap.xml", ROOT_URL)
     normalize_home(OUTPUT / "en/sitemap.xml", EN_URL)
 

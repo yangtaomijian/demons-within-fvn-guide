@@ -373,6 +373,7 @@ def verify_404(pages: dict[Path, Page]) -> None:
     if actual_hrefs != expected_hrefs:
         raise AssertionError(f"404.html homepage links mismatch: {actual_hrefs}")
     expected_references = expected_hrefs | {
+        "/assets/dw-cursor.css",
         "/assets/favicon.svg",
         "/assets/favicon-32x32.png",
         "/assets/apple-touch-icon.png",

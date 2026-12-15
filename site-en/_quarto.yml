@@ -30,7 +30,7 @@ website:
     card-style: summary
   page-footer:
     center: |
-      <div class="dw-publication-footer"><p>Unofficial fan-made guide for Demons Within Public 15.0; later releases may differ.</p><div class="dw-publication-footer-links"><span>Maintained by <a class="dw-carambi-link" href="https://carambi.com/">Carambi</a></span><button class="dw-feedback-slot" type="button" disabled title="Private feedback requires JavaScript and the feedback form to load">Private feedback</button><a class="dw-back-to-top" href="#">↑ Back to top</a></div></div>
+      <div class="dw-publication-footer"><p>Unofficial fan-made guide for Demons Within Public 15.0; later releases may differ.</p><div class="dw-publication-footer-links"><span>Maintained by <a class="dw-carambi-link" href="https://carambi.com/">Carambi</a></span><button class="dw-feedback-slot" type="button" disabled title="Private feedback requires JavaScript and the feedback form to load">Private feedback</button><button id="cursor-style" type="button" role="switch" aria-checked="true" hidden>Themed cursor<span aria-hidden="true"></span></button><a class="dw-back-to-top" href="#">↑ Back to top</a></div></div>
   title: "Demons Within Player Guide"
   description: "An unofficial Public 15.0 player guide for Demons Within, covering story choices, endings, CGs, and Memory Codex unlocks."
   search:
@@ -86,6 +86,7 @@ format:
   html:
     canonical-url: true
     include-in-header:
+      - ../assets/dw-cursor.html
       - ../assets/google-site-verification.html
       - ../assets/dw-discussion-config.html
     theme:
@@ -101,6 +102,7 @@ format:
       - assets/dw-discussion.css
       - assets/dw-feedback.css
       - assets/dw-reading.css
+      - ../assets/dw-cursor.css
     include-after-body:
       - ../assets/dw-reading.html
       - assets/language-switch.html

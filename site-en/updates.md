@@ -16,6 +16,7 @@ This page records additions and corrections to the guide. Game release dates and
 - On wider screens, pick a slot on the left of the [Memory Codex](collectibles/memorium.md#memorium) and read its unlock conditions on the right. Each entry starts at the top of the right column, so you can keep your place as you switch slots.
 - The four main headings on the [home page](index.md) have a new typeface. Links under **Find an answer** and in the text below now use the same purple as the walkthrough.
 - In dark mode, the background behind the table of contents heading now matches the rest of the list.
+- The eye in the cursor opens over links and narrows when you press. On the story map, an open hand closes as you drag. To use your system cursor, turn off “Themed cursor” in the footer. Your browser remembers the setting for both languages.
 
 ### <time datetime="2026-12-14">14 December 2026</time> {#guide-layout}
 

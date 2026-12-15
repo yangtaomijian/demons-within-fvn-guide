@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
+    - assets/cursors/
     - assets/dw-home-scene.js
     - assets/resnick-memory.webp
     - assets/memory-environment.webp
@@ -37,7 +38,7 @@ website:
     card-style: summary
   page-footer:
     center: |
-      <div class="dw-publication-footer"><p>非官方玩家攻略，适用于 Demons Within Public 15.0；后续版本可能不同。</p><div class="dw-publication-footer-links"><span>由 <a class="dw-carambi-link" href="https://carambi.com/zh/">Carambi</a> 维护</span><button class="dw-feedback-slot" type="button" disabled title="私下反馈需要启用 JavaScript 并加载反馈表单">私下反馈</button><a class="dw-back-to-top" href="#">↑ 返回顶部</a></div></div>
+      <div class="dw-publication-footer"><p>非官方玩家攻略，适用于 Demons Within Public 15.0；后续版本可能不同。</p><div class="dw-publication-footer-links"><span>由 <a class="dw-carambi-link" href="https://carambi.com/zh/">Carambi</a> 维护</span><button class="dw-feedback-slot" type="button" disabled title="私下反馈需要启用 JavaScript 并加载反馈表单">私下反馈</button><button id="cursor-style" type="button" role="switch" aria-checked="true" hidden>作品风格指针<span aria-hidden="true"></span></button><a class="dw-back-to-top" href="#">↑ 返回顶部</a></div></div>
   title: "Demons Within 玩家攻略"
   description: "《心魔在焉（Demons Within）》Public 15.0 非官方中文玩家攻略，涵盖主线选择、结局、CG 与辞书收集。"
   search:
@@ -94,6 +95,7 @@ format:
   html:
     canonical-url: true
     include-in-header:
+      - assets/dw-cursor.html
       - assets/google-site-verification.html
       - assets/dw-discussion-config.html
     variables:
@@ -111,6 +113,7 @@ format:
       - assets/dw-discussion.css
       - assets/dw-feedback.css
       - assets/dw-reading.css
+      - assets/dw-cursor.css
     include-after-body:
       - assets/dw-reading.html
       - assets/language-switch.html
