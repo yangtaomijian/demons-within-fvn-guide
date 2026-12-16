@@ -23,7 +23,10 @@ class EnglishBoundaryTests(base.SafeSearchTests):
 class EnglishCorpusTests(unittest.TestCase):
     def test_built_queries_and_language_boundary(self):
         records = json.loads((root / '_site/en/search.json').read_text())
-        self.assertEqual(len(records), 126)
+        self.assertEqual(len(records), 127)
+        quick_start = [r for r in records if r["href"] == "index.html#quick-start"]
+        self.assertEqual(len(quick_start), 1)
+        self.assertIn("optional Essence Wheel", quick_start[0]["text"])
         for r in records:
             self.assertIsNone(re.search('[\u4e00-\u9fff]', r['title'] + r['section'] + r['text']))
         for query in ('warehouse', 'Boris', 'Prank on Edwin', 'Exalted Donations',

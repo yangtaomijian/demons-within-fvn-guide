@@ -19,7 +19,13 @@ The *Shelter* crossover is not covered. This guide follows Public releases only,
 
 The guide discusses branch outcomes. Read each scene's details after reaching it if you want to avoid spoilers.
 
-[FAQ](guide/faq.md){#常见问题}: the basics of the Essence Wheel, saves and the Memory Codex.
+## New to the game? Start here {#quick-start}
+
+- **Want to skip an intervention?** On an optional Essence Wheel, advance the dialogue without choosing an Essence. There’s no separate Pass button. If the Wheel won’t let you continue, check [how locked Wheels work](guide/faq.md#locked-wheel).
+- **Want to try another outcome?** Make a manual save at the start of the scene, then use a separate slot before a key choice. Don’t rely on a save made right as the Wheel appears. [Find save points by scene](guide/choices.qmd).
+- **Met a character but their Memory Codex entry is still locked?** Look for highlighted names and terms in the story. Some entries unlock when you click the highlighted text; others unlock as the story progresses. [Check the unlock conditions](collectibles/memorium.md#memorium).
+
+[See more frequently asked questions](guide/faq.md){#常见问题}
 
 :::: {.grid .dw-entry-grid}
 
