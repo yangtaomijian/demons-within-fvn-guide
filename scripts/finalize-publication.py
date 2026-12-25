@@ -3,6 +3,7 @@
 
 from pathlib import Path
 import hashlib
+import re
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,6 +80,20 @@ def fingerprint_home_assets() -> None:
     print("Homepage asset fingerprints: 2 images + CSS/JS; Chinese/English share origin-root assets")
 
 
+def version_discussion_stylesheet() -> None:
+    data = (OUTPUT / "assets/dw-discussion.css").read_bytes()
+    assert (OUTPUT / "en/assets/dw-discussion.css").read_bytes() == data
+    version = hashlib.sha256(data).hexdigest()[:12]
+    pattern = re.compile(r'(href="[^"\n]*assets/dw-discussion\.css)(?:\?v=[0-9a-f]+)?(")')
+    for locale in ("", "en"):
+        for page in PAGES:
+            path = OUTPUT / locale / page
+            text, count = pattern.subn(lambda m: m[1] + "?v=" + version + m[2], path.read_text(encoding="utf-8"))
+            assert count == 1, (path, "Discussion stylesheet link")
+            path.write_text(text, encoding="utf-8")
+    print("Discussion CSS cache version:", version)
+
+
 def main() -> None:
     for page in PAGES:
         zh_url = page_url(ROOT_URL, page)
@@ -87,6 +102,7 @@ def main() -> None:
         add_publication_links(OUTPUT / "en" / page, en_url, zh_url, en_url)
 
     fingerprint_home_assets()
+    version_discussion_stylesheet()
 
     # A missing URL can be nested at any depth. Keep the saved cursor preference.
     not_found = OUTPUT / "404.html"
