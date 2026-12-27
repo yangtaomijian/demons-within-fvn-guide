@@ -13,8 +13,10 @@
   if (origin !== `https://${expectedApiHost}` || !/^0x[A-Za-z0-9]+$/.test(turnstileSitekey)) return;
   const config = Object.freeze({ origin, turnstileSitekey });
   const endpoint = config.origin + '/v1/discussion';
+  const community = meta('dw-discussion-community') === 'on';
   const legacyReactionTypes = ['like', 'heart', 'smile', 'celebrate', 'thinking'];
   function reactionTypesFor(input) {
+    if (community && input.reactionVersion === 3) return [...legacyReactionTypes, 'sad', 'surprised', 'thanks'];
     if (input.reactionVersion !== undefined && input.reactionVersion !== 1 && input.reactionVersion !== 2) throw Error('INVALID_REACTION_VERSION');
     return input.reactionVersion === 2 ? [...legacyReactionTypes, 'sad'] : legacyReactionTypes;
   }
@@ -30,13 +32,14 @@
       Array.isArray(value.selected) && new Set(value.selected).size === value.selected.length &&
       value.selected.every(type => reactionTypes.includes(type) && value.counts[type] > 0);
   }
-  async function reactionRequest(path, payload, writing = false) {
+  async function discussionRequest(path, payload, writing = false) {
     const controller = new AbortController();
     let response, timer, data;
     try {
       await Promise.race([
         (async () => {
           response = await fetch(endpoint + path, {
+            redirect: 'error',
             method: 'POST', mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer',
             headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload), signal: controller.signal,
           });
@@ -112,13 +115,65 @@
     return { ok: true, subscription: { state: value.state, mayRetry: value.mayRetry,
       ...(value.expiresAt !== undefined ? { expiresAt: value.expiresAt } : {}) } };
   }
+  // Ownership is independent of drafts, subscriptions and reaction visitor IDs.
+  const fallback = new Map();
+  const secret = value => typeof value === 'string' && /^[0-9a-f]{64}$/.test(value);
+  const key = (kind, id) => 'carambi:demons-within:' + environment + ':' + kind + ':' + id;
+  function remember(k, value) {
+    try {
+      if (value === null) localStorage.removeItem(k);
+      else localStorage.setItem(k, JSON.stringify(value));
+      fallback.delete(k);
+    } catch { fallback.set(k, value); }
+  }
+  function recall(k) {
+    if (fallback.has(k)) return fallback.get(k);
+    try { return JSON.parse(localStorage.getItem(k)); } catch { return null; }
+  }
+  function participant(root) {
+    const k = key('thread', root);
+    const saved = root && recall(k);
+    if (secret(saved)) return saved;
+    const token = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2,'0')).join('');
+    if (root) remember(k, token);
+    return token;
+  }
+  function owner(id) {
+    const own = uuid(id) && recall(key('own', id));
+    if (!secret(own?.receipt) || !Number.isSafeInteger(own.until)) return null;
+    if (!own.help && own.until <= Date.now()) { remember(key('own', id), null); return null; }
+    return own;
+  }
   window.__dwDiscussionRemoteTransport = Object.freeze({
-    reactionVersion: 2,
+    community, reactionVersion: community ? 3 : 2,
+    ...(community ? {
+      control(id) {
+        const own = owner(id);
+        return own ? { until:own.until } : null;
+      },
+      async change(commentId, action, resolved) {
+        const own = owner(commentId);
+        if (!own || !['withdraw','resolve'].includes(action) ||
+            (action === 'withdraw' ? Date.now() >= own.until : typeof resolved !== 'boolean')) throw Error('CONTROL_UNAVAILABLE');
+        await discussionRequest('/control', { commentId, receipt:own.receipt, action,
+          ...(action === 'resolve' ? { resolved } : {}) }, true);
+        if (action === 'withdraw') remember(key('own', commentId), null);
+      }
+    } : {}),
     turnstileSitekey: config.turnstileSitekey,
     async readDiscussion(request, signal) {
       const url = new URL(endpoint);
       for (const key of ['pageKey', 'locale', 'guideVersion'])
         url.searchParams.set(key, request[key]);
+      if (community) {
+        url.searchParams.set('paged', '1');
+        url.searchParams.set('spoilerAware', '1');
+        if ((request.target && (!uuid(request.target) || request.cursor)) ||
+            (request.afterReply && (!request.target || !uuid(request.afterReply) || !['current','persistent'].includes(request.section))))
+          throw Error('INVALID_DISCUSSION_TARGET');
+        if (request.target) url.searchParams.set('target', request.target);
+        if (request.afterReply) url.searchParams.set('afterReply', request.afterReply);
+      }
       for (const key of ['cursor', 'limit', 'section'])
         if (request[key] !== null && request[key] !== undefined) url.searchParams.set(key, request[key]);
       const response = await fetch(url, { method: 'GET', mode: 'cors', credentials: 'omit',
@@ -128,7 +183,7 @@
     },
     async readSummary(request, signal) {
       const url = new URL(endpoint + '/summary');
-      for (const key of ['guideVersion', 'scope', 'locale', 'cursor', 'limit'])
+      for (const key of ['guideVersion', 'scope', 'locale', 'cursor', 'limit', ...(community ? ['category','unresolved'] : [])])
         if (request[key] !== null && request[key] !== undefined && request[key] !== '') url.searchParams.set(key, request[key]);
       const response = await fetch(url, { method: 'GET', mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer', signal });
       if (!response.ok) throw Error('DISCUSSION_READ_FAILED');
@@ -141,7 +196,7 @@
         throw Error('INVALID_REACTION_REQUEST');
       payload.commentIds = [...input.commentIds];
       if (input.visitorId !== undefined) payload.visitorId = input.visitorId;
-      const data = await reactionRequest('/reactions/read', payload);
+      const data = await discussionRequest('/reactions/read', payload);
       if (!Array.isArray(data.reactions) || data.reactions.length !== payload.commentIds.length ||
           new Set(data.reactions.map(row => row?.commentId)).size !== data.reactions.length ||
           !data.reactions.every(row => payload.commentIds.includes(row?.commentId) && validReaction(row, row.commentId, reactionTypesFor(input))))
@@ -154,7 +209,7 @@
       if (!uuid(input.commentId) || !reactionTypesFor(input).includes(input.type) || !['add', 'remove'].includes(input.intent) ||
           !/^[0-9a-f]{64}$/.test(input.visitorId)) throw Error('INVALID_REACTION_REQUEST');
       Object.assign(payload, { commentId: input.commentId, type: input.type, visitorId: input.visitorId, intent: input.intent });
-      const data = await reactionRequest('/reactions', payload, true);
+      const data = await discussionRequest('/reactions', payload, true);
       if (!validReaction(data.reaction, input.commentId, reactionTypesFor(input))) {
         const error = Error('INVALID_REACTION_RESPONSE'); error.outcomeUnknown = true; throw error;
       }
@@ -179,12 +234,17 @@
         replyToCommentId: input.replyToCommentId ?? null,
         turnstileToken: input.turnstileToken, honeypot: input.honeypot,
       };
+      if (community) payload.community = {
+        participant:participant(input.parentCommentId),
+        ...(!input.parentCommentId && input.category ? { category:input.category } : {}),
+        ...(input.spoiler ? { spoiler:input.spoiler } : {}),
+      };
       if (/^[0-9a-f]{64}$/.test(input.subscriptionProof ?? '')) payload.subscriptionProof = input.subscriptionProof;
       let response;
       try { response = await fetch(endpoint + '/comments', {
         method: 'POST', mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer',
         headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload),
-        ...(payload.subscriptionProof ? { redirect: 'error' } : {}),
+        ...(community || payload.subscriptionProof ? { redirect: 'error' } : {}),
       }); } catch (cause) {
         const error = Error('DISCUSSION_POST_UNKNOWN', { cause });
         error.outcomeUnknown = true;
@@ -192,6 +252,12 @@
       }
       let data = null;
       try { data = await response.json(); } catch { /* HTTP status remains authoritative. */ }
+      if (community && response.status === 201 && uuid(data?.commentId)) {
+        if (!input.parentCommentId) remember(key('thread', data.commentId), payload.community.participant);
+        if (secret(data.receipt) && Number.isSafeInteger(data.until)) {
+          remember(key('own', data.commentId), {receipt:data.receipt, until:data.until, help:payload.community.category === 'help'});
+        }
+      }
       if (response.status === 201) return {
         ok: true, httpStatus: 201, commentId: typeof data?.commentId === 'string' ? data.commentId : null,
       };

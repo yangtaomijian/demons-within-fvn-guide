@@ -16,11 +16,31 @@
   const words = en ? {title:'All guide discussions',description:'Public discussions from all pages, in English and Chinese. Open a discussion to read or reply on its original page.',scope:'Guide version',all:'All discussions',current:'Current version',historical:'Earlier versions',persistent:'Persistent discussions',refresh:'Refresh',more:'Load more',loading:'Loading discussions…',empty:'No public discussions match these filters.',error:'Couldn’t load discussions. Try refreshing.',reply:n=>`${n} ${n===1?'reply':'replies'}`} : {title:'全站讨论',description:'汇集中英文各页面的公开讨论。打开讨论后，可在原页面阅读和回复。',scope:'攻略版本',all:'全部讨论',current:'当前版本',historical:'历史版本',persistent:'长期讨论',refresh:'刷新',more:'加载更多',loading:'正在加载讨论…',empty:'暂无符合筛选条件的公开讨论。',error:'无法加载讨论，请刷新重试。',reply:n=>`${n} 条回复`};
   const el = id => document.getElementById(id);
   for (const [id,text] of Object.entries({title:words.title,description:words.description,'scope-label':words.scope,'all-scopes':words.all,current:en?'Current':words.current,historical:en?'Earlier':words.historical,persistent:en?'Persistent':words.persistent,'refresh-label':words.refresh,more:words.more})) el(id).textContent=text;
+  const community = runtime.community === true;
+  const category = document.createElement('select');
+  const unresolved = document.createElement('input');
+  if (community) {
+    const label = document.createElement('label');
+    const title = document.createElement('span'), wrap = document.createElement('span');
+    title.className = 'filter-label'; title.textContent = en ? 'Category' : '主评分类';
+    wrap.className = 'filter-control'; category.id = 'category';
+    category.add(new Option(en ? 'All categories' : '全部分类',''));
+    for (const [key,name] of Object.entries(runtime.categories)) category.add(new Option(name,key));
+    category.add(new Option(en ? 'Uncategorized' : '未分类','none'));
+    wrap.append(category); label.append(title,wrap);
+    const check = document.createElement('label');
+    unresolved.id = 'unresolved'; unresolved.type = 'checkbox'; check.className = 'dw-unresolved';
+    check.append(unresolved, en ? 'Open questions only' : '只看待解答');
+    el('refresh').before(label,check);
+    category.onchange = () => { if (category.value !== 'help') unresolved.checked = false; load(true); };
+    unresolved.onchange = () => { if (unresolved.checked) category.value = 'help'; load(true); };
+  }
   function syncFilterAppearance() {
+    if (community) category.parentElement.dataset.active = String(!!category.value);
     for (const [id, defaultValue] of [['scope', 'all']])
       el(id).parentElement.dataset.active = String(el(id).value !== defaultValue);
   }
-  let cursor=null, generation=0, pending=false, loadedScope='all';
+  let cursor=null, generation=0, pending=false, loadedScope='all', loadedCategory='', loadedUnresolved=false;
   const ids=new Set();
   const node=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n;};
   function card(d) {
@@ -32,33 +52,44 @@
     const meta=node('div','','meta');meta.append(node('span',(d.publicationLocale ?? d.locale)==='en'?'English':'简体中文'),node('span',d.guideVersion),node('span',d.discussionScope==='persistent'?words.persistent:words.reply(d.replyCount)));
     if(d.discussionScope==='persistent')meta.append(node('span',words.reply(d.replyCount)));
     const time=node('time',new Intl.DateTimeFormat(en?'en':'zh-CN',{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.lastActivityAt)));time.dateTime=d.lastActivityAt;
+    if (community) {
+      if (Object.hasOwn(runtime.categories,d.category)) meta.append(node('span',runtime.categories[d.category],'dw-discussion-tag'));
+      if (d.category === 'help') meta.append(node('span',d.resolved ? (en ? 'Solved' : '已解决') : (en ? 'Open' : '待解答'),'dw-discussion-tag'));
+    }
     if(window.__dwShare && d.rootCommentId)meta.append(window.__dwShare.comment(d,d.rootCommentId,url.pathname));
-    article.append(meta,title,node('p',d.summary,'summary'),time);return article;
+    const warning = d.spoiler ? (runtime.spoilers[d.spoiler] || runtime.spoilers.ending) :
+      d.replySpoiler ? (en ? 'Replies contain spoilers' : '回复含剧透') : '';
+    article.append(meta,title,node('p',warning || d.summary,warning ? 'summary dw-protected' : 'summary'),time);return article;
   }
-  async function load(reset, scope=el('scope').value) {
+  async function load(reset, scope=el('scope').value, cat=category.value, open=unresolved.checked) {
     if(pending)return;pending=true;const run=++generation;
     const state=el('state');
+    category.disabled=unresolved.disabled=true;
     if(reset)el('discussions').before(state);
     else el('more').after(state);
     for(const id of ['scope','refresh','more'])el(id).disabled=true;
     el('discussions').setAttribute('aria-busy','true');el('state').textContent=words.loading;
     try {
       const params={guideVersion:config.guideVersion,scope,limit:'20',locale:config.locale};
+      if (community && cat) params.category=cat;
+      if (community && open) params.unresolved='1';
       if(!reset && cursor)params.cursor=cursor;
       const data=await runtime.readList(signal=>runtime.transport.readSummary(params,signal));
       if(!data.ok||!Array.isArray(data.discussions))throw Error('DISCUSSION_READ_FAILED');if(run!==generation)return;
       const cards=[];for(const d of data.discussions)if(reset||!ids.has(d.rootCommentId)){cards.push([d.rootCommentId,card(d)]);}
       // Commit the new filter, cards and cursor only after a complete read.
-      if(reset){ids.clear();el('discussions').replaceChildren();loadedScope=scope;}
+      if(reset){ids.clear();el('discussions').replaceChildren();loadedScope=scope;loadedCategory=cat;loadedUnresolved=open;}
       for(const [id,article] of cards){ids.add(id);el('discussions').append(article);}
       cursor=data.nextCursor;el('more').hidden=!cursor;el('state').textContent=ids.size?'':words.empty;
     }catch(error){
       state.textContent=error?.name==='TimeoutError'?(en?'Discussions took too long to load.':'讨论加载超时。'):words.error;
       const retry=node('button',en?'Try again':'重试');
       retry.type='button';retry.id='retry';
-      retry.addEventListener('click',()=>load(reset,scope));
+      retry.addEventListener('click',()=>load(reset,scope,cat,open));
       state.append(' ',retry);
     }finally{
+      category.value=loadedCategory; unresolved.checked=loadedUnresolved;
+      category.disabled=unresolved.disabled=false;
       el('scope').value=loadedScope;syncFilterAppearance();
       pending=false;for(const id of ['scope','refresh','more'])el(id).disabled=false;el('discussions').setAttribute('aria-busy','false');
     }
