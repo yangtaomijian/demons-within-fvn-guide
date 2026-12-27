@@ -58,7 +58,7 @@ async function open(browser, locale, width) {
       if (historicalView) { comments = [tree(20, historical, 'version')]; nextCursor = null; }
       else if (window.prependCurrent) { comments = request.cursor === 'c2' ? [tree(1, current, 'version')] : request.cursor === 'c1' ? [tree(100, current, 'version')] : [tree(101, current, 'version')]; nextCursor = request.cursor === 'c2' ? null : request.cursor === 'c1' ? 'c2' : 'c1'; }
       else { comments = request.cursor === 'c1' ? [tree(1, current, 'version')] : [tree(100, current, 'version')]; nextCursor = request.cursor === 'c1' ? null : 'c1'; }
-      return { ok: true, thread: { status: window.locked ? 'locked' : 'open' }, currentVersion: { guideVersion: request.guideVersion, comments, nextCursor }, persistent: { comments: [tree(10, historical, 'persistent')], nextCursor: null }, earlierVersions: [{ guideVersion: historical, commentCount: 3 }] };
+      return { ok: true, thread: { status: window.locked ? 'locked' : 'open' }, currentVersion: { guideVersion: request.guideVersion, comments, nextCursor }, persistent: { comments: [tree(10, historical, 'persistent')], nextCursor: null }, earlierVersions: [{ guideVersion: historicalView ? current : historical, commentCount: 3 }] };
     }, async postComment(input) {
       window.exactPosts.push({ ...input });
       if (window.slowPost) await new Promise(resolve => { window.releasePost = resolve; });
@@ -77,7 +77,11 @@ async function open(browser, locale, width) {
     Object.defineProperty(window, '__dwFeedbackDialog', { get: () => ({ openReport(id) { window.reportedId = id; } }), set() {} });
   }, { current, historical });
   await page.goto(`${base}/${locale === 'en' ? 'en/' : ''}guide/choices.html`);
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+  assert.equal(await page.evaluate(() => window.exactReads.length), 0, 'No discussion read at the top of a long guide');
+  await page.locator('#dw-public-discussion').scrollIntoViewIfNeeded();
   await page.locator(refresh).waitFor(); await settled(page);
+  assert.deepEqual(await page.evaluate(() => window.exactReads.map(r => r.guideVersion)), [current]);
   await page.locator('.dw-discussion-comments + button').click(); await settled(page);
   return page;
 }
@@ -171,6 +175,11 @@ async function run(name, type, options) {
       await page.locator('.dw-discussion-confirm-unpublished').click(); await ready(page); cases++;
 
       await page.locator('.dw-discussion-version-buttons button').filter({ hasText: historical }).click(); await settled(page);
+      assert.equal(new URL(page.url()).searchParams.get('discussionVersion'), historical);
+      await doRefresh(page);
+      assert.equal(await page.locator('.dw-discussion-version-buttons button').count(), 2);
+      assert((await page.locator('.dw-discussion-version-buttons [aria-pressed=true]').innerText()).includes(historical));
+      assert(!await page.locator('.dw-discussion-add').isVisible());
       const historicMarker = page.locator(`${article(22)} > .dw-discussion-reply-to`); assert((await historicMarker.getAttribute('href')).includes('discussionVersion=Public+14.6'));
       await historicMarker.click(); await page.waitForFunction(target => document.activeElement?.id === `dw-comment-${target}`, id(21));
       await openTarget(page, 21, 'Historical reply'); await page.evaluate(() => { window.postMode = 'success'; }); await page.locator('.dw-discussion-submit').click(); await page.waitForFunction(() => document.querySelector('.dw-discussion-composer-host')?.hidden);

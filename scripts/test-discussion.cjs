@@ -9,7 +9,7 @@ const base = process.env.GUIDE_BASE_URL;
 assert(base && ['localhost', '127.0.0.1', '[::1]'].includes(new URL(base).hostname), 'Use a local bilingual preview');
 const { route, current, historical } = {
   pw: { route: 'guide/route-overview.html', current: 'b0.85', historical: 'b0.7' },
-  dw: { route: 'guide/choices.html', current: 'Public 14.6', historical: 'Public 14.5' },
+  dw: { route: 'guide/choices.html', current: 'Public 15.0', historical: 'Public 14.6' },
   kt: { route: 'guide/redroot.html', current: 'Public v0.57a', historical: 'Public v0.56' },
 }[prefix];
 const id = n => `00000000-0000-4000-8000-${String(n).padStart(12, '0')}`;
@@ -56,6 +56,7 @@ async function open(browser, locale, width, scenario) {
     Object.defineProperty(window, `__${prefix}DiscussionFixtureTransport`, { get: () => transport, set() {} });
   }, { prefix, scenario, current, historical });
   await page.goto(`${base}/${locale === 'en' ? 'en/' : ''}${route}`);
+  await page.locator(`.${prefix}-discussion`).scrollIntoViewIfNeeded();
   await page.locator(`.${prefix}-discussion`).waitFor();
   await page.waitForFunction(prefix => document.querySelector(`.${prefix}-discussion-comments`)?.getAttribute('aria-busy') === 'false', prefix);
   return { page };

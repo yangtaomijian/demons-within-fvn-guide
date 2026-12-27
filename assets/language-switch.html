@@ -17,6 +17,8 @@
   }
   update();
   window.addEventListener('hashchange', update);
+  window.addEventListener('popstate', update);
+  window.addEventListener('dw-discussion-location', update);
   link.addEventListener('pointerdown', update);
   link.addEventListener('click', update);
   link.addEventListener('focus', update);

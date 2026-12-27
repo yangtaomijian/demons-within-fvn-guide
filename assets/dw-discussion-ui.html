@@ -9,11 +9,11 @@
 
   const words = context.locale === 'en' ? {
     title: 'Discussion', explainer: 'Public comments and replies about this guide page.',
-    current: 'Current guide version', empty: 'No comments for this guide version yet.',
+    current: 'Current guide version', historical: 'Earlier guide version', empty: 'No comments for this guide version yet.',
     locked: 'This discussion is locked. Existing comments remain available.', guest: 'Guest',
     maintainer: 'Maintainer', pinned: 'Pinned', hidden: 'This comment was hidden by the maintainer.',
     deleted: 'This comment was deleted.', fragment: 'Referenced section', earlier: 'Earlier guide versions',
-    loadMore: 'Load more', loading: 'Loading discussion…', error: 'Couldn’t load the discussion.',
+    loadMore: 'Load more', loading: 'Loading discussion…', error: 'Couldn’t load the discussion.', timeout: 'The discussion took too long to load.',
     retry: 'Try again', count: number => `${number} ${number === 1 ? 'comment' : 'comments'}`,
     replies: 'Replies', persistent: 'Persistent discussions', persistentNote: 'Kept across guide versions by the maintainer.', all: 'View all discussions', original: 'Original guide version', missing: 'This comment is unavailable.',
     add: 'Add a comment', reply: 'Reply', report: 'Report', name: 'Name (optional)', body: 'Comment',
@@ -41,11 +41,11 @@
     targetUnavailable: 'This reply target is no longer available. Your draft is saved; choose an available comment to reply to.',
   } : {
     title: '讨论', explainer: '关于本页内容的公开评论与回复。',
-    current: '当前攻略版本', empty: '这个攻略版本还没有评论。',
+    current: '当前攻略版本', historical: '历史攻略版本', empty: '这个攻略版本还没有评论。',
     locked: '此讨论已锁定；现有评论仍可查看。', guest: '访客',
     maintainer: '维护者', pinned: '置顶', hidden: '此评论已由维护者隐藏。',
     deleted: '此评论已删除。', fragment: '对应段落', earlier: '较早的攻略版本',
-    loadMore: '加载更多', loading: '正在加载讨论…', error: '无法加载讨论。',
+    loadMore: '加载更多', loading: '正在加载讨论…', error: '无法加载讨论。', timeout: '讨论加载超时。',
     retry: '重试', count: number => `${number} 条评论`, replies: '回复', persistent: '长期讨论', persistentNote: '由维护者保留，跨攻略版本显示。', all: '查看全站讨论', original: '最初攻略版本', missing: '此评论当前不可用。',
     add: '发表评论', reply: '回复', report: '举报', name: '昵称（可选）', body: '评论',
     identity: '无需账号；昵称不会验证身份。', rootSubmit: '发表评论',
@@ -398,17 +398,20 @@
     site: context.site, locale: context.locale, pageKey: context.pageKey, guideVersion, cursor, section,
   });
   const read = async (guideVersion, cursor, section = 'current') => {
-    const response = await runtime.transport.readDiscussion(requestFor(guideVersion, cursor, section));
+    const request = requestFor(guideVersion, cursor, section);
+    const response = await runtime.readList(signal => runtime.transport.readDiscussion(request, signal));
     if (response?.ok !== true || !response.thread || !Array.isArray(response.currentVersion?.comments) ||
         response.currentVersion.guideVersion !== guideVersion || !Array.isArray(response.earlierVersions)) {
       throw Error('INVALID_DISCUSSION_RESPONSE');
     }
     return response;
   };
-  function message(kind, retry) {
+  function message(kind, retry, error) {
     status.replaceChildren();
+    if (status.nextElementSibling !== postNotice) postNotice.before(status);
     if (!kind) return;
-    status.append(make('span', '', kind === 'loading' ? words.loading : words.error));
+    const failure = error?.name === 'TimeoutError' ? words.timeout : words.error;
+    status.append(make('span', '', kind === 'loading' ? words.loading : failure));
     if (kind === 'error') {
       const button = make('button', 'dw-discussion-action', words.retry);
       button.type = 'button';
@@ -569,7 +572,7 @@
           marker.href = targetUrl(root, comment.replyToCommentId);
           marker.addEventListener('click', event => {
             if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-            event.preventDefault(); saveDraft(); history.pushState(null, '', marker.href); followLocation();
+            event.preventDefault(); navigateDiscussion(marker.href);
           });
         }
         article.append(marker);
@@ -619,28 +622,42 @@
     }
     return article;
   }
+  // The API lists versions other than the one requested, even on an archive read.
+  function updateVersionIndex(response) {
+    const versions = new Set(response.earlierVersions.map(row => row.guideVersion));
+    versions.add(response.currentVersion.guideVersion);
+    versions.delete(context.guideVersion);
+    state.index = [...versions];
+  }
   function renderVersions() {
     versions.hidden = state.index.length === 0;
     versionButtons.replaceChildren();
     if (versions.hidden) return;
-    for (const item of [{ guideVersion: context.guideVersion, current: true },
-      ...state.index.map(summary => ({ ...summary, current: false }))]) {
-      const page = state.pages.get(item.guideVersion);
+    for (const version of [context.guideVersion, ...state.index]) {
+      const page = state.pages.get(version);
       // Backend historical counts include deleted rows. Show a visible count only
       // after this version's raw pagination is complete; never estimate from a subset.
-      const label = item.current ? `${words.current} · ${item.guideVersion}` :
-        page && !page.nextCursor ? `${item.guideVersion} · ${words.count(visibleCount(page))}` : item.guideVersion;
+      const label = version === context.guideVersion ? `${words.current} · ${version}` :
+        page && !page.nextCursor ? `${version} · ${words.count(visibleCount(page))}` : version;
       const button = make('button', 'dw-discussion-action', label);
       button.type = 'button';
-      button.setAttribute('aria-pressed', String(item.guideVersion === state.activeVersion));
+      button.setAttribute('aria-pressed', String(version === state.activeVersion));
       button.disabled = state.pending;
-      button.addEventListener('click', () => loadVersion(item.guideVersion));
+      button.addEventListener('click', () => {
+        if (version === state.activeVersion) return;
+        const url = new URL(location.href);
+        url.searchParams.delete('discussionScope');
+        url.searchParams.set('discussionVersion', version);
+        url.hash = mount.id;
+        navigateDiscussion(url);
+      });
       versionButtons.append(button);
     }
   }
   function renderPage() {
     const page = state.pages.get(state.activeVersion);
     if (!page) return;
+    versionContext.textContent = `${state.activeVersion === context.guideVersion ? words.current : words.historical} · ${state.activeVersion}`;
     state.threadLocked = page.status === 'locked';
     lockedNotice.hidden = page.status !== 'locked';
     rootAction.hidden = !writeEnabled || state.threadLocked || state.activeVersion !== context.guideVersion;
@@ -1024,11 +1041,12 @@
     // Commit together so a failure on any later page preserves the existing view.
     state.pages.set(guideVersion, page);
     state.persistent = persistentPage;
-    state.index = response.earlierVersions;
+    updateVersionIndex(response);
     renderPage();
   }
   async function manualRefresh() {
     if (state.pending || state.posting) return;
+    if (!state.pages.size) return followLocation();
     const position = { x: window.scrollX, y: window.scrollY };
     const focused = document.activeElement;
     const focusedId = focused?.id;
@@ -1037,9 +1055,9 @@
     const version = focused?.closest('.dw-discussion-version-buttons') ? state.activeVersion : null;
     busy(true); refresh.textContent = words.refreshing; message('loading');
     try { await refreshDiscussion(); message(); }
-    catch {
+    catch (error) {
       prepareReactions();
-      status.replaceChildren(make('span', '', words.refreshError));
+      status.replaceChildren(make('span', '', error?.name === 'TimeoutError' ? words.timeout : words.refreshError));
       const retry = make('button', 'dw-discussion-action', words.retry);
       retry.type = 'button'; retry.addEventListener('click', manualRefresh); status.append(retry);
     } finally {
@@ -1176,32 +1194,17 @@
     form.addEventListener('submit', submitDraft);
   }
   async function loadVersion(guideVersion) {
-    if (state.pending || state.posting) return;
-    const cached = state.pages.get(guideVersion);
-    if (cached) {
-      state.activeVersion = guideVersion;
-      saveDraft(); message(); renderPage();
-      return true;
-    }
-    busy(true); message('loading');
-    try {
+    if (!state.pages.has(guideVersion)) {
       const response = await read(guideVersion, null);
-      saveDraft(); rememberPersistent(response);
+      rememberPersistent(response);
       const roots = response.currentVersion.comments;
       state.pages.set(guideVersion, {
         status: response.thread.status, comments: roots, seen: new Set(roots.map(root => root.id)),
         nextCursor: response.currentVersion.nextCursor,
       });
-      if (guideVersion === context.guideVersion && !state.index.length)
-        state.index = response.earlierVersions;
-      state.activeVersion = guideVersion;
-      message();
-      return true;
-    } catch {
-      message('error', () => loadVersion(guideVersion));
-    } finally {
-      busy(false); renderPage();
+      updateVersionIndex(response);
     }
+    if (!state.locationQueued) state.activeVersion = guideVersion;
   }
   async function loadMore() {
     const page = state.pages.get(state.activeVersion);
@@ -1216,12 +1219,11 @@
         if (!page.seen.has(root.id)) { page.comments.push(root); page.seen.add(root.id); }
       }
       page.nextCursor = response.currentVersion.nextCursor;
-      message();
-    } catch {
-      message('error', loadMore);
-    } finally {
-      busy(false); renderPage();
-    }
+      message(); renderPage();
+    } catch (error) {
+      message('error', loadMore, error);
+      more.after(status);
+    } finally { busy(false); }
   }
   function rememberPersistent(response, reset = false) {
     if (state.persistent && !reset) return;
@@ -1237,33 +1239,29 @@
       const response = await read(context.guideVersion, page.nextCursor, 'persistent');
       if (!Array.isArray(response.persistent?.comments)) throw Error('INVALID_DISCUSSION_RESPONSE');
       for (const root of response.persistent.comments) if (!page.seen.has(root.id)) { page.comments.push(root); page.seen.add(root.id); }
-      page.nextCursor = response.persistent.nextCursor; message();
-    } catch { message('error', loadPersistent); }
-    finally { busy(false); renderPage(); }
+      page.nextCursor = response.persistent.nextCursor; message(); renderPage();
+    } catch (error) {
+      message('error', loadPersistent, error);
+      persistentMore.after(status);
+    } finally { busy(false); }
   }
-  refresh.addEventListener('click', manualRefresh);
   persistentMore.addEventListener('click', loadPersistent);
   let locationGeneration = 0;
   // Resolve legacy links using only this page's public read endpoint. The backend
   // returns an unpaginated version index; comment trees remain cursor-paginated.
-  async function locateComment() {
+  async function locateComment(renderIfChanged) {
     const run = ++locationGeneration;
     const id = location.hash.slice(1);
     if (!/^dw-comment-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) return;
     const params = new URLSearchParams(location.search);
     const persistentOnly = params.get('discussionScope') === 'persistent';
     const legacy = !persistentOnly && !params.has('discussionVersion') && !params.has('discussionScope');
-    const versions = legacy ? [...new Set([context.guideVersion, ...state.index.map(row => row.guideVersion)])] : [state.activeVersion];
+    const versions = legacy ? [...new Set([context.guideVersion, ...state.index])] : [state.activeVersion];
     let requests = 0;
     const stillCurrent = () => run === locationGeneration && !state.locationQueued;
     const fetchPage = async (version, cursor, scope) => {
       if (++requests > 40) throw Error('DISCUSSION_LOOKUP_INCOMPLETE');
-      let timer;
-      try {
-        return await Promise.race([read(version, cursor, scope), new Promise((_, reject) => {
-          timer = setTimeout(() => reject(Error('DISCUSSION_LOOKUP_TIMEOUT')), 15000);
-        })]);
-      } finally { clearTimeout(timer); }
+      return read(version, cursor, scope);
     };
     const copyPage = page => page && ({ ...page, comments: [...page.comments], seen: new Set(page.seen) });
     const fromResponse = (response, scope) => {
@@ -1273,7 +1271,7 @@
     };
     const find = page => projectRoots(page.comments).some(root =>
       `dw-comment-${root.id}` === id || root.replies.some(reply => `dw-comment-${reply.id}` === id));
-    saveDraft(); busy(true); message('loading'); postNotice.textContent = '';
+    postNotice.textContent = '';
     try {
       const scopes = persistentOnly ? ['persistent'] : legacy ? ['current', 'persistent'] : ['current'];
       for (const scope of scopes) for (const version of scope === 'persistent' ? [context.guideVersion] : versions) {
@@ -1284,15 +1282,20 @@
         const visited = new Set();
         while (stillCurrent()) {
           if (find(page)) {
-            if (scope === 'persistent') state.persistent = page;
-            else { state.pages.set(version, page); state.activeVersion = version; }
-            renderPage();
+            if (scope === 'persistent') {
+              if (visited.size) state.persistent = page;
+            } else {
+              if (visited.size || !state.pages.has(version)) state.pages.set(version, page);
+              state.activeVersion = version;
+            }
+            renderIfChanged();
             const target = document.getElementById(id);
             if (!target) throw Error('DISCUSSION_LOOKUP_INCOMPLETE');
             if (legacy) {
               const url = new URL(location.href);
               url.searchParams.set(scope === 'persistent' ? 'discussionScope' : 'discussionVersion', scope === 'persistent' ? 'persistent' : version);
               history.replaceState(history.state, '', url);
+              syncAddress();
             }
             bodyDisclosure.revealTarget(target);
             target.focus({ preventScroll: true }); target.scrollIntoView({ block: 'center', behavior: 'instant' });
@@ -1308,10 +1311,10 @@
         }
       }
       if (stillCurrent()) { message(); postNotice.textContent = words.missing; }
-    } catch {
+    } catch (error) {
       // An incomplete scan is retryable, never evidence that a comment is gone.
-      if (stillCurrent()) message('error', followLocation);
-    } finally { busy(false); }
+      if (stillCurrent()) message('error', followLocation, error);
+    }
   }
   function scheduleLocationReplay() {
     if (!state.locationQueued || state.pending || state.posting || state.navigationRunning || state.locationReplayScheduled) return;
@@ -1323,6 +1326,21 @@
       followLocation();
     });
   }
+  function revealLocationNotice() {
+    if (!location.hash.startsWith('#dw-comment-')) return;
+    const notice = status.querySelector('button') || (postNotice.textContent === words.missing && postNotice);
+    if (!notice) return;
+    const href = location.href;
+    // WebKit can restore the initial scroll position after an early rejection.
+    // Allow fragment navigation and the final discussion layout to settle.
+    const reveal = () => requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (href !== location.href || state.pending || !notice.isConnected || !notice.textContent) return;
+      notice.focus({ preventScroll: true });
+      notice.scrollIntoView({ block: 'center', behavior: 'instant' });
+    }));
+    if (document.readyState === 'complete') reveal();
+    else window.addEventListener('load', reveal, { once: true });
+  }
   async function followLocation() {
     if (state.pending || state.posting || state.navigationRunning) {
       state.locationQueued = true;
@@ -1330,23 +1348,75 @@
       return;
     }
     state.navigationRunning = true;
+    saveDraft(); busy(true); message('loading');
+    // Resolve the target before painting. Repainting the same tree would also
+    // repeat its reaction requests and disturb an open reply form.
+    let previous = state.pages.get(state.activeVersion), previousPersistent = state.persistent;
+    function renderIfChanged() {
+      const page = state.pages.get(state.activeVersion);
+      if (!page || (page === previous && previousPersistent === state.persistent)) return;
+      previous = page; previousPersistent = state.persistent;
+      renderPage();
+    }
     try {
-      const params = new URLSearchParams(location.search); const version = params.get('discussionVersion')?.trim();
-      const loaded = await loadVersion(params.get('discussionScope') !== 'persistent' && version && Array.from(version).length <= 80 ? version : context.guideVersion);
-      if (!loaded && !state.locationQueued) message('error', followLocation);
-      if (loaded && !state.locationQueued && !state.pending && !state.posting) await locateComment();
+      const params = new URLSearchParams(location.search);
+      const version = params.get('discussionVersion')?.trim();
+      const requested = params.get('discussionScope') !== 'persistent' && version && Array.from(version).length <= 80 ? version : context.guideVersion;
+      if (!state.pages.size) versionContext.textContent = `${requested === context.guideVersion ? words.current : words.historical} · ${requested}`;
+      await loadVersion(requested);
+      message();
+      if (!state.locationQueued) await locateComment(renderIfChanged);
+    } catch (error) {
+      if (!state.locationQueued) message('error', followLocation, error);
     } finally {
+      renderIfChanged();
       state.navigationRunning = false;
-      scheduleLocationReplay();
+      busy(false);
+      if (!state.locationQueued) revealLocationNotice();
     }
   }
-  window.addEventListener('hashchange', followLocation); window.addEventListener('popstate', followLocation);
+
+  let observer, started = false, address = location.href;
+  function requestedDiscussion() {
+    const params = new URLSearchParams(location.search);
+    return params.has('discussionVersion') || params.get('discussionScope') === 'persistent' ||
+      location.hash === '#' + mount.id || location.hash === '#' + heading.id || location.hash.startsWith('#dw-comment-');
+  }
+  function start() {
+    if (started) return;
+    started = true;
+    observer?.disconnect();
+    followLocation();
+  }
+  function syncAddress() {
+    address = location.href;
+    window.dispatchEvent(new Event('dw-discussion-location'));
+  }
+  function navigateDiscussion(url) {
+    history.pushState(null, '', url);
+    syncAddress();
+    followLocation();
+  }
+  function locationChanged() {
+    // Traversing a single entry can fire both popstate and hashchange.
+    if (address === location.href) return;
+    const previous = new URL(address);
+    address = location.href;
+    if (!started) {
+      if (requestedDiscussion()) start();
+    } else if (previous.search !== location.search || location.hash.startsWith('#dw-comment-') ||
+               previous.hash.startsWith('#dw-comment-')) followLocation();
+  }
+  window.addEventListener('hashchange', locationChanged);
+  window.addEventListener('popstate', locationChanged);
   more.addEventListener('click', loadMore);
-  state.navigationRunning = true;
-  loadVersion(context.guideVersion).finally(() => {
-    state.navigationRunning = false;
-    if (state.pages.has(context.guideVersion)) state.locationQueued = true;
-    scheduleLocationReplay();
-  });
+  refresh.addEventListener('click', () => started ? manualRefresh() : start());
+  if (requestedDiscussion() || typeof IntersectionObserver !== 'function') start();
+  else {
+    observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) start();
+    }, { rootMargin: '400px 0px' });
+    observer.observe(mount);
+  }
 })();
 </script>

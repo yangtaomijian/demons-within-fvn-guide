@@ -20,7 +20,7 @@
     for (const [id, defaultValue] of [['scope', 'all']])
       el(id).parentElement.dataset.active = String(el(id).value !== defaultValue);
   }
-  let cursor=null, generation=0, pending=false;
+  let cursor=null, generation=0, pending=false, loadedScope='all';
   const ids=new Set();
   const node=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n;};
   function card(d) {
@@ -34,21 +34,33 @@
     const time=node('time',new Intl.DateTimeFormat(en?'en':'zh-CN',{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.lastActivityAt)));time.dateTime=d.lastActivityAt;
     article.append(meta,title,node('p',d.summary,'summary'),time);return article;
   }
-  async function load(reset) {
+  async function load(reset, scope=el('scope').value) {
     if(pending)return;pending=true;const run=++generation;
-    if(reset){cursor=null;ids.clear();el('discussions').replaceChildren();}
+    const state=el('state');
+    if(reset)el('discussions').before(state);
+    else el('more').after(state);
     for(const id of ['scope','refresh','more'])el(id).disabled=true;
     el('discussions').setAttribute('aria-busy','true');el('state').textContent=words.loading;
     try {
-      const params=new URLSearchParams({guideVersion:config.guideVersion,scope:el('scope').value,limit:'20'});
-      params.set('locale',config.locale);if(cursor)params.set('cursor',cursor);
-      const data=await runtime.transport.readSummary(Object.fromEntries(params));
+      const params={guideVersion:config.guideVersion,scope,limit:'20',locale:config.locale};
+      if(!reset && cursor)params.cursor=cursor;
+      const data=await runtime.readList(signal=>runtime.transport.readSummary(params,signal));
       if(!data.ok||!Array.isArray(data.discussions))throw Error('DISCUSSION_READ_FAILED');if(run!==generation)return;
-      const cards=[];for(const d of data.discussions)if(!ids.has(d.rootCommentId)){cards.push([d.rootCommentId,card(d)]);}
+      const cards=[];for(const d of data.discussions)if(reset||!ids.has(d.rootCommentId)){cards.push([d.rootCommentId,card(d)]);}
+      // Commit the new filter, cards and cursor only after a complete read.
+      if(reset){ids.clear();el('discussions').replaceChildren();loadedScope=scope;}
       for(const [id,article] of cards){ids.add(id);el('discussions').append(article);}
       cursor=data.nextCursor;el('more').hidden=!cursor;el('state').textContent=ids.size?'':words.empty;
-    }catch{el('state').textContent=words.error;}
-    finally{pending=false;for(const id of ['scope','refresh','more'])el(id).disabled=false;el('discussions').setAttribute('aria-busy','false');}
+    }catch(error){
+      state.textContent=error?.name==='TimeoutError'?(en?'Discussions took too long to load.':'讨论加载超时。'):words.error;
+      const retry=node('button',en?'Try again':'重试');
+      retry.type='button';retry.id='retry';
+      retry.addEventListener('click',()=>load(reset,scope));
+      state.append(' ',retry);
+    }finally{
+      el('scope').value=loadedScope;syncFilterAppearance();
+      pending=false;for(const id of ['scope','refresh','more'])el(id).disabled=false;el('discussions').setAttribute('aria-busy','false');
+    }
   }
   el('refresh').addEventListener('click',()=>load(true));el('more').addEventListener('click',()=>load(false));
   for(const id of ['scope'])el(id).addEventListener('change',()=>{syncFilterAppearance();load(true);});

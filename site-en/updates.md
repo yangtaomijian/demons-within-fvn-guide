@@ -9,6 +9,13 @@ include-after-body:
 
 This page records additions and corrections to the guide. Game release dates and guide update dates are listed separately.
 
+## Discussions {#discussion-updates .update-group}
+
+### <time datetime="2026-12-27">27 December 2026</time> {#discussion-loading}
+
+- Comments load as you scroll near the discussion. Links to comments and replies take you straight to the post. If it’s no longer available, you’ll see a notice.
+- If a list takes longer than 8 seconds to load, select “Try again”. You’ll keep the posts already on screen if a refresh in [All discussions](discussions.md) or a request for the next page times out.
+
 ## Layout and navigation {#layout-updates .update-group}
 
 ### <time datetime="2026-12-15">15 December 2026</time> {#home-and-codex}

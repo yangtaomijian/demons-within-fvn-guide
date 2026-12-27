@@ -75,6 +75,7 @@ async function open(browser, locale, width, suffix = '', initialFailure = false)
     Object.defineProperty(window, '__dwDiscussionFixtureTransport', { get: () => transport, set() {} });
   }, { current, historical, initialFailure });
   await page.goto(`${base}/${locale === 'en' ? 'en/' : ''}guide/choices.html${suffix}`);
+  if (!suffix) await page.locator('#dw-public-discussion').scrollIntoViewIfNeeded();
   await page.locator(sel('refresh')).waitFor(); await settled(page);
   return page;
 }

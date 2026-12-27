@@ -53,8 +53,23 @@
   const productionHost = location.hostname === 'demons-within.carambi.com';
   const transport = localHost ? window.__dwDiscussionFixtureTransport ?? null :
     (stagingHost || productionHost) ? window.__dwDiscussionRemoteTransport ?? null : null;
+  // One deadline per list page, including response.json() and lookup pages.
+  // Race as well as abort so a transport ignoring the signal cannot hold the UI.
+  async function readList(operation) {
+    const controller = new AbortController();
+    let timer;
+    try {
+      const timeout = new Promise((_, reject) => {
+        timer = setTimeout(() => {
+          reject(new DOMException('Discussion read timed out', 'TimeoutError'));
+          controller.abort();
+        }, 8000);
+      });
+      return await Promise.race([operation(controller.signal), timeout]);
+    } finally { clearTimeout(timer); }
+  }
   window.__dwDiscussionRuntime = Object.freeze({
-    getContext, getContentHash, transport, mode: transport ?
+    getContext, getContentHash, readList, transport, mode: transport ?
       (localHost ? 'fixture' : stagingHost ? 'staging-read' : 'production') : 'inactive',
   });
   const context = getContext();
