@@ -658,6 +658,7 @@
       const detail = locatorPanels[slot.category].querySelector('.dw-memory-detail');
       const heading = el('h3', '', record.name);
       heading.id = id; // Fragment identifies the selected record, not a table row.
+      window.__dwShare?.anchor(heading, id);
       const meta = el('p', 'dw-memory-detail-meta', `${norm(memoryTabs.buttons[slot.category].textContent)} · ${english ? `Page ${slot.page+1}` : `第 ${slot.page+1} 页`}`);
       const body = el('div', 'dw-memory-detail-body'); body.innerHTML = record.detail;
       detail.replaceChildren(heading, meta, body);

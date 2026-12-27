@@ -113,6 +113,7 @@ format:
       - ../assets/dw-search.html
       - ../assets/dw-discussion-remote.html
       - ../assets/dw-discussion-runtime.html
+      - ../assets/dw-share.html
       - ../assets/dw-discussion-ui.html
       - ../assets/dw-discussion-hub.html
       - ../assets/dw-feedback-ui.html

@@ -1,0 +1,135 @@
+<script>
+(() => {
+  'use strict';
+  const main = document.getElementById('quarto-document-content');
+  if (!main) return;
+  const en = document.documentElement.lang === 'en';
+  const words = en ? {
+    page: 'Share this page', section: 'Share this section', paragraph: 'Share this paragraph',
+    entry: 'Share this entry', comment: 'Share this comment', reply: 'Share this reply', share: 'Share',
+    copy: 'Copy link', copied: 'Link copied', manual: 'Select and copy this link', close: 'Close',
+    system: 'System share', preview: 'Local preview'
+  } : {
+    page: '分享本页', section: '分享本节', paragraph: '分享本段', entry: '分享条目',
+    comment: '分享这条评论', reply: '分享这条回复', share: '分享',
+    copy: '复制链接', copied: '链接已复制', manual: '请手动复制链接', close: '关闭',
+    system: '系统分享', preview: '本地预览'
+  };
+  const local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+  const native = typeof navigator.share === 'function';
+  const button = (label, cls, run) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = cls; b.textContent = label;
+    b.addEventListener('click', event => { event.preventDefault(); run(); });
+    return b;
+  };
+
+  const bar = document.createElement('aside');
+  bar.className = 'dw-share-result'; bar.hidden = true;
+  bar.setAttribute('aria-label', words.share);
+  const status = document.createElement('span');
+  status.setAttribute('role', 'status');
+  const field = document.createElement('textarea');
+  field.readOnly = true; field.rows = 3;
+  field.setAttribute('aria-label', words.manual);
+  field.addEventListener('click', () => field.select());
+  let active, timer;
+  function close() {
+    clearTimeout(timer);
+    if (bar.contains(document.activeElement)) active?.origin.focus({preventScroll:true});
+    bar.hidden = true; active = null; field.value = '';
+  }
+  function dismissLater() {
+    clearTimeout(timer);
+    if (field.hidden && !bar.matches(':focus-within,:hover')) timer = setTimeout(close, 5500);
+  }
+  function show(item, manual) {
+    if (active !== item) return;
+    status.textContent = (manual ? words.manual : words.copied) + (local ? ' · ' + words.preview : '');
+    field.hidden = !manual; field.value = manual ? item.url : '';
+    bar.hidden = false;
+    if (manual) { field.focus({preventScroll:true}); field.select(); }
+    dismissLater();
+  }
+  async function copy(item) {
+    try { await navigator.clipboard.writeText(item.url); show(item, false); }
+    catch { show(item, true); }
+  }
+  async function share(item) {
+    try {
+      await navigator.share({url:item.url});
+      if (active === item) close();
+    } catch (error) {
+      if (active !== item) return;
+      if (error?.name === 'AbortError') close();
+      else await copy(item);
+    }
+  }
+  bar.append(status, button(words.copy, 'dw-share-copy', () => copy(active)));
+  if (native) bar.append(button(words.system, 'dw-share-system', () => share(active)));
+  const exit = button('×', 'dw-share-close', close);
+  exit.setAttribute('aria-label', words.close);
+  bar.append(exit, field);
+  bar.addEventListener('mouseenter', () => clearTimeout(timer));
+  bar.addEventListener('mouseleave', dismissLater);
+  bar.addEventListener('focusin', () => clearTimeout(timer));
+  bar.addEventListener('focusout', () => queueMicrotask(dismissLater));
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !bar.hidden) close(); });
+  document.body.append(bar);
+
+  // Only the guide path and an authored anchor or a scoped discussion ID leave the page.
+  function pageUrl(path = location.pathname) {
+    const url = new URL(location.origin);
+    url.pathname = path.replace(/\/index\.html$/, '/');
+    return url;
+  }
+  function action(type, url) {
+    const discussion = type === 'reply' || type === 'comment';
+    const style = discussion ? 'dw-share-comment dw-discussion-action' : type === 'page' ? 'dw-share-page' : 'dw-share-anchor';
+    const b = button(discussion ? words.share : type === 'page' ? words.page : '', 'dw-share ' + style, () => {
+      close();
+      active = { origin:b, url:url.href };
+      if (native && matchMedia('(pointer: coarse)').matches) share(active);
+      else copy(active);
+    });
+    if (!discussion) {
+      const icon = document.createElement('i');
+      icon.className = type === 'page' ? 'bi bi-box-arrow-up' : 'bi bi-link-45deg';
+      icon.setAttribute('aria-hidden','true'); b.prepend(icon);
+    }
+    b.title = words[type] + (local ? ' · ' + words.preview : '');
+    b.setAttribute('aria-label', words[type]);
+    return b;
+  }
+  function anchor(host, id, type = 'entry') {
+    const url = pageUrl(); url.hash = encodeURIComponent(id);
+    host.classList.add('dw-share-unit');
+    host.append(action(type, url));
+  }
+  function comment(root, id, path = location.pathname) {
+    const url = pageUrl(path);
+    if (root.discussionScope === 'persistent') url.searchParams.set('discussionScope', 'persistent');
+    else url.searchParams.set('discussionVersion', root.guideVersion);
+    url.hash = 'dw-comment-' + id;
+    return action(id === (root.rootCommentId || root.id) ? 'comment' : 'reply', url);
+  }
+  window.__dwShare = Object.freeze({anchor, comment});
+  main.querySelector('#title-block-header .quarto-title')?.append(action('page', pageUrl()));
+  for (const h of main.querySelectorAll('section[id] > :is(h2,h3,h4,h5,h6)[data-anchor-id]')) {
+    if (h.closest('.dw-entry') || h.dataset.anchorId !== h.parentElement.id) continue;
+    anchor(h, h.parentElement.id, 'section');
+  }
+  // Pandoc can put a paragraph's ID on its enclosing fenced div.
+  for (const p of main.querySelectorAll('section[id] > p[id], main > p[id], section > div[id]:not([class]) > p:only-child')) {
+    const id = p.id || p.parentElement.id;
+    if (!id.startsWith('dw-') && !p.closest('form,nav,aside,dialog')) anchor(p, id, 'paragraph');
+  }
+  for (const note of main.querySelectorAll('.callout[id]:not([id^="callout-"])')) {
+    const title = note.querySelector(':scope > .callout-header > .callout-title-container');
+    if (title && !title.closest('[data-bs-toggle]')) anchor(title, note.id, 'section');
+  }
+  for (const marker of main.querySelectorAll('p > span[id^="mem-"], td > span[id^="sprite-"]')) {
+    anchor(marker.parentElement, marker.id, marker.closest('p') ? 'paragraph' : 'entry');
+  }
+})();
+</script>

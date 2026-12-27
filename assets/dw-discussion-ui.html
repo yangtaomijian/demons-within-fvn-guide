@@ -591,9 +591,11 @@
         const replyAction = make('button', 'dw-discussion-action dw-discussion-reply-action', words.reply);
         replyAction.type = 'button'; replyAction.disabled = state.pending || state.posting;
         replyAction.dataset.replyToCommentId = comment.id; replyAction.dataset.rootCommentId = root.id;
+        describeDraft(replyAction, draftKey(`reply:${comment.id}`, root));
         replyAction.addEventListener('click', () => openComposer(`reply:${comment.id}`, replyAction));
         actions.append(replyAction);
       }
+      if (window.__dwShare) actions.append(window.__dwShare.comment(root, comment.id));
       if (reportEnabled) {
         const reportAction = make('button', 'dw-discussion-action dw-discussion-report-action', words.report);
         reportAction.type = 'button';
@@ -841,11 +843,155 @@
   let token = null;
   let widgetGeneration = 0;
   const points = value => Array.from(value).length;
-  function saveDraft() {
-    if (state.activeTarget) state.drafts.set(state.activeTarget,
-      { name: nameInput.value, body: bodyInput.value, subscriptionOptin: subscriptionOptin.checked,
-        subscriptionEmail: subscriptionEmail.value, subscriptionProof: draftSubscriptionProof });
+  const en = context.locale === 'en';
+  const draftWords = en ? {
+    start: 'Ask about this scene or share your experience…', reply: 'Write a reply…',
+    resume: 'Continue draft', resumeReply: 'Continue reply', clear: 'Clear draft',
+    confirm: 'Clear the text of this draft on this device?', restored: 'Draft restored from this device.',
+    saved: 'Text saved on this device for 7 days.', unavailable: 'Couldn’t save on this device. Copy your text before leaving.'
+  } : {
+    start: '有哪里卡住了？也欢迎聊聊这段剧情…', reply: '写下想回复的话…',
+    resume: '继续草稿', resumeReply: '继续回复', clear: '清除草稿',
+    confirm: '清除这份草稿在本机保存的正文？', restored: '已恢复本机草稿。',
+    saved: '正文在本机保留 7 天。', unavailable: '本机无法保存草稿，离开前请复制正文。'
+  };
+  const draftPrefix = 'carambi:demons-within:draft:v1:';
+  const lifetime = 7 * 86400000;
+  const draftNotice = make('div', 'dw-draft-notice');
+  const draftInfo = make('span');
+  const discard = make('button', 'dw-discussion-action dw-draft-clear', draftWords.clear);
+  discard.type = 'button'; draftNotice.hidden = true;
+  draftNotice.append(draftInfo, discard);
+  bodyError.after(draftNotice);
+  let activeKey = null;
+  function draftKey(target, root) {
+    const scope = root?.discussionScope === 'persistent' ? 'persistent' : 'version';
+    const version = target === 'root' ? context.guideVersion :
+      scope === 'persistent' ? root.guideVersion : state.activeVersion;
+    return draftPrefix + [context.guideVersion, context.locale, context.pageKey, scope,
+      version, target].join(':');
   }
+  function storedBody(key) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return '';
+      const draft = JSON.parse(raw);
+      if (typeof draft?.body === 'string' && Number.isFinite(draft.expires) && draft.expires > Date.now()) return draft.body;
+      localStorage.removeItem(key);
+    } catch { /* Storage is optional. */ }
+    return '';
+  }
+  function describeDraft(opener, key) {
+    if (!opener) return;
+    const exists = Boolean((state.drafts.get(key)?.body ?? storedBody(key)).trim());
+    opener.textContent = opener === rootAction ? (exists ? draftWords.resume : words.add)
+      : (exists ? draftWords.resumeReply : words.reply);
+  }
+  function saveDraft(event) {
+    if (!state.activeTarget) return;
+    // Keep the existing in-document form state separate from the durable text.
+    const body = bodyInput.value;
+    state.drafts.set(activeKey, { name:nameInput.value, body, subscriptionOptin:subscriptionOptin.checked,
+      subscriptionEmail:subscriptionEmail.value, subscriptionProof:draftSubscriptionProof });
+    if (event?.target !== bodyInput) return;
+    draftNotice.hidden = !body.trim();
+    try {
+      if (draftNotice.hidden) localStorage.removeItem(activeKey);
+      else localStorage.setItem(activeKey, JSON.stringify({body, expires:Date.now() + lifetime}));
+      draftInfo.textContent = draftWords.saved;
+    } catch {
+      draftNotice.hidden = false;
+      draftInfo.textContent = draftWords.unavailable;
+    }
+    describeDraft(state.opener, activeKey);
+  }
+  if (writeEnabled) {
+    try {
+      for (const key of Object.keys(localStorage)) if (key.startsWith(draftPrefix)) storedBody(key);
+    } catch { /* Continue with in-memory drafts when storage is blocked. */ }
+    describeDraft(rootAction, draftKey('root'));
+    discard.addEventListener('click', () => {
+      if (!state.activeTarget || state.posting || !window.confirm(draftWords.confirm)) return;
+      bodyInput.value = '';
+      bodyInput.dispatchEvent(new Event('input', {bubbles:true}));
+      fieldError(bodyInput, bodyError, '');
+      bodyInput.focus();
+    });
+  }
+  // Composer inserts are plain text, independent of reactions on published comments.
+  function expressionPicker() {
+    const groups = [
+      ['Emoji', ['🙂','😂','🥹','😭','🥰','😳','🤔','👀','🙏','🤝','👍','❤️','🐾','🐺','🐻','🐯','🐱','🐶','😅','🤗','🎉','✨','😴','😮']],
+      [en ? 'Emoticons' : '颜文字', [':)',';)',':D',':P',':(',':O','XD','<3',':3','>:3','UwU','OwO',';w;','T_T','^-^','TwT',
+        ':-)',';-)','^_^',":')",":'(",':/',':|','D:','x3','owo','>w<','^w^','o_O',':>','-_-','B)',
+        '(=・ω・=)','(｡･ω･｡)','(๑•̀ㅂ•́)و✧','(≧▽≦)','(つд⊂)','(╯°□°)╯','(・∀・)','( ˘ω˘ )']]
+    ];
+    const button = (text, cls, click) => {
+      const b = make('button', cls, text);
+      b.type = 'button'; b.addEventListener('click', click);
+      return b;
+    };
+    const panel = make('div', 'dw-expressions');
+    panel.id = 'dw-expressions'; panel.hidden = true;
+    panel.setAttribute('role', 'group');
+    panel.setAttribute('aria-label', en ? 'Insert emoji or emoticons' : '插入表情或颜文字');
+    const tabs = make('div', 'dw-expression-categories');
+    const grid = make('div', 'dw-expression-grid');
+    let current = 0;
+    function close() {
+      panel.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+    function dismiss() { close(); toggle.focus({preventScroll:true}); }
+    const toggle = button(en ? '☺ Emoji & emoticons' : '☺ 表情', 'dw-discussion-action dw-expression-toggle', () => {
+      if (!panel.hidden) return close();
+      panel.hidden = false;
+      toggle.setAttribute('aria-expanded', 'true');
+      tabs.children[current].focus({preventScroll:true});
+      panel.scrollIntoView({block:'nearest', behavior:'instant'});
+    });
+    toggle.setAttribute('aria-controls', panel.id);
+    toggle.setAttribute('aria-expanded', 'false');
+    function insert(value) {
+      if (state.posting || !state.activeTarget) return;
+      const {selectionStart:start, selectionEnd:end, value:text} = bodyInput;
+      if (points(text.slice(0,start) + value + text.slice(end)) > 2000) {
+        fieldError(bodyInput, bodyError, words.bodyLong);
+        return;
+      }
+      bodyInput.setRangeText(value, start, end, 'end');
+      bodyInput.dispatchEvent(new Event('input', {bubbles:true}));
+      if (bodyInput.selectionEnd === bodyInput.value.length) bodyInput.scrollTop = bodyInput.scrollHeight;
+    }
+    function select(index) {
+      current = index;
+      groups.forEach((_, i) => tabs.children[i].setAttribute('aria-pressed', String(i === index)));
+      grid.dataset.group = String(index);
+      grid.replaceChildren(...groups[index][1].map(value =>
+        button(value, value.length > 4 ? 'dw-expression-wide' : '', () => insert(value))));
+      grid.scrollTop = 0;
+    }
+    groups.forEach(([name], i) => tabs.append(button(name, '', () => select(i))));
+    const exit = button('×', 'dw-expression-close', dismiss);
+    exit.setAttribute('aria-label', en ? 'Close emoji picker' : '收起表情');
+    tabs.append(exit); panel.append(tabs, grid);
+    bodyError.after(toggle, panel);
+    select(0);
+    bodyInput.addEventListener('input', () => {
+      if (bodyError.textContent && points(bodyInput.value) <= 2000) fieldError(bodyInput, bodyError, '');
+    });
+    document.addEventListener('keydown', event => {
+      if (panel.hidden || event.key !== 'Escape') return;
+      event.preventDefault(); dismiss();
+    });
+    const outside = event => {
+      if (!panel.hidden && !panel.contains(event.target) && !toggle.contains(event.target)) close();
+    };
+    document.addEventListener('click', outside);
+    document.addEventListener('keyup', event => { if (event.key === 'Tab') outside(event); });
+    return {toggle, close};
+  }
+  const expressions = writeEnabled && expressionPicker();
   function fieldError(input, messageNode, messageText) {
     messageNode.textContent = messageText || '';
     if (messageText) input.setAttribute('aria-invalid', 'true');
@@ -930,6 +1076,7 @@
   function closeComposer(restoreFocus = true) {
     if (!state.activeTarget) return;
     saveDraft();
+    expressions.close();
     const opener = state.opener;
     state.activeTarget = null; state.opener = null; state.activeReplyRootId = null; state.activeReplyScope = null; state.replyUnavailable = false;
     clearWidget();
@@ -946,6 +1093,9 @@
     } else {
       const targetId = state.activeTarget.slice(6);
       const item = findReplyContext(targetId);
+      if ((item || state.activeReplyScope === 'current') && draftKey(state.activeTarget, item?.root) !== activeKey) {
+        closeComposer(false); return;
+      }
       const target = document.getElementById(`dw-comment-${targetId}`);
       const action = target?.querySelector(':scope > .dw-discussion-actions > .dw-discussion-reply-action');
       if (!canReplyTo(item) || !action) {
@@ -980,7 +1130,11 @@
     state.activeTarget = target; state.opener = opener; state.replyUnavailable = false;
     const replyContext = target.startsWith('reply:') ? findReplyContext(target.slice(6)) : null;
     state.activeReplyRootId = replyContext?.root.id ?? null; state.activeReplyScope = replyContext?.scope ?? null;
-    const draft = state.drafts.get(target);
+    activeKey = draftKey(target, replyContext?.root);
+    const draft = state.drafts.get(activeKey) ?? { body:storedBody(activeKey) };
+    bodyInput.placeholder = target === 'root' ? draftWords.start : draftWords.reply;
+    draftNotice.hidden = !draft.body.trim();
+    draftInfo.textContent = storedBody(activeKey) === draft.body ? draftWords.restored : draftWords.unavailable;
     nameInput.value = draft?.name ?? ''; bodyInput.value = draft?.body ?? '';
     subscriptionOptin.checked = draft?.subscriptionOptin === true;
     subscriptionEmail.value = draft?.subscriptionEmail ?? ''; draftSubscriptionProof = draft?.subscriptionProof ?? null;
@@ -1106,6 +1260,7 @@
     const usedToken = token;
     token = null;
     state.posting = true; updateSubmit(); cancel.disabled = true;
+    expressions.close(); expressions.toggle.disabled = discard.disabled = bodyInput.readOnly = true;
     subscriptionOptin.disabled = subscriptionEmail.disabled = true;
     refresh.disabled = true;
     versionButtons.querySelectorAll('button').forEach(button => { button.disabled = true; });
@@ -1125,7 +1280,13 @@
     try {
       const posted = await runtime.transport.postComment(payload);
       if (posted?.httpStatus !== 201) throw Error('DISCUSSION_POST_FAILED');
-      state.drafts.delete(target); state.uncertainTargets.delete(target);
+      state.drafts.delete(activeKey); state.uncertainTargets.delete(target);
+      try {
+        // A different tab may have saved newer text while this post was pending.
+        if (storedBody(activeKey) === payload.body) localStorage.removeItem(activeKey);
+      } catch { /* A storage error cannot change a successful post. */ }
+      describeDraft(state.opener, activeKey);
+      draftNotice.hidden = true; bodyInput.value = '';
       state.activeTarget = null; state.opener = null; state.activeReplyRootId = null; state.activeReplyScope = null; state.replyUnavailable = false;
       clearWidget(); composerHost.hidden = true; comments.before(composerHost);
       postNotice.textContent = target === 'root' ? words.rootSuccess : words.replySuccess;
@@ -1164,6 +1325,7 @@
       }
     } finally {
       state.posting = false; cancel.disabled = false;
+      expressions.toggle.disabled = discard.disabled = bodyInput.readOnly = false;
       subscriptionOptin.disabled = subscriptionEmail.disabled = false;
       updateSubmit();
       refresh.disabled = state.pending;

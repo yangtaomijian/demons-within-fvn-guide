@@ -1,4 +1,4 @@
-/* Guide discussion; all selectors stay within its mount. */
+/* Guide discussion, composer and sharing controls. */
 #dw-public-discussion[hidden] { display: none !important; }
 #dw-public-discussion {
   grid-column: 1 / -1;
@@ -292,3 +292,69 @@
 #dw-public-discussion .dw-discussion-subscription-status { margin:.35rem 0; }
 #dw-public-discussion .dw-discussion-subscription-actions { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.5rem; }
 #dw-public-discussion .dw-discussion-subscription-panel:focus-visible { outline:2px solid var(--dw-primary); outline-offset:2px; }
+
+/* Page and section links use the existing guide column and chapter rings. */
+.dw-share, .dw-share-result button {
+  display:inline-flex; align-items:center; justify-content:center; gap:.45rem;
+  color:var(--dw-primary); font:500 .86rem/1.3 system-ui,sans-serif;
+  padding:.45rem .7rem; border:1px solid var(--dw-border-strong); border-radius:8px;
+  background:var(--dw-surface); cursor:pointer; min-height:44px; min-width:44px;
+}
+.dw-share:hover, .dw-share-result button:hover { background:var(--dw-surface-hover); }
+.dw-share i { font-size:1.05rem; line-height:1; pointer-events:none; }
+body:not(.dw-home) #title-block-header .quarto-title:has(.dw-share-page) {
+  display:flex; align-items:center; justify-content:space-between; gap:.75rem;
+}
+.dw-share-page { flex:none; white-space:nowrap; }
+.dw-home .dw-share-page { margin-block:.25rem .55rem; }
+body.nav-fixed #quarto-content #quarto-document-content .dw-share-unit {
+  position:relative; padding-right:2.75rem !important;
+}
+#quarto-document-content .dw-share-anchor {
+  position:absolute; inset-inline-end:0; top:50%; transform:translateY(-50%);
+  border:0; background:none; padding:0; color:var(--dw-primary);
+}
+#quarto-document-content .dw-share-anchor i { font-size:1.3rem; }
+#quarto-document-content .dw-share-anchor:hover { background:var(--dw-primary-soft); }
+body.nav-fixed #quarto-content #quarto-document-content .dw-share-unit > .anchorjs-link {
+  right:2.6rem !important; top:100%; transform:translateY(-.35rem);
+}
+#dw-discussion-hub .dw-share-comment { margin-inline-start:auto; font-size:.84rem; color:var(--dw-primary); }
+.dw-share-result {
+  position:fixed; z-index:1120; left:50%; transform:translateX(-50%); bottom:calc(1rem + env(safe-area-inset-bottom));
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:.5rem;
+  width:max-content; max-width:calc(100vw - 2rem); max-height:80vh; overflow:auto;
+  border:1px solid var(--dw-border-strong); border-radius:12px; padding:.65rem;
+  background:var(--dw-surface); color:var(--dw-text); box-shadow:0 6px 28px #0003;
+  font:500 .9rem/1.5 system-ui,sans-serif; box-sizing:border-box;
+}
+.dw-share-result span { padding-inline:.35rem; }
+.dw-share-result .dw-share-close { font-size:1.35rem; border:0; }
+.dw-share-result textarea { width:100%; min-width:0; flex:1 0 100%; border:1px solid var(--dw-border-strong); border-radius:6px; background:var(--dw-bg); color:var(--dw-text); padding:.45rem; font-size:1rem; }
+.dw-share-result[hidden], .dw-share-result textarea[hidden] { display:none!important; }
+@media(max-width:600px) {
+  .dw-share-page { font-size:0; gap:0; padding:0; }
+  .dw-share-result span { flex-basis:100%; text-align:center; }
+  .dw-share-result button { padding-inline:.45rem; }
+  body.nav-fixed:not(.dw-home) #quarto-content #quarto-document-content section:not(.update-group) > :is(h2,h3).dw-share-unit {
+    padding-right:1.5rem !important;
+  }
+  #quarto-document-content section:not(.update-group) > :is(h2,h3) > .dw-share-anchor { inset-inline-end:-1rem; }
+}
+
+/* Text drafts and the inline expression picker stay inside the composer. */
+#dw-public-discussion .dw-discussion-input::placeholder { color:var(--dw-text-faint); opacity:1; }
+#dw-public-discussion .dw-draft-notice { display:flex; align-items:center; gap:.35rem; flex-wrap:wrap; color:var(--dw-text-soft); font-size:.84rem; }
+#dw-public-discussion .dw-draft-clear { margin-inline-start:auto; }
+#dw-public-discussion .dw-expression-toggle { justify-self:start; }
+#dw-public-discussion .dw-expressions { min-width:0; padding:.4rem; background:var(--dw-surface); border:1px solid var(--dw-border); border-radius:8px; }
+#dw-public-discussion :is(.dw-draft-notice,.dw-expressions)[hidden] { display:none!important; }
+#dw-public-discussion .dw-expression-categories { display:flex; flex-wrap:wrap; gap:.25rem; padding-bottom:.3rem; border-bottom:1px solid var(--dw-border); }
+#dw-public-discussion .dw-expressions button { padding:.25rem .4rem; min-width:44px; min-height:44px; color:var(--dw-text); background:transparent; border:0; border-radius:6px; font:500 .86rem/1.35 system-ui,sans-serif; overflow-wrap:anywhere; cursor:pointer; }
+#dw-public-discussion .dw-expression-close { margin-inline-start:auto; font-size:1.3rem; }
+#dw-public-discussion .dw-expression-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(44px,1fr)); padding:.25rem; max-height: min(34vh, 15rem); overflow:auto; overscroll-behavior:contain; }
+#dw-public-discussion .dw-expression-grid[data-group="0"] button { font-size:1.35rem; }
+#dw-public-discussion .dw-expression-grid[data-group="1"] button { padding-inline:.1rem; white-space:nowrap; }
+#dw-public-discussion .dw-expression-wide { grid-column:span 3; }
+#dw-public-discussion .dw-expressions button:is(:hover,[aria-pressed="true"]) { color:var(--dw-primary); background:var(--dw-primary-soft); }
+#dw-public-discussion .dw-expressions button:focus-visible { outline-offset:-2px; }

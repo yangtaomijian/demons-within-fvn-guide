@@ -13,6 +13,8 @@ This page records additions and corrections to the guide. Game release dates and
 
 ### <time datetime="2026-12-27">27 December 2026</time> {#discussion-loading}
 
+- Share a page, a section or entry with a link icon, or an individual comment or reply. Only the link is shared.
+- You can insert several emoji or emoticons in a row. This browser saves only your draft text for 7 days after your last edit. Select “Continue draft” or “Continue reply” to finish it or clear it.
 - Comments load as you scroll near the discussion. Links to comments and replies take you straight to the post. If it’s no longer available, you’ll see a notice.
 - If a list takes longer than 8 seconds to load, select “Try again”. You’ll keep the posts already on screen if a refresh in [All discussions](discussions.md) or a request for the next page times out.
 
