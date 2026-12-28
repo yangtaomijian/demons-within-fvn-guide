@@ -183,7 +183,7 @@
     },
     async readSummary(request, signal) {
       const url = new URL(endpoint + '/summary');
-      for (const key of ['guideVersion', 'scope', 'locale', 'cursor', 'limit', ...(community ? ['category','unresolved'] : [])])
+      for (const key of ['guideVersion', 'scope', 'locale', 'cursor', 'limit', ...(community ? ['category','unresolved','q','author','kind','source','since','until','safe','lang'] : [])])
         if (request[key] !== null && request[key] !== undefined && request[key] !== '') url.searchParams.set(key, request[key]);
       const response = await fetch(url, { method: 'GET', mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer', signal });
       if (!response.ok) throw Error('DISCUSSION_READ_FAILED');

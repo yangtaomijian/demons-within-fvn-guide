@@ -15,6 +15,50 @@
 
   const root = new URL(offset, document.baseURI);
   const lang = document.documentElement.lang.toLowerCase().startsWith('en') ? 'en' : 'zh';
+  // Carry the query in a local fragment only after an explicit click.
+  const choice = document.createElement('div');
+  choice.className = 'guide-discussion-choice';
+  const ask = document.createElement('button');
+  ask.type = 'button';
+  ask.className = 'guide-discussion-search';
+  ask.textContent = lang === 'en' ? 'Search discussions' : '去讨论区搜索';
+  const note = lang === 'en' ? 'Player comments may contain spoilers.' : '玩家留言仅供参考，可能含剧透。';
+  const shorter = lang === 'en' ? 'Use 64 characters or fewer to search discussions.' : '想搜讨论区，请先把关键词缩短到 64 个字符以内。';
+  function showChoice(after, field) {
+    const query = field?.value.trim();
+    if (!after || !query) { choice.remove(); return; }
+    if (query.length > 64) {
+      if (choice.textContent !== shorter) choice.textContent = shorter;
+    } else if (choice.firstChild !== ask) {
+      choice.replaceChildren(ask, note);
+    }
+    ask.onclick = () => {
+      const term = field.value.trim();
+      if (!term || term.length > 64) return;
+      const url = new URL('discussions.html', root);
+      url.hash = 'discussion-search=' + encodeURIComponent(term);
+      document.querySelector('.aa-DetachedContainer .aa-DetachedCancelButton')?.click();
+      location.assign(url);
+    };
+    if (after.nextElementSibling !== choice) after.after(choice);
+  }
+  function syncChoice() {
+    showChoice(document.querySelector('.aa-DetachedContainer .quarto-search-no-results:not(.no-query)'),
+      document.querySelector('.aa-DetachedContainer .aa-Input'));
+  }
+  const searchObserver = new MutationObserver(syncChoice);
+  function watchPanel() {
+    searchObserver.disconnect();
+    const panel = document.querySelector('.aa-DetachedContainer');
+    if (panel) {
+      searchObserver.observe(panel, {childList:true, subtree:true, attributeFilter:['class']});
+      panel.addEventListener('input', syncChoice);
+    }
+    syncChoice();
+  }
+  new MutationObserver(watchPanel).observe(document.body, {attributeFilter:['class']});
+  watchPanel();
+
   const escapeHTML = text => String(text).replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[char]);
@@ -65,37 +109,8 @@
       state.status = 'native';
       return;
     }
-    let prepared;
-    let pending;
-    const preparedIndexes = new WeakSet();
-    window.readSearchData = async function () {
-      if (prepared) return prepared;
-      if (!pending) {
-        pending = fetch(new URL('search.json', root), { credentials: 'same-origin' })
-          .then(response => {
-            if (!response.ok) throw new Error('Search index HTTP ' + response.status);
-            return response.json();
-          })
-          .then(records => core.prepare(records, lang))
-          .then(index => {
-            preparedIndexes.add(index);
-            prepared = index;
-            return index;
-          })
-          .finally(() => { pending = undefined; });
-      }
-      try {
-        return await pending;
-      } catch (_) {
-        // The next query retries v2; this query can still use native Quarto.
-        return nativeRead();
-      }
-    };
-    window.fuseSearch = async function (query, index, options) {
-      if (!Array.isArray(index) || !preparedIndexes.has(index)) {
-        return nativeSearch(query, index, options);
-      }
-      try {
+    window.guidePrepare7 = records => core.prepare(records, lang);
+    window.guideSearch7 = async function (query, index, options) {
         const results = core.search(query, index, lang);
         const limit = Number.isFinite(options?.limit) ? options.limit : results.length;
         return results.slice(0, limit).map(result => ({
@@ -104,9 +119,6 @@
           href: result.href,
           text: visibleHighlight(result.text, query, core),
         }));
-      } catch (_) {
-        return nativeSearch(query, await nativeRead(), options);
-      }
     };
     state.status = 'ready';
   }

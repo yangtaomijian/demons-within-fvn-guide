@@ -69,9 +69,9 @@
     } finally { clearTimeout(timer); }
   }
   const english = document.documentElement.lang === 'en';
-  const categories = english ? { help:'Help', tip:'Tip', story:'Story', other:'Other' } :
-    { help:'求助', tip:'心得', story:'剧情', other:'其他' };
-  const spoilers = english ? { story:'Story spoilers', ending:'Ending spoilers' } : { story:'剧情剧透', ending:'结局剧透' };
+  const categories = english ? { help:'Help', tip:'Tips', story:'Story discussion', other:'Other' } :
+    { help:'求助', tip:'技巧', story:'剧情讨论', other:'其他' };
+  const spoilers = english ? { story:'Story spoilers', ending:'Ending spoilers' } : { story:'后续剧情', ending:'结局剧透' };
   window.__dwDiscussionRuntime = Object.freeze({
     community:transport?.community === true, categories, spoilers,
     getContext, getContentHash, readList, transport, mode: transport ?

@@ -8,6 +8,7 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import struct
 import sys
 import xml.etree.ElementTree as ET
 from urllib.parse import unquote, urljoin, urlsplit
@@ -38,7 +39,7 @@ SOCIAL_IMAGES = {
     "zh-CN": "assets/social/demons-within-zh-d28493379097.png",
     "en": "assets/social/demons-within-en-6fc420d4203f.png",
 }
-# Keep legacy card bytes at historical URLs; new homepage cards use fingerprinted URLs.
+# Keep legacy card bytes at historical URLs; new cards use fingerprinted URLs.
 SOCIAL_IMAGE_ALIASES = {
     "assets/social/demons-within-public-14.6-zh.png": "assets/social/demons-within-zh.png",
     "en/assets/social/demons-within-public-14.6-en.png": "en/assets/social/demons-within-en.png",
@@ -80,6 +81,8 @@ class Page(HTMLParser):
         elif tag == "link":
             self.links.append(data)
         elif tag == "title":
+            if self.title:
+                raise AssertionError("duplicate title")
             self._in_title = True
             self._title_chunks = []
         if self._in_body and data.get("id"):
@@ -163,6 +166,10 @@ def verify_metadata() -> dict[Path, Page]:
     if actual != set(expected):
         raise AssertionError(f"content page set mismatch: {sorted(str(p.relative_to(SITE)) for p in actual)}")
 
+    # The ordinary page title and description remain independent of the share card.
+    previews = json.loads(Path(__file__).with_name("share-previews.json").read_text(encoding="utf-8"))
+    if set(previews["pages"]) != {path.relative_to(SITE).as_posix() for path in expected}:
+        raise AssertionError("Share preview page set mismatch")
     parsed: dict[Path, Page] = {}
     for path, (logical, root, language, locale) in expected.items():
         page = parse(path)
@@ -173,13 +180,24 @@ def verify_metadata() -> dict[Path, Page]:
         if not page.title:
             raise AssertionError(f"{path}: missing title")
         description = one_meta(page, "description", path)
+        approved = previews["pages"][path.relative_to(SITE).as_posix()]
+        if page.title != approved["title"] or description != approved["description"]:
+            raise AssertionError(f"{path}: page title or description mismatch")
+        share_title = approved.get("share_title", page.title)
+        share_description = approved.get("share_description", description)
+        alt = previews["image_alt"]["en" if language == "en" else "zh"]
         canonicals = rel_links(page, "canonical")
         if len(canonicals) != 1 or canonicals[0].get("href") != canonical:
             raise AssertionError(f"{path}: canonical mismatch")
 
         for key, expected_value in (
-            ("og:title", page.title),
-            ("og:description", description),
+            ("og:type", "website"),
+            ("og:title", share_title),
+            ("og:description", share_description),
+            ("og:image:type", "image/png"),
+            ("og:image:width", "1200"),
+            ("og:image:height", "630"),
+            ("og:image:alt", alt),
             ("og:url", canonical),
             ("og:locale", locale),
             ("og:site_name", EN_SITE_NAME if language == "en" else ZH_SITE_NAME),
@@ -187,29 +205,27 @@ def verify_metadata() -> dict[Path, Page]:
             if one_meta(page, key, path, property_key=True) != expected_value:
                 raise AssertionError(f"{path}: {key} mismatch")
         for key, expected_value in (
-            ("twitter:card", "summary_large_image" if logical == "index.html" else "summary"),
-            ("twitter:title", page.title),
-            ("twitter:description", description),
+            ("twitter:card", "summary_large_image"),
+            ("twitter:title", share_title),
+            ("twitter:description", share_description),
+            ("twitter:image:alt", alt),
         ):
             if one_meta(page, key, path) != expected_value:
                 raise AssertionError(f"{path}: {key} mismatch")
 
-        if logical == "index.html":
-            image = SOCIAL_IMAGES[language]
-            image_url = root + image
-            if one_meta(page, "og:image", path, property_key=True) != image_url:
-                raise AssertionError(f"{path}: Open Graph image mismatch")
-            if one_meta(page, "twitter:image", path) != image_url:
-                raise AssertionError(f"{path}: Twitter image mismatch")
-            source_image = ROOT / ("site-en" if language == "en" else "") / image
-            published_image = SITE / ("en" if language == "en" else "") / image
-            if not source_image.is_file() or not published_image.is_file() or source_image.read_bytes() != published_image.read_bytes():
-                raise AssertionError(f"{path}: social image missing or changed in publication output")
-        else:
-            if any(item.get("property") == "og:image" for item in page.meta):
-                raise AssertionError(f"{path}: unexpected Open Graph image")
-            if any(item.get("name") == "twitter:image" for item in page.meta):
-                raise AssertionError(f"{path}: unexpected Twitter image")
+        image = SOCIAL_IMAGES[language]
+        image_url = root + image
+        if one_meta(page, "og:image", path, property_key=True) != image_url:
+            raise AssertionError(f"{path}: Open Graph image mismatch")
+        if one_meta(page, "twitter:image", path) != image_url:
+            raise AssertionError(f"{path}: Twitter image mismatch")
+        source_image = ROOT / ("site-en" if language == "en" else "") / image
+        published_image = SITE / ("en" if language == "en" else "") / image
+        if not source_image.is_file() or not published_image.is_file() or source_image.read_bytes() != published_image.read_bytes():
+            raise AssertionError(f"{path}: social image missing or changed in publication output")
+        png = published_image.read_bytes()
+        if png[:8] != b"\x89PNG\r\n\x1a\n" or struct.unpack(">II", png[16:24]) != (1200, 630):
+            raise AssertionError(f"{path}: expected 1200x630 PNG")
 
         alternates = rel_links(page, "alternate")
         actual_alternates = {item.get("hreflang"): item.get("href") for item in alternates if item.get("hreflang")}
@@ -254,7 +270,7 @@ def verify_sitemaps() -> None:
         for line in robots.read_text(encoding="utf-8").splitlines()
         if line.strip().casefold().startswith("sitemap:")
     ]
-    if sitemap_lines != [f"Sitemap: {ZH_ROOT}sitemap.xml"]:
+    if sitemap_lines != [f"Sitemap: {ZH_ROOT}sitemap.xml", f"Sitemap: {EN_ROOT}sitemap.xml"]:
         raise AssertionError(f"{robots}: sitemap directive mismatch: {sitemap_lines}")
 
 
@@ -368,7 +384,8 @@ def verify_404(pages: dict[Path, Page]) -> None:
     robots = one_meta(page, "robots", path).casefold()
     if "noindex" not in robots:
         raise AssertionError("404.html must be noindex")
-    expected_hrefs = {"/", "/en/"}
+    expected_hrefs = {prefix + page for prefix in ("/", "/en/")
+                      for page in ("", "guide/choices.html", "reference/interventions.html", "guide/faq.html")}
     actual_hrefs = {value for tag, value in page.references if tag == "a"}
     if actual_hrefs != expected_hrefs:
         raise AssertionError(f"404.html homepage links mismatch: {actual_hrefs}")
@@ -563,7 +580,7 @@ def main() -> None:
     print(f"Sitemap URLs: {len(PAGES)} Chinese + {len(PAGES)} English; home URLs normalized")
     print("Internal links, anchors, assets, favicons, and search targets: PASS")
     print(f"Search v2 core identity and adapter coverage: 3 cores + {len(expected_content_pages())} guide pages: PASS")
-    print("Origin-root robots.txt points to the sitemap; no /en/robots.txt; noindex 404 present: PASS")
+    print("Origin-root robots.txt points to both sitemaps; no /en/robots.txt; noindex 404 present: PASS")
     print("Carambi Discussion: ten mapped articles; home, Updates and summary pages have no article thread; Giscus absent; production API/sitekey and Feedback wiring: PASS")
     print("Staging API/sitekey absent from generated production output; no staging noindex header: PASS")
     print(f"Cloudflare Web Analytics: {content_count}/{content_count} content pages; excluded from 404 and verification HTML")

@@ -9,21 +9,21 @@
 
   const community = runtime.community === true;
   const words = context.locale === 'en' ? {
-    title: 'Discussion', explainer: 'Public comments and replies about this guide page.',
+    title: 'Discussion', explainer: 'Comments and replies on this page are public.',
     current: 'Current guide version', historical: 'Earlier guide version', empty: 'No comments for this guide version yet.',
     locked: 'This discussion is locked. Existing comments remain available.', guest: 'Guest',
     maintainer: 'Maintainer', pinned: 'Pinned', hidden: 'This comment was hidden by the maintainer.',
     deleted: 'This comment was deleted.', fragment: 'Referenced section', earlier: 'Earlier guide versions',
     loadMore: 'Load more', loading: 'Loading discussion…', error: 'Couldn’t load the discussion.', timeout: 'The discussion took too long to load.',
     retry: 'Try again', count: number => `${number} ${number === 1 ? 'comment' : 'comments'}`,
-    replies: 'Replies', persistent: 'Persistent discussions', persistentNote: 'Kept across guide versions by the maintainer.', all: 'View all discussions', original: 'Original guide version', missing: 'This comment is unavailable.',
-    add: 'Add a comment', reply: 'Reply', report: 'Report', name: 'Name (optional)', body: 'Comment',
-    identity: 'No account required. Names are not verified.', rootSubmit: 'Post comment',
+    replies: 'Replies', persistent: 'Discussions kept across versions', persistentNote: 'The maintainer has kept these discussions visible across guide versions.', all: 'View all discussions', original: 'Original guide version', missing: 'This comment is unavailable.',
+    add: 'Add a comment', reply: 'Reply', report: 'Report', name: 'Nickname (optional)', body: 'Comment',
+    identity: 'You don’t need an account. Anyone can use the same nickname.', rootSubmit: 'Post comment',
     replySubmit: 'Post reply', cancel: 'Cancel', posting: 'Posting…',
     rootSuccess: 'Comment posted.', replySuccess: 'Reply posted.',
-    emptyBody: 'Enter a comment.', nameLong: 'Name must be 40 characters or fewer.',
+    emptyBody: 'Enter a comment.', nameLong: 'Use up to 40 characters for your nickname.',
     bodyLong: 'Comment must be 2,000 characters or fewer.',
-    badHash: 'This section link is too long.', badName: 'Choose another name.',
+    badHash: 'This section link is too long.', badName: 'Choose a different nickname.',
     verifyWait: 'Complete verification before posting.',
     verifyLoad: 'Verification couldn’t load. Please try again.',
     verifyFailed: 'Verification failed. Please try again.',
@@ -34,22 +34,22 @@
     verifyRetry: 'Try verification again',
     refresh: 'Refresh', refreshing: 'Refreshing…', refreshError: 'Couldn’t refresh. Existing comments and your draft are still here. Please try again.',
     postUnknown: 'Your comment may have been posted. Your draft is saved. Refresh and check before posting again.',
-    confirmUnpublished: 'I checked — it was not posted',
+    confirmUnpublished: 'I checked. My post isn’t there.',
     replyTo: name => `↳ Reply to ${name}`, replyingTo: name => `Replying to ${name}`,
     replyHidden: '↳ Reply to a hidden comment', replyDeleted: '↳ Reply to a deleted comment',
     replyMissing: '↳ Reply to an unavailable comment',
     replyingHidden: 'Replying to a hidden comment', replyingDeleted: 'Replying to a deleted comment', replyingMissing: 'Reply target unavailable',
-    targetUnavailable: 'This reply target is no longer available. Your draft is saved; choose an available comment to reply to.',
+    targetUnavailable: 'You can no longer reply to that post. Your draft is saved. Choose another comment to reply to.',
   } : {
-    title: '讨论', explainer: '关于本页内容的公开评论与回复。',
+    title: '讨论', explainer: '这里的评论和回复会公开显示。',
     current: '当前攻略版本', historical: '历史攻略版本', empty: '这个攻略版本还没有评论。',
-    locked: '此讨论已锁定；现有评论仍可查看。', guest: '访客',
+    locked: '讨论已锁定，仍可查看已有评论。', guest: '访客',
     maintainer: '维护者', pinned: '置顶', hidden: '此评论已由维护者隐藏。',
     deleted: '此评论已删除。', fragment: '对应段落', earlier: '较早的攻略版本',
     loadMore: '加载更多', loading: '正在加载讨论…', error: '无法加载讨论。', timeout: '讨论加载超时。',
-    retry: '重试', count: number => `${number} 条评论`, replies: '回复', persistent: '长期讨论', persistentNote: '由维护者保留，跨攻略版本显示。', all: '查看全站讨论', original: '最初攻略版本', missing: '此评论当前不可用。',
+    retry: '重试', count: number => `${number} 条评论`, replies: '回复', persistent: '长期讨论', persistentNote: '维护者保留了这些讨论，切换攻略版本后仍可查看。', all: '查看全站讨论', original: '最初攻略版本', missing: '此评论当前不可用。',
     add: '发表评论', reply: '回复', report: '举报', name: '昵称（可选）', body: '评论',
-    identity: '无需账号；昵称不会验证身份。', rootSubmit: '发表评论',
+    identity: '无需注册，昵称可以重复。', rootSubmit: '发表评论',
     replySubmit: '发布回复', cancel: '取消', posting: '正在发布…',
     rootSuccess: '评论已发布。', replySuccess: '回复已发布。',
     emptyBody: '请输入评论内容。', nameLong: '昵称不能超过 40 个字符。',
@@ -59,49 +59,49 @@
     verifyLoad: '验证组件无法加载，请重试。',
     verifyFailed: '验证失败，请重试。',
     rateLimited: '提交过于频繁，请稍后再试。',
-    postFailed: '评论未能发布。草稿仍然保留，请重试。',
-    postLocked: '此讨论已锁定；你的草稿仍然保留。',
+    postFailed: '评论没发出去，草稿还在，请重试。',
+    postLocked: '讨论已锁定，你的草稿还在。',
     refreshFailed: '评论已发布，但讨论区未能刷新。重新加载页面即可查看。',
     verifyRetry: '重试验证',
-    refresh: '刷新', refreshing: '正在刷新…', refreshError: '刷新失败；现有评论和草稿仍然保留，请重试。',
-    postUnknown: '评论可能已发布，草稿仍然保留。请先刷新核对，再决定是否重新提交。',
-    confirmUnpublished: '已核对，尚未发布',
+    refresh: '刷新', refreshing: '正在刷新…', refreshError: '刷新失败，已有评论和草稿还在，请重试。',
+    postUnknown: '评论可能已经发出，草稿还在。请先刷新，确认没发出去再重试。',
+    confirmUnpublished: '已确认没发出去',
     replyTo: name => `↳ 回复 ${name}`, replyingTo: name => `正在回复 ${name}`,
     replyHidden: '↳ 回复已隐藏的评论', replyDeleted: '↳ 回复已删除的评论',
     replyMissing: '↳ 回复当前不可用的评论',
     replyingHidden: '正在回复已隐藏的评论', replyingDeleted: '正在回复已删除的评论', replyingMissing: '回复对象当前不可用',
-    targetUnavailable: '此回复对象当前已不可回复。草稿仍然保留，请选择可回复的评论。',
+    targetUnavailable: '已无法回复这条评论，草稿还在。请选择其他评论。',
   };
   const subscriptionWords = context.locale === 'en' ? {
     optin: 'Email me about direct replies to this comment (optional)', email: 'Email for reply notifications',
-    note: 'Email stays private. Verify within 24 hours; notifications last 365 days after verification. The email cannot be changed; unsubscribe anytime from an email.',
-    title: 'Reply email notifications', invalid: 'Your comment is posted. Enter a valid email to request confirmation; the comment will not be posted again.',
+    note: 'Your email stays private. Verify it within 24 hours to get notifications for 365 days. You can’t change the address later, but you can unsubscribe from any notification email.',
+    title: 'Reply notifications', invalid: 'Your comment was posted. Enter a valid email to request verification. You don’t need to post again.',
     requesting: 'Requesting a confirmation email…', checking: 'Checking notification status…',
     not_requested: 'Notifications are not enabled. You can request a confirmation email for this new comment.',
-    verification_pending: 'The email provider accepted the confirmation request; delivery is not confirmed. Notifications stay off until you confirm by email.',
+    verification_pending: 'The email service accepted the request, but we can’t confirm delivery. Notifications start once you verify your address.',
     verification_failed: 'The confirmation request failed. Notifications are not enabled.',
-    verification_unknown: 'The confirmation result is uncertain. Notifications are not confirmed; check status before retrying. No request was resent.',
+    verification_unknown: 'We couldn’t confirm whether notifications are on. Check your subscription status before trying again. We haven’t sent another request.',
     active: 'Reply notifications are enabled for this comment.', cancelled: 'Reply notifications were cancelled.', expired: 'This notification request expired.',
-    unavailable: 'Email notifications are unavailable. Your comment is posted.', fixed: 'The first email for this comment is fixed and cannot be replaced.',
-    rate: 'Too many confirmation requests. Your comment is posted; wait before retrying.',
-    request: 'Request confirmation email', retry: 'Retry email request only', check: 'Check notification status',
+    unavailable: 'Email notifications are unavailable. Your comment is posted.', fixed: 'You can’t change the email address for this subscription.',
+    rate: 'Your comment was posted. Please wait before requesting another email.',
+    request: 'Send verification email', retry: 'Try sending the email again', check: 'Check subscription status',
   } : {
     optin: '邮件通知此评论的直接回复（可选）', email: '回复通知邮箱',
-    note: '邮箱不公开。24 小时内验证，验证后有效 365 天；邮箱不能更换，可随时从邮件退订。',
-    title: '回复邮件通知', invalid: '评论已发布。请填写有效邮箱再请求确认邮件；不会再次发布评论。',
+    note: '邮箱不会公开。请在 24 小时内完成验证，验证后可接收 365 天的回复通知。订阅邮箱不能更换，你可以随时通过邮件退订。',
+    title: '回复通知', invalid: '评论已发布，请填写有效邮箱以接收验证邮件，无需重发评论。',
     requesting: '正在请求确认邮件…', checking: '正在核对通知状态…',
-    not_requested: '通知尚未启用；可为这条新评论请求确认邮件。',
+    not_requested: '尚未开启通知，请先验证邮箱。',
     verification_pending: '邮件服务已接受确认请求，但不代表邮件已送达。通过邮件确认后才启用通知。',
-    verification_failed: '确认邮件请求明确失败；通知尚未启用。',
-    verification_unknown: '确认请求结果不确定，通知尚未确认启用。请先核对状态；没有自动重发请求。',
+    verification_failed: '验证邮件请求失败，通知尚未开启。',
+    verification_unknown: '暂时无法确认是否已开启通知，请先查看订阅状态。系统没有自动重发验证请求。',
     active: '此评论的回复邮件通知已启用。', cancelled: '回复邮件通知已取消。', expired: '此通知请求已过期。',
-    unavailable: '邮件通知当前不可用；评论已发布。', fixed: '此评论首次绑定的邮箱已固定，不能替换。',
-    rate: '确认请求过于频繁；评论已发布，请稍后再试。',
-    request: '请求确认邮件', retry: '仅重试邮件请求', check: '核对通知状态',
+    unavailable: '评论已发布，但暂时无法开启邮件通知。', fixed: '无法更换这条评论的订阅邮箱。',
+    rate: '评论已发布，请稍后再申请验证邮件。',
+    request: '发送验证邮件', retry: '仅重试邮件请求', check: '查看订阅状态',
   };
   const reactionWords = context.locale === 'en' ? {
     label: 'Emoji reactions', add: 'Add a reaction', selected: 'selected',
-    types: { like: 'Helpful', heart: 'Love or thanks', smile: 'Happy or friendly', celebrate: 'Celebrate', thinking: 'Thinking or unsure', sad: 'Sad / Sympathy', surprised: 'Surprised', thanks: 'Thank you' },
+    types: { like: 'Helpful', heart: 'Love or thanks', smile: 'Happy or friendly', celebrate: 'Celebrate', thinking: 'Thinking or unsure', sad: 'Sympathy', surprised: 'Surprised', thanks: 'Thank you' },
     storage: 'Emoji reactions need browser storage. You can still read and comment.',
     failed: 'Couldn’t load reactions. Try again.', writeFailed: 'Couldn’t update this reaction. Try again.',
     unknown: 'We couldn’t confirm whether your reaction was saved. Refresh to check before trying again.',
@@ -112,7 +112,7 @@
     storage: '表情反应需要浏览器存储；仍可查看和发表评论。',
     failed: '表情反应加载失败，请重试。', writeFailed: '表情反应未能更新，请重试。',
     unknown: '无法确认表情是否已更新，请刷新后查看，避免重复操作。',
-    rate: '表情操作过于频繁，请稍后再试。', unavailable: '此评论当前不能使用表情反应。',
+    rate: '点得太快了，请稍后再试。', unavailable: '此评论当前不能使用表情反应。',
   };
   const dateFormat = new Intl.DateTimeFormat(context.locale, {
     year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit',
@@ -168,7 +168,7 @@
   persistent.append(persistentHeading, persistentNote, persistentComments, persistentMore);
   section.append(headingRow, explainer, persistent, versionContext, status, postNotice, subscriptionPanel, lockedNotice,
     rootAction, composerHost, comments, more, versions);
-  mount.append(section);
+  mount.append(section);window.route19?.('launch',section);
   mount.hidden = false;
 
   const remoteMode = runtime.mode === 'staging-read' || runtime.mode === 'production';
@@ -628,7 +628,7 @@
           const root = findReplyContext(comment.id)?.root;
           if (root) replyReads.delete(root);
           if (withdraw) {
-            Object.assign(comment, {status:'withdrawn', body:null, displayName:null, pageHash:null, canReply:false});
+            Object.assign(comment, {status:'withdrawn', body:null, displayName:null, pageHash:null, canReply:false});window.route19?.('remove',comment.id);
             revealed.delete(comment.id);
             if (root) for (const r of root.replies) {
               if (r.replyToCommentId === comment.id) r.replyTo = {id:comment.id,status:'withdrawn'};
@@ -638,7 +638,7 @@
           // Remove withdrawn text and quotes immediately, even if the next read fails.
           renderPage();
           postNotice.textContent = withdraw ? (en ? 'Comment withdrawn.' : '已撤回留言。') :
-            comment.resolved ? (en ? 'Marked as solved.' : '已标为已解决。') : (en ? 'Question reopened.' : '已重新求助。');
+            comment.resolved ? (en ? 'Marked as solved.' : '已解决') : (en ? 'Question marked as unanswered.' : '已改为待解答');
           try { await refreshDiscussion(); message(); }
           catch (error) { message('error', manualRefresh, error); }
         } catch (error) {
@@ -651,11 +651,11 @@
       host.append(b); return b;
     }
     if (isRoot && comment.category === 'help') action('resolve', comment.resolved ?
-      (en ? 'Reopen' : '取消已解决') : (en ? 'Mark as solved' : '标为已解决'));
+      (en ? 'Reopen question' : '改为待解答') : (en ? 'Mark as solved' : '标为已解决'));
     const remaining = grant.until - Date.now();
     if (remaining > 0) {
       const b = action('withdraw', en ? 'Withdraw' : '撤回');
-      b.title = en ? 'Available for 15 minutes after posting' : '发布后 15 分钟内可撤回';
+      b.title = en ? 'You can withdraw this post within 15 minutes.' : '发布后 15 分钟内可撤回';
       expiryTimers.add(setTimeout(() => b.remove(), remaining));
     }
   }
@@ -674,7 +674,7 @@
         const tag = value => meta.append(make('span','dw-discussion-tag',value));
         if (isRoot || comment.isStarter === true) tag(en ? 'OP' : '楼主');
         if (isRoot && Object.hasOwn(runtime.categories, comment.category)) tag(runtime.categories[comment.category]);
-        if (isRoot && comment.category === 'help') tag(comment.resolved ? (en ? 'Solved' : '已解决') : (en ? 'Open' : '待解答'));
+        if (isRoot && comment.category === 'help') tag(comment.resolved ? (en ? 'Solved' : '已解决') : (en ? 'Unanswered' : '待解答'));
       }
       if (comment.authorKind === 'maintainer') meta.append(make('span', 'dw-discussion-tag', words.maintainer));
       if (isRoot && comment.authorKind === 'maintainer' && comment.pinnedAt)
@@ -723,7 +723,7 @@
         replyAction.addEventListener('click', () => openComposer(`reply:${comment.id}`, replyAction));
         actions.append(replyAction);
       }
-      if (window.__dwShare) actions.append(window.__dwShare.comment(root, comment.id));
+      if (window.__dwShare) actions.append(window.__dwShare.comment(root, comment.id));window.route19?.('row',actions,comment,root);
       if (reportEnabled) {
         const reportAction = make('button', 'dw-discussion-action dw-discussion-report-action', words.report);
         reportAction.type = 'button';
@@ -897,6 +897,78 @@
   nameInput.id = 'dw-discussion-name'; nameInput.type = 'text'; nameInput.autocomplete = 'off';
   const nameError = make('p', 'dw-discussion-field-error');
   nameError.id = 'dw-discussion-name-error'; nameInput.setAttribute('aria-describedby', nameError.id);
+  // This preference belongs to the browser, never to a comment or visitor ID.
+  const nickname = (() => {
+    const english = context.locale === 'en';
+    const key = 'guide:remembered-name:v1:dw';
+    const row = make('div','comment-name-choice');
+    row.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .8rem;font-size:.9em;grid-column:1/-1';
+    const label = make('label');
+    label.style.cssText = 'display:flex;align-items:center;gap:.45rem;min-height:2.4rem;cursor:pointer;font-weight:400;margin:0';
+    const check = make('input');
+    check.type = 'checkbox'; check.autocomplete = 'off';
+    check.style.cssText = 'width:1.1rem;height:1.1rem;margin:0;flex:none';
+    label.append(check, english ? 'Remember my nickname on this device' : '在此设备记住昵称');
+    const clear = make('button','',english ? 'Forget nickname' : '清除已存昵称');
+    clear.type = 'button';
+    clear.style.cssText = 'background:none;color:inherit;border:0;text-decoration:underline;font:inherit;cursor:pointer;min-height:2.4rem;padding:0';
+    const note = make('small'); note.setAttribute('role','status');
+    row.append(label,clear,note);
+    let saved = '', edited = false;
+    function unavailable() {
+      check.checked = false; check.disabled = true;
+      note.textContent = english ? 'Nickname storage is unavailable. You can still post.' : '浏览器无法保存昵称，仍可正常发言。';
+    }
+    function read() {
+      try {
+        const value = localStorage.getItem(key) || '';
+        return value.length <= 80 && points(value) <= 40 ? value : '';
+      } catch { unavailable(); return ''; }
+    }
+    function sync(draftName) {
+      check.disabled = false; note.textContent = '';
+      saved = read(); check.checked = !!saved; clear.hidden = !saved;
+      edited = draftName != null;
+      nameInput.value = draftName ?? saved;
+    }
+    function forget() {
+      try { localStorage.removeItem(key); }
+      catch {
+        check.checked = !!saved;
+        note.textContent = english ? 'Could not remove your saved nickname.' : '未能清除已存昵称。';
+        return false;
+      }
+      clear.hidden = true; saved = ''; check.checked = false; note.textContent = '';
+      return true;
+    }
+    check.onchange = () => {
+      if (!check.checked && saved) forget();
+      else note.textContent = check.checked ? (english ? 'Saved after you post.' : '发表成功后保存。') : '';
+    };
+    clear.onclick = () => {
+      const wasSaved = nameInput.value === saved;
+      if (!forget()) return;
+      if (wasSaved) {
+        nameInput.value = '';
+        nameInput.dispatchEvent(new Event('input',{bubbles:true}));
+      }
+      nameInput.focus();
+    };
+    nameInput.addEventListener('input', () => { edited = true; });
+    function refresh() {
+      if (read() === saved) return;
+      sync(edited ? nameInput.value : undefined);
+    }
+    window.addEventListener('storage', event => { if (!event.key || event.key === key) refresh(); });
+    window.addEventListener('pageshow', event => { if (event.persisted) refresh(); });
+    return {row, sync, draft: () => edited ? nameInput.value : undefined,
+      commit(value) {
+        if (!check.checked || !value.trim() || read() !== saved) return;
+        try { localStorage.setItem(key,value.trim()); } catch { unavailable(); }
+      }
+    };
+  })();
+
   const bodyLabel = make('label', '', words.body);
   bodyLabel.htmlFor = 'dw-discussion-new-body';
   const bodyInput = make('textarea', 'dw-discussion-input');
@@ -1035,7 +1107,7 @@
   const cancel = make('button', 'dw-discussion-action', words.cancel);
   cancel.type = 'button';
   actions.append(submit, cancel);
-  form.append(replyTargetNotice, identity, nameLabel, nameInput, nameError, bodyLabel, bodyInput, bodyError,
+  form.append(replyTargetNotice, identity, nameLabel, nameInput, nameError, nickname.row, bodyLabel, bodyInput, bodyError,
     subscriptionControls, honeypot, verifySlot, formStatus, verifyRetry, confirmUnpublished, actions);
   if (writeEnabled) composerHost.append(form);
 
@@ -1058,8 +1130,8 @@
       label.append(select); fields.append(label);
       select.onchange = saveDraft;
     };
-    field(category,'dw-category',en ? 'Category' : '主评分类',en ? 'Uncategorized' : '不分类',runtime.categories);
-    field(spoiler,'dw-spoiler',en ? 'Spoiler warning' : '剧透提醒',en ? 'No spoilers' : '无剧透',runtime.spoilers);
+    field(category,'dw-category',en ? 'Topic' : '讨论分类',en ? 'Uncategorized' : '不分类',runtime.categories);
+    field(spoiler,'dw-spoiler',en ? 'Spoiler warning' : '剧透提示',en ? 'No spoilers' : '无剧透',runtime.spoilers);
     fields.append(inheritedNote);
     identity.after(fields);
     identity.textContent += en ? ' This browser keeps a separate guest number per thread and a private receipt. You can withdraw for 15 minutes.' :
@@ -1076,9 +1148,9 @@
   }
   const draftWords = en ? {
     start: 'Ask about this scene or share your experience…', reply: 'Write a reply…',
-    resume: 'Continue draft', resumeReply: 'Continue reply', clear: 'Clear draft',
+    resume: 'Resume draft', resumeReply: 'Resume reply', clear: 'Clear draft',
     confirm: 'Clear the text of this draft on this device?', restored: 'Draft restored from this device.',
-    saved: 'Text saved on this device for 7 days.', unavailable: 'Couldn’t save on this device. Copy your text before leaving.'
+    saved: 'Only the text is saved on this device for 7 days.', unavailable: 'Couldn’t save on this device. Copy your text before leaving.'
   } : {
     start: '有哪里卡住了？也欢迎聊聊这段剧情…', reply: '写下想回复的话…',
     resume: '继续草稿', resumeReply: '继续回复', clear: '清除草稿',
@@ -1121,7 +1193,7 @@
     if (!state.activeTarget) return;
     // Keep the existing in-document form state separate from the durable text.
     const body = bodyInput.value;
-    state.drafts.set(activeKey, { category:category.value, spoiler:spoiler.value, name:nameInput.value, body, subscriptionOptin:subscriptionOptin.checked,
+    state.drafts.set(activeKey, { category:category.value, spoiler:spoiler.value, name: nickname.draft(), body, subscriptionOptin:subscriptionOptin.checked,
       subscriptionEmail:subscriptionEmail.value, subscriptionProof:draftSubscriptionProof });
     if (event?.target !== bodyInput) return;
     draftNotice.hidden = !body.trim();
@@ -1173,7 +1245,7 @@
       toggle.setAttribute('aria-expanded', 'false');
     }
     function dismiss() { close(); toggle.focus({preventScroll:true}); }
-    const toggle = button(en ? '☺ Emoji & emoticons' : '☺ 表情', 'dw-discussion-action dw-expression-toggle', () => {
+    const toggle = button(en ? '☺ Emoji' : '☺ 表情', 'dw-discussion-action dw-expression-toggle', () => {
       if (!panel.hidden) return close();
       panel.hidden = false;
       toggle.setAttribute('aria-expanded', 'true');
@@ -1372,7 +1444,7 @@
     draftInfo.textContent = storedBody(activeKey) === draft.body ? draftWords.restored : draftWords.unavailable;
     if (community && draft.body && !state.drafts.has(activeKey))
       draftInfo.textContent += en ? ' Check the spoiler warning before posting.' : ' 发布前请核对剧透提醒。';
-    nameInput.value = draft?.name ?? ''; bodyInput.value = draft?.body ?? '';
+    nickname.sync(draft?.name); bodyInput.value = draft?.body ?? '';
     subscriptionOptin.checked = draft?.subscriptionOptin === true;
     subscriptionEmail.value = draft?.subscriptionEmail ?? ''; draftSubscriptionProof = draft?.subscriptionProof ?? null;
     subscriptionEmailGroup.hidden = !subscriptionOptin.checked;
@@ -1547,6 +1619,8 @@
     try {
       const posted = await runtime.transport.postComment(payload);
       if (posted?.httpStatus !== 201) throw Error('DISCUSSION_POST_FAILED');
+      nickname.commit(payload.displayName);
+      window.route19?.('posted',posted.commentId,payload.parentCommentId,payload.guideVersion,replyContext?.root);
       state.drafts.delete(activeKey); state.uncertainTargets.delete(target);
       try {
         // A different tab may have saved newer text while this post was pending.

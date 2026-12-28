@@ -1,8 +1,10 @@
 ---
 title: "All guide discussions"
-description: "Public discussions across all guide pages in English and Chinese, ordered by recent public activity. Read and reply on the original guide page."
+description: "Browse discussions in English and Chinese. Select a post to read the full thread or reply on the original guide page."
 toc: false
 search: false
+include-after-body:
+  - ../assets/dw-discussion-hub.html
 ---
 
 <div id="dw-discussion-hub"></div>
