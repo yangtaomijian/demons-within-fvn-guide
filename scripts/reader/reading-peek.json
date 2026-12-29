@@ -1,0 +1,386 @@
+{
+  "cards": {
+    "guide-choices-first-night": [
+      "guide/choices.html#first-night",
+      "攻略速查",
+      "教程前先留一个存档",
+      "第一次康复后，两人刚回卧室时保存。教程先教操作，之后才会出现影响走向的选择。"
+    ],
+    "guide-choices-warehouse": [
+      "guide/choices.html#warehouse",
+      "存档 · 仓库",
+      "进仓库前先存档",
+      "想比较几种结果，先保留进仓库前的存档。后面如果还有想回看的选择，记得另存一档。"
+    ],
+    "guide-choices-black-wolf": [
+      "guide/choices.html#black-wolf",
+      "攻略速查",
+      "想比较伏击的不同结果？",
+      "在 Resnick 还没离开墙角、陌生人还没发现他时存档。具体圆盘选择见原文。"
+    ],
+    "guide-choices-officer-bath": [
+      "guide/choices.html#officer-bath",
+      "攻略速查",
+      "浴场分支的存档点",
+      "Resnick 刚进浴场、认出两名军官时就可以存档。第一处圆盘会影响接下来谁留下。"
+    ],
+    "reference-interventions-gluttony-shard-wheels": [
+      "reference/interventions.html#gluttony-shard-wheels",
+      "本源之轮 · 操作",
+      "六处锁定轮，后四处只需等",
+      "前两轮各手动操作一次，后四轮由演出自动推进。不需要反复点击。"
+    ],
+    "guide-choices-day-off": [
+      "guide/choices.html#day-off",
+      "攻略速查",
+      "想比较两个休假日？",
+      "仓库事件过后，在浴室里 Edwin 发出邀请前留档。等到选好地点再存，可能已经错过分流。"
+    ],
+    "guide-choices-bear-library": [
+      "guide/choices.html#bear-library",
+      "攻略速查",
+      "图书馆从哪里留档？",
+      "先走 Ludwig 的休假日。Resnick 独自进入图书馆时，先存档，再选要找的书。"
+    ],
+    "guide-choices-boris-jayden": [
+      "guide/choices.html#boris-jayden",
+      "攻略速查",
+      "访客分支要往前回多久？",
+      "在 Edwin 的休假日，保留酒馆后方对峙前的存档。等听见敲门才回档就晚了。"
+    ],
+    "collectibles-memorium-memorium-missables": [
+      "collectibles/memorium.html#memorium-missables",
+      "攻略速查",
+      "缺辞书还是缺立绘？",
+      "Bear Day 有 6 个限定辞书条目。部分条目和立绘需要分支回看，先看缺的是哪一类。"
+    ],
+    "collectibles-memorium-memorium": [
+      "collectibles/memorium.html#memorium",
+      "收集 · 辞书",
+      "先记下类别、页码和空格位置",
+      "每页 3 列、4 行。多数条目要点击正文里的高亮词。立绘解锁另算，不用靠反复点击词条补立绘。"
+    ],
+    "en-guide-choices-first-night": [
+      "en/guide/choices.html#first-night",
+      "Quick reference",
+      "Save before the tutorial",
+      "Save when the two return to the bedroom after the first recovery. The tutorial teaches the controls before the choices that change the scene."
+    ],
+    "en-guide-choices-warehouse": [
+      "en/guide/choices.html#warehouse",
+      "Saves · Warehouse",
+      "Save before entering the warehouse",
+      "Keep that save if you want to try different outcomes. Use a second slot for any later choices you want to revisit."
+    ],
+    "en-guide-choices-black-wolf": [
+      "en/guide/choices.html#black-wolf",
+      "Quick reference",
+      "Comparing ambush outcomes",
+      "Save before Resnick steps out from the corner, while the strangers still haven’t spotted him. The guide explains the Wheel choices."
+    ],
+    "en-guide-choices-officer-bath": [
+      "en/guide/choices.html#officer-bath",
+      "Quick reference",
+      "When to save at the baths",
+      "Save when Resnick enters and recognizes both officers. The first Wheel determines who stays."
+    ],
+    "en-reference-interventions-gluttony-shard-wheels": [
+      "en/reference/interventions.html#gluttony-shard-wheels",
+      "Essence Wheel · Controls",
+      "Only the first two need input",
+      "Make one selection on each of the first two Wheels. The last four advance automatically. No repeated clicking is needed."
+    ],
+    "en-guide-choices-day-off": [
+      "en/guide/choices.html#day-off",
+      "Quick reference",
+      "Want to compare both days off?",
+      "After the warehouse, save in the baths before Edwin invites Resnick out. Choosing a destination first may put you past the split."
+    ],
+    "en-guide-choices-bear-library": [
+      "en/guide/choices.html#bear-library",
+      "Quick reference",
+      "Where to save in the library",
+      "Take Ludwig’s day off. When Resnick enters the library alone, save before deciding which books to look for."
+    ],
+    "en-guide-choices-boris-jayden": [
+      "en/guide/choices.html#boris-jayden",
+      "Quick reference",
+      "How far back for the visitor branch?",
+      "On Edwin’s day off, keep a save before the confrontation behind the tavern. The knock comes after the deciding choice."
+    ],
+    "en-collectibles-memorium-memorium-missables": [
+      "en/collectibles/memorium.html#memorium-missables",
+      "Quick reference",
+      "Missing a word or a sprite?",
+      "Six entries require Bear Day. Some entries and sprites need separate branches, so identify the missing type first."
+    ],
+    "en-collectibles-memorium-memorium": [
+      "en/collectibles/memorium.html#memorium",
+      "Memory Codex",
+      "Note the category, page and slot",
+      "Each page has three columns and four rows. Most entries require clicking highlighted text. Sprite Viewer unlocks are separate."
+    ]
+  },
+  "pages": {
+    "collectibles/cg.html": [
+      [
+        "first-night",
+        "康复后的第一晚",
+        "guide-choices-first-night"
+      ],
+      [
+        "lust-transformation",
+        "仓库初战",
+        "guide-choices-warehouse"
+      ],
+      [
+        "bad-ending-1",
+        "仓库初战",
+        "guide-choices-warehouse"
+      ],
+      [
+        "sloth-reveal",
+        "黑狼伏击与懒惰转折",
+        "guide-choices-black-wolf"
+      ],
+      [
+        "officer-bath",
+        "长官浴场",
+        "guide-choices-officer-bath"
+      ],
+      [
+        "gluttony-tavern-opening",
+        "六处锁定轮",
+        "reference-interventions-gluttony-shard-wheels"
+      ]
+    ],
+    "collectibles/memorium.html": [
+      [
+        "memorium-missables",
+        "休假日分流",
+        "guide-choices-day-off"
+      ],
+      [
+        "sprite-viewer",
+        "仓库初战",
+        "guide-choices-warehouse"
+      ],
+      [
+        "sprite-viewer",
+        "Bear Day 图书馆",
+        "guide-choices-bear-library"
+      ],
+      [
+        "sprite-viewer",
+        "黑狼伏击与懒惰转折",
+        "guide-choices-black-wolf"
+      ],
+      [
+        "sprite-viewer",
+        "Boris / Jayden",
+        "guide-choices-boris-jayden"
+      ]
+    ],
+    "guide/choices.html": [
+      [
+        "bear-library",
+        "辞书与 Sprite Viewer 查漏",
+        "collectibles-memorium-memorium-missables"
+      ],
+      [
+        "shard-of-gluttony",
+        "暴食碎片的六处锁定轮",
+        "reference-interventions-gluttony-shard-wheels"
+      ]
+    ],
+    "guide/faq.html": [
+      [
+        "locked-wheel",
+        "六处锁定轮",
+        "reference-interventions-gluttony-shard-wheels"
+      ],
+      [
+        "save-for-replay",
+        "仓库初战的存档与操作说明",
+        "guide-choices-warehouse"
+      ],
+      [
+        "memorium-unlock",
+        "辞书与 Sprite Viewer 查漏",
+        "collectibles-memorium-memorium"
+      ]
+    ],
+    "reference/interventions.html": [
+      [
+        "first-night",
+        "康复后的第一晚",
+        "guide-choices-first-night"
+      ],
+      [
+        "warehouse-escape",
+        "仓库初战",
+        "guide-choices-warehouse"
+      ],
+      [
+        "day-off",
+        "休假日分流",
+        "guide-choices-day-off"
+      ],
+      [
+        "bear-library-ludwig",
+        "Bear Day：图书馆",
+        "guide-choices-bear-library"
+      ],
+      [
+        "bear-library-ludwig",
+        "辞书与 Sprite Viewer 查漏",
+        "collectibles-memorium-memorium-missables"
+      ],
+      [
+        "tiger-boris-jayden",
+        "Tiger Day：Boris / Jayden",
+        "guide-choices-boris-jayden"
+      ],
+      [
+        "black-wolf",
+        "黑狼伏击与懒惰转折",
+        "guide-choices-black-wolf"
+      ],
+      [
+        "officer-bath",
+        "长官浴场",
+        "guide-choices-officer-bath"
+      ]
+    ],
+    "en/collectibles/cg.html": [
+      [
+        "first-night",
+        "the first night after recovery",
+        "en-guide-choices-first-night"
+      ],
+      [
+        "lust-transformation",
+        "the warehouse walkthrough",
+        "en-guide-choices-warehouse"
+      ],
+      [
+        "bad-ending-1",
+        "the warehouse walkthrough",
+        "en-guide-choices-warehouse"
+      ],
+      [
+        "sloth-reveal",
+        "the black wolf ambush and Sloth awakening",
+        "en-guide-choices-black-wolf"
+      ],
+      [
+        "officer-bath",
+        "the officers’ bath",
+        "en-guide-choices-officer-bath"
+      ],
+      [
+        "gluttony-tavern-opening",
+        "six locked Wheels",
+        "en-reference-interventions-gluttony-shard-wheels"
+      ]
+    ],
+    "en/collectibles/memorium.html": [
+      [
+        "memorium-missables",
+        "the day-off branches",
+        "en-guide-choices-day-off"
+      ],
+      [
+        "sprite-viewer",
+        "the first warehouse fight",
+        "en-guide-choices-warehouse"
+      ],
+      [
+        "sprite-viewer",
+        "Bear Day: the library",
+        "en-guide-choices-bear-library"
+      ],
+      [
+        "sprite-viewer",
+        "the ambush and Sloth awakening",
+        "en-guide-choices-black-wolf"
+      ],
+      [
+        "sprite-viewer",
+        "Boris / Jayden",
+        "en-guide-choices-boris-jayden"
+      ]
+    ],
+    "en/guide/choices.html": [
+      [
+        "bear-library",
+        "Memory Codex & Sprite Viewer Checklist",
+        "en-collectibles-memorium-memorium-missables"
+      ],
+      [
+        "shard-of-gluttony",
+        "six locked Wheels",
+        "en-reference-interventions-gluttony-shard-wheels"
+      ]
+    ],
+    "en/guide/faq.html": [
+      [
+        "locked-wheel",
+        "six locked Wheels",
+        "en-reference-interventions-gluttony-shard-wheels"
+      ],
+      [
+        "save-for-replay",
+        "warehouse choices and save advice",
+        "en-guide-choices-warehouse"
+      ],
+      [
+        "memorium-unlock",
+        "Memory Codex & Sprite Viewer Checklist",
+        "en-collectibles-memorium-memorium"
+      ]
+    ],
+    "en/reference/interventions.html": [
+      [
+        "first-night",
+        "the first night",
+        "en-guide-choices-first-night"
+      ],
+      [
+        "warehouse-escape",
+        "the first warehouse fight",
+        "en-guide-choices-warehouse"
+      ],
+      [
+        "day-off",
+        "the day-off branches",
+        "en-guide-choices-day-off"
+      ],
+      [
+        "bear-library-ludwig",
+        "Bear Day: the library",
+        "en-guide-choices-bear-library"
+      ],
+      [
+        "bear-library-ludwig",
+        "Memory Codex & Sprite Viewer Checklist",
+        "en-collectibles-memorium-memorium-missables"
+      ],
+      [
+        "tiger-boris-jayden",
+        "Tiger Day: Boris / Jayden",
+        "en-guide-choices-boris-jayden"
+      ],
+      [
+        "black-wolf",
+        "the black wolf ambush and Sloth awakening",
+        "en-guide-choices-black-wolf"
+      ],
+      [
+        "officer-bath",
+        "the officers’ bath",
+        "en-guide-choices-officer-bath"
+      ]
+    ]
+  }
+}
