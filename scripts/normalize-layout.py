@@ -24,6 +24,17 @@ def main():
         text = page.read_text(encoding="utf-8")
         updated = normalize(text)
         route = page.relative_to(output).as_posix()
+        if route in ("guide/choices.html", "en/guide/choices.html"):
+            # Only the optional full map needs Quarto's diagram engine. Keep
+            # both original URLs (and the language-specific relative base).
+            scripts = ('<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>\n'
+                       '<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>')
+            if updated.count(scripts) != 1 or updated.count('<pre class="mermaid mermaid-js">') != 1:
+                raise ValueError(f"{page}: review the generated Story Map before deferring it")
+            if '<template id="dw-map-scripts">' not in updated:
+                updated = updated.replace(scripts, f'<template id="dw-map-scripts">{scripts}</template>')
+                updated = updated.replace('dw-reference-v2b.js"', 'dw-reference-v2b.js?map=2"')
+                updated = updated.replace('dw-reference-v2b.css"', 'dw-reference-v2b.css?map=2"')
         if route in (
                 "updates.html", "en/updates.html",
                 "reference/interventions.html", "en/reference/interventions.html",

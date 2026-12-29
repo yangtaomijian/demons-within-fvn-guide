@@ -45,6 +45,14 @@ main.content .dw-memory-pages button,
 }
 .dw-story-overview .dw-map-mobile-expand { min-height: 44px; padding: .45rem .7rem; border: 1px solid var(--dw-border-strong); border-radius: 5px; background: var(--dw-surface); color: var(--dw-primary); font: inherit; cursor: pointer; }
 .dw-story-overview .dw-map-mobile-expand:focus-visible { outline: 2px solid var(--dw-primary); outline-offset: 2px; }
+@media print {
+  /* Keep a visible desktop diagram. Otherwise print the equivalent
+     overview without waiting for the renderer or printing empty controls. */
+  .dw-story-overview-ready:not(:has(+ details[open] svg.mermaid-js)) { display: block; }
+  .dw-story-overview-ready .dw-map-mobile-expand, .dw-map-controls,
+  main.content details.dw-story-map.dw-map-enhanced:not(:has(svg.mermaid-js)) { display: none; }
+  .dw-story-overview-step { break-inside: avoid; }
+}
 .dw-story-overview-list { list-style: none; margin: 0; padding: 0 !important; counter-reset: step; }
 main.content .dw-story-overview-step { margin: 0; padding: .28rem 0 .28rem 1.2rem; border-left: 1px solid var(--dw-border-strong); position: relative; }
 .dw-story-overview-step::before { content: ''; position: absolute; left: -.25rem; top: 1.18rem; width: .5rem; height: .5rem; border-radius: 50%; background: var(--dw-accent); }

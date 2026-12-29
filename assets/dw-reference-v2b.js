@@ -267,11 +267,15 @@
     let savedParent = null;
     let savedNext = null;
     let viewerClosing = false;
-    function openViewer(event) {
+    async function openViewer(event) {
+      const trigger = event.currentTarget;
+      if (scripts && !scroller.querySelector('svg.mermaid-js')) {
+        if (!await loadMap() || !trigger.getClientRects().length) return;
+      }
       const svg = scroller.querySelector('svg');
       if (!svg || dialog.open) return;
       // A pointer click need not focus the button in WebKit.
-      opener = event.currentTarget;
+      opener = trigger;
       savedParent = svg.parentNode;
       savedNext = svg.nextSibling;
       inlineSvg = svg;
@@ -464,29 +468,75 @@
     attachGestures(stage, true);
     attachGestures(scroller, false);
     new ResizeObserver(() => { if (dialog.open) fit(getSvg()); }).observe(stage);
-    // SVG is produced asynchronously by Quarto/Mermaid. Do not hide the source
-    // graph until it exists, so the disclosure still works without enhancement.
+    // The phone overview is derived from the source text alone. Keep
+    // desktop's expanded inline diagram and reuse its SVG in the viewer.
+    const scripts = document.getElementById('dw-map-scripts');
     const mobile = matchMedia('(max-width: 767.98px)');
+    const pre = scroller.querySelector('pre.mermaid');
+    const host = pre?.parentElement;
+    let pending;
+    const loadScript = src => new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.onload = resolve;
+      script.onerror = () => { script.remove(); reject(new Error('Map unavailable')); };
+      script.src = src;
+      document.head.append(script);
+    });
+    const render = async () => {
+      const [engine, config] = scripts.content.querySelectorAll('script');
+      if (!window.mermaid) await loadScript(engine.src);
+      if (typeof _quartoMermaid === 'undefined') await loadScript(config.src);
+      // Quarto's automatic load handler skips our detached source. Use
+      // its own theme and size settings even if load has already fired.
+      const scratch = el('pre', 'mermaid');
+      scratch.style.visibility = 'hidden';
+      host.append(scratch);
+      try {
+        const result = await window.mermaid.mermaidAPI.render('mermaid-1', source, scratch);
+        scratch.innerHTML = result.svg;
+        const svg = scratch.querySelector('svg');
+        if (!svg || svg.querySelectorAll('a').length < targets.size) throw new Error('Incomplete map');
+        host.append(svg);
+        svg.classList.add('mermaid-js');
+        if (typeof _quartoMermaid !== 'undefined') _quartoMermaid.postProcess(svg);
+      } finally {
+        scratch.remove();
+      }
+    };
+    const loadMap = () => {
+      if (pending) return pending;
+      for (const b of [expand, mobileExpand]) {
+        b.textContent = english ? 'Loading map…' : '正在加载地图…';
+        b.disabled = true;
+      }
+      pending = render().then(() => true).catch(() => {
+        pending = null;
+        return false;
+      }).then(ok => {
+        for (const b of [expand, mobileExpand]) {
+          b.textContent = ok ? words.expand : (english ? 'Retry loading map' : '重新加载地图');
+          b.disabled = false;
+        }
+        checkInitialHeading();
+        return ok;
+      });
+      return pending;
+    };
+    if (scripts) pre.remove();
+    map.classList.add('dw-map-enhanced');
+    overview.classList.add('dw-story-overview-ready');
     const syncMobile = () => {
-      const hidden = mobile.matches && map.classList.contains('dw-map-enhanced');
-      map.inert = hidden;
-      if (hidden) map.setAttribute('aria-hidden', 'true');
+      map.inert = mobile.matches;
+      if (mobile.matches) map.setAttribute('aria-hidden', 'true');
       else map.removeAttribute('aria-hidden');
+      if (scripts && !mobile.matches && map.open && !matchMedia('print').matches) loadMap();
+      else checkInitialHeading();
     };
     mobile.addEventListener('change', syncMobile);
-    const ready = () => {
-      const svg = scroller.querySelector('svg');
-      if (!svg || svg.querySelector('.error-text') || svg.querySelectorAll('a').length < targets.size) return false;
-      map.classList.add('dw-map-enhanced');
-      overview.classList.add('dw-story-overview-ready');
-      syncMobile();
-      checkInitialHeading();
-      return true;
-    };
-    if (!ready()) {
-      const observer = new MutationObserver(() => { if (ready()) observer.disconnect(); });
-      observer.observe(scroller, {childList:true, subtree:true});
-    }
+    if (scripts) map.addEventListener('toggle', () => {
+      if (map.open && !mobile.matches) loadMap();
+    });
+    syncMobile();
   }
 
   function initTabs(group, onSelect) {
