@@ -11,6 +11,10 @@ include-after-body:
 
 ## 讨论区 {#discussion-updates .update-group}
 
+### <time datetime="2026-12-30">2026 年 12 月 30 日</time> {#discussion-source}
+
+- 发表新留言时，可以在「**关联**」里选择一个小节，方便其他人直接跳到你提到的地方。想聊整页攻略，保留「本页」即可。
+
 ### <time datetime="2026-12-29">2026 年 12 月 29 日</time> {#discussion-search}
 
 - **全站讨论**　可以按关键词搜索评论和回复，再按昵称、攻略页或日期筛选。标有剧透的发言默认折叠，也可以从结果中排除。

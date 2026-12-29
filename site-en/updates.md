@@ -11,6 +11,10 @@ Game release dates and guide updates are listed separately.
 
 ## Discussions {#discussion-updates .update-group}
 
+### <time datetime="2026-12-30">30 December 2026</time> {#discussion-source}
+
+- When you start a discussion, choose a **Section** so readers can jump straight to the passage you mean. Leave **This page** selected if your comment is about the whole guide page.
+
 ### <time datetime="2026-12-29">29 December 2026</time> {#discussion-search}
 
 - **Discussion search** lets you find comments and replies by keyword and filter them by nickname, guide page or date. Posts marked as spoilers are collapsed by default, and you can exclude them from the results.

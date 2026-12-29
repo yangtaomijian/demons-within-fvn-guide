@@ -1215,13 +1215,13 @@
     if (!state.activeTarget) return;
     // Keep the existing in-document form state separate from the durable text.
     const body = bodyInput.value;
-    state.drafts.set(activeKey, { category:category.value, spoiler:spoiler.value, name: nickname.draft(), body: bodyInput.value, ranges:bodyInput.fx.spans(), subscriptionOptin:subscriptionOptin.checked,
+    state.drafts.set(activeKey, { category:category.value, spoiler:spoiler.value, name: nickname.draft(), body: bodyInput.value, ranges:bodyInput.fx.spans(), sourceHash:state.sourceHash, subscriptionOptin:subscriptionOptin.checked,
       subscriptionEmail:subscriptionEmail.value, subscriptionProof:draftSubscriptionProof });
-    if (event?.target !== bodyInput) return;
+    if (event?.target !== bodyInput && event?.target !== sourceSelect) return;
     draftNotice.hidden = !body.trim();
     try {
       if (draftNotice.hidden) localStorage.removeItem(activeKey);
-      else localStorage.setItem(activeKey, JSON.stringify({...bodyInput.fx.pack(), expires:Date.now() + lifetime}));
+      else localStorage.setItem(activeKey, JSON.stringify({...bodyInput.fx.pack(), sourceHash:state.activeTarget === 'root' ? state.sourceHash : undefined, expires:Date.now() + lifetime}));
       draftInfo.textContent = draftWords.saved;
     } catch {
       draftNotice.hidden = false;
@@ -1332,7 +1332,80 @@
     fieldError(nameInput, nameError, '');
     fieldError(bodyInput, bodyError, '');
   }
+  // A URL fragment can outlive the section that the reader is discussing.
+  // Only an explicit choice or a validated draft can attach a section.
+  const sourceRow = make('div', 'discussion-source');
+  const sourceLabel = make('label', '', context.locale === 'en' ? 'Section' : '关联');
+  const sourceSelect = make('select', 'dw-discussion-input');
+  sourceSelect.id = sourceLabel.htmlFor = 'dw-discussion-source';
+  const sourceClear = make('button', '', context.locale === 'en' ? 'Remove' : '取消关联');
+  sourceClear.type = 'button';
+  const sourceField = make('div', 'discussion-source-field');
+  const sourceText = make('span', 'dw-discussion-input');
+  sourceText.setAttribute('aria-hidden', 'true');
+  sourceField.append(sourceText, sourceSelect);
+  sourceRow.append(sourceLabel, sourceField, sourceClear);
+  sourceRow.hidden = true;
+  form.prepend(sourceRow);
+  function showSource(target, draft) {
+    sourceRow.hidden = true;
+    sourceSelect.replaceChildren();
+    state.sourceHash = '';
+    if (target !== 'root') return;
+    const english = context.locale === 'en';
+    sourceSelect.add(new Option(english ? 'This page' : '本页', ''));
+    const labels = new Map(), options = [];
+    for (const h of document.querySelectorAll('main#quarto-document-content section[id] > :is(h2,h3,h4,h5,h6)')) {
+      const section = h.parentElement;
+      if (!/^[\p{L}\p{N}_.:-]+$/u.test(section.id)) continue;
+      const hash = '#' + encodeURIComponent(section.id);
+      if (hash.length > 256 || runtime.getContentHash(hash) !== hash) continue;
+      if (h.closest('details:not([open]),[hidden],[aria-hidden=true],.collapse:not(.show),[inert]') || !h.getClientRects().length) {
+        // A saved stage may be folded again. Never print its hidden heading.
+        if (hash === draft?.sourceHash)
+          sourceSelect.add(new Option(english ? 'Saved section (collapsed)' : '草稿关联的小节（已折叠）', hash));
+        continue;
+      }
+      const copy = h.cloneNode(true);
+      copy.querySelectorAll('button,script,style,svg,[aria-hidden=true],.visually-hidden,.gr-control,.anchorjs-link,.header-anchor,[hidden],.anchor-section,details').forEach(n => n.remove());
+      const title = copy.textContent.replace(/\s+/g, ' ').trim().slice(0,110);
+      if (!title) continue;
+      const parent = section.parentElement.closest('section[id]');
+      const group = labels.get(parent);
+      labels.set(section, title);
+      options.push({title, hash, group});
+    }
+    const seen = new Set(), repeated = new Set();
+    for (const {title} of options) {
+      if (seen.has(title)) repeated.add(title);
+      seen.add(title);
+    }
+    for (const {title, hash, group} of options) {
+      sourceSelect.add(new Option(group && repeated.has(title) ? group + ' · ' + title : title, hash));
+    }
+    if (typeof draft?.sourceHash === 'string') sourceSelect.value = draft.sourceHash;
+    if (sourceSelect.selectedIndex < 0) sourceSelect.selectedIndex = 0;
+    sourceRow.hidden = sourceSelect.length < 2;
+    syncSource();
+  }
+  function syncSource() {
+    state.sourceHash = sourceSelect.value;
+    sourceClear.hidden = !state.sourceHash;
+    sourceText.textContent = sourceSelect.selectedOptions[0]?.textContent || '';
+  }
+  sourceSelect.onchange = event => {
+    if (state.posting || state.activeTarget !== 'root') return;
+    syncSource();
+    saveDraft(event);
+  };
+  sourceClear.onclick = () => {
+    sourceSelect.value = '';
+    sourceSelect.dispatchEvent(new Event('change'));
+    sourceSelect.focus({preventScroll:true});
+  };
+
   function updateSubmit() {
+    sourceClear.disabled = sourceSelect.disabled = state.posting;
     const blockedReply = state.activeTarget?.startsWith('reply:') && !canReplyTo(findReplyContext(state.activeTarget.slice(6)));
     submit.disabled = state.pending || state.posting || !token || !state.activeTarget || state.uncertainTargets.has(state.activeTarget) || blockedReply;
     verifyRetry.disabled = confirmUnpublished.disabled = state.pending || state.posting || Boolean(blockedReply);
@@ -1473,6 +1546,7 @@
     draftInfo.textContent = storedBody(activeKey) === draft.body ? draftWords.restored : draftWords.unavailable;
     if (community && draft.body && !state.drafts.has(activeKey))
       draftInfo.textContent += en ? ' Check the spoiler warning before posting.' : ' 发布前请核对剧透提醒。';
+    showSource(target, draft);
     nickname.sync(draft?.name); bodyInput.value = draft?.body ?? ''; bodyInput.fx.restore(draft);
     subscriptionOptin.checked = draft?.subscriptionOptin === true;
     subscriptionEmail.value = draft?.subscriptionEmail ?? ''; draftSubscriptionProof = draft?.subscriptionProof ?? null;
@@ -1649,7 +1723,7 @@
     const payload = {
       pageKey: context.pageKey, locale: context.locale, guideVersion: context.guideVersion,
       displayName: nameInput.value, body: bodyInput.value, format:bodyInput.fx.spans(true),
-      pageHash: target === 'root' ? runtime.getContentHash() : '',
+      pageHash: target === 'root' ? state.sourceHash : '',
       parentCommentId: replyContext?.root.id ?? null,
       replyToCommentId: replyContext?.target.id ?? null,
       turnstileToken: usedToken, honeypot: honeypot.value,

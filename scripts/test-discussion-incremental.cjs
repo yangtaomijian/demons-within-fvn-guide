@@ -104,7 +104,11 @@ async function run(name, type, options) {
       }), ['#synthetic-body', '', '', '', '']);
       await page.evaluate(() => history.replaceState(null, '', '#story-overview'));
       await page.locator(sel('heading')).screenshot({ path: `${process.env.DISCUSSION_EVIDENCE_DIR || '/tmp'}/${name}-${locale}-${width}-heading.png` });
-      await composer(page); await page.locator(sel('submit')).click();
+      await composer(page);
+      const source = page.locator('#dw-discussion-source');
+      assert.equal(await source.inputValue(), '');
+      await source.selectOption('#story-overview');
+      await page.locator(sel('submit')).click();
       await page.locator(sel('confirm-unpublished')).waitFor();
       await page.locator(sel('composer')).screenshot({ path: `${process.env.DISCUSSION_EVIDENCE_DIR || '/tmp'}/${name}-${locale}-${width}-uncertain.png` });
       assert.equal(await page.locator(sel('submit')).isDisabled(), true);
@@ -174,6 +178,8 @@ async function run(name, type, options) {
       await page.screenshot({ path: `${process.env.DISCUSSION_EVIDENCE_DIR || '/tmp'}/${name}-${locale}-${width}.png`, fullPage: false });
       await page.close(); cases++;
       page = await open(browser, locale, width, '', true);
+      // Wait for the failed read to render before checking the retry action.
+      await page.locator(sel('status') + ' button').waitFor({ state: 'visible', timeout: 5000 });
       assert.equal(await page.evaluate(() => window.discussionReads.length), 1);
       assert(await page.locator(sel('status') + ' button').isVisible());
       await page.locator(sel('status') + ' button').click(); await settled(page);
