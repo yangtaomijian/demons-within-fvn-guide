@@ -1,6 +1,6 @@
 ---
 title: "All guide discussions"
-description: "Browse discussions in English and Chinese. Select a post to read the full thread or reply on the original guide page."
+description: "Public comments from both language editions link back to the original guide page for the full thread and replies."
 toc: false
 search: false
 include-after-body:

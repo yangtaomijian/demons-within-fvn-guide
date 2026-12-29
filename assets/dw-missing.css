@@ -1,0 +1,50 @@
+#dw-missing {
+  --dm-line: #aa8e7066;
+  --dm-ink: #765332;
+  --dm-soft: #94744d0c;
+  margin: 1.5rem 0;
+  padding: clamp(14px, 2.5vw, 24px);
+  border: 1px solid var(--dm-line);
+  border-radius: 12px;
+  background: var(--dm-soft);
+  scroll-margin-top: 96px;
+  overflow-wrap: anywhere;
+}
+body.quarto-dark #dw-missing {
+  --dm-line: #d8b78e55;
+  --dm-ink: #ddbb92;
+  --dm-soft: #b18e6212;
+}
+#dw-missing-title { display: flex; gap: .65rem; align-items: baseline; flex-wrap: wrap; margin-bottom: .8rem; font-size: 1.26rem; font-weight: 700; line-height: 1.35; }
+#dw-missing p { margin: .4rem 0 .8rem; font-size: .93rem; }
+#dw-missing .dw-missing-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+#dw-missing button {
+  flex: 1 0 0; min-width: max-content;
+  background: transparent;
+  color: var(--dm-ink);
+  border: 1px solid var(--dm-line);
+  border-radius: 7px;
+  min-height: 44px;
+  padding: 5px 10px;
+  font-size: .92rem;
+  font-weight: 600;
+}
+#dw-missing button[aria-expanded=true] {
+  background: var(--dm-ink);
+  color: var(--bs-body-bg, white);
+}
+#dw-missing button:hover { border-color: var(--dm-ink); }
+#dw-missing details { margin: .5rem 0 0; border: 1px solid var(--dm-line); }
+#dw-missing details:first-child { margin-top: .7rem; }
+#dw-missing summary { padding: .58rem .8rem; min-height: 44px; cursor: pointer; font-weight: 600; }
+#dw-missing summary::marker, #dw-missing details[open] summary { color: var(--dm-ink); }
+#dw-missing details p { margin: .05rem 0 .2rem; }
+#dw-missing details > div { display: flex; gap: 0 1.2rem; flex-wrap: wrap; }
+#dw-missing details a { display: inline-flex; align-items: center; color: var(--dm-ink); min-height: 44px; font-size: .9rem; }
+#dw-missing small { display: block; margin-top: .75rem; }
+#dw-missing :focus-visible { outline: 2px solid var(--dm-ink); outline-offset: 3px; }
+@media (max-width: 480px) {
+  #dw-missing button { padding-inline: 5px; font-size: .85rem; }
+  #dw-missing .dw-missing-actions { gap: 4px; }
+}
+#dw-missing-title span { font-size: .85rem; font-weight: 500; color: var(--dm-ink); }

@@ -34,6 +34,11 @@ include-after-body:
 
 ## 界面与排版 {#layout-updates .update-group}
 
+### <time datetime="2026-12-30">2026 年 12 月 30 日</time> {#collection-checks}
+
+- [收集查漏](collectibles/memorium.md)按辞书、角色立绘和 CG 差分整理了 12 个常见问题。比如见过 Sam 却找不到他的辞书条目，或重启后少了一套立绘，都能查到该从哪段剧情补起。
+- 切换分类或旋转屏幕时，收集表格会按可用宽度调整排版。
+
 ### <time datetime="2026-12-29">2026 年 12 月 29 日</time> {#reader-tools}
 
 - **随文预览**　将鼠标停在带有小卡片图标的链接上，就能查看分支前的存档时机或本源之轮的操作方法。手机上轻点一次预览，再点一次打开链接。

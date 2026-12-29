@@ -71,5 +71,5 @@ You can post comments and replies without an account in the public **Discussion*
 ::: {.dw-discussions-entry}
 [View all discussions](discussions.md)
 
-Browse public discussions in English and Chinese, then open a comment to read and reply on the original page.
+Public comments from both language editions link back to the original guide page for the full thread and replies.
 :::

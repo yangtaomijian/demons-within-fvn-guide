@@ -8,13 +8,13 @@
     fit: 'Fit', expand: 'Full Interactive Map',
     close: 'Close map', full: 'Browser fullscreen', rotate: 'Rotate your device for a wider view.',
     overview: 'Story overview', page: 'Page', previous: 'Previous page', next: 'Next page',
-    select: 'Select an entry to view its unlock condition.', browse: 'Browse all unlock conditions',
+    browse: 'Browse all unlock conditions',
     category: 'Category', empty: 'Empty slot', position: '3 columns × 4 rows'
   } : {
     fit: '适合窗口', expand: '完整互动图',
     close: '关闭地图', full: '浏览器全屏', rotate: '横向旋转设备可获得更宽视野。',
     overview: '主线概览', page: '第', previous: '上一页', next: '下一页',
-    select: '选择一个条目，即可在此查看解锁条件。', browse: '浏览本类全部解锁条件',
+    browse: '浏览本类全部解锁条件',
     category: '类别', empty: '空槽', position: '3 列 × 4 行'
   };
 
@@ -40,8 +40,13 @@
       cell.prepend(label);
     }));
     // Measure the table's actual available width, including narrow desktop columns.
+    let frame = 0;
     const update = () => {
-      const narrow = wrap.getBoundingClientRect().width < 576;
+      frame = 0;
+      const width = wrap.getBoundingClientRect().width;
+      if (!width) return; // Hidden tabs have no usable width yet.
+      const narrow = width < 576;
+      if (wrap.classList.contains('dw-record-mode') === narrow) return;
       wrap.classList.toggle('dw-record-mode', narrow);
       if (narrow) {
         table.setAttribute('role', 'list');
@@ -57,7 +62,10 @@
         });
       }
     };
-    new ResizeObserver(update).observe(wrap);
+    // Switching modes also changes table height. Write outside observer delivery.
+    new ResizeObserver(() => {
+      if (!frame) frame = requestAnimationFrame(update);
+    }).observe(wrap);
     update();
   }
 
@@ -619,8 +627,7 @@
     let selectedId = '';
     const clearSelection = () => {
       locator.querySelectorAll('.dw-slot-grid a[aria-current="true"]').forEach(link => link.removeAttribute('aria-current'));
-      locator.querySelectorAll('.dw-memory-detail').forEach(detail =>
-        detail.replaceChildren(el('p', 'dw-memory-prompt', words.select)));
+      locator.querySelectorAll('.dw-memory-detail').forEach(detail => detail.replaceChildren());
       selectedId = '';
     };
     const selectCategory = (index, byUser) => {
@@ -671,7 +678,6 @@
       state.show(0); pageStates.push(state);
       const detail = el('section', 'dw-memory-detail');
       detail.setAttribute('aria-live', 'polite');
-      detail.append(el('p', 'dw-memory-prompt', words.select));
       panel.append(detail);
       grids.forEach(grid => grid.addEventListener('click', event => {
         const link = event.target.closest('a');

@@ -6,9 +6,7 @@ toc-depth: 2
 search: false
 ---
 
-*Demons Within* has no official gallery in **Public 15.0**. Use the scene names below to find the CGs and special illustrations in the main story.
-
-These groupings are specific to the guide. The descriptions contain visual and story spoilers.
+*Demons Within* has no official gallery in **Public 15.0**. This guide groups the main story’s CGs and special illustrations in story order and contains visual and story spoilers.
 
 | Scene group | Where it appears | Main requirement |
 |---|---|---|

@@ -23,8 +23,8 @@
   const state = mount.querySelector('#state'), list = mount.querySelector('#discussions'), more = mount.querySelector('#more');
   mount.querySelector('#title').textContent = en ? 'All guide discussions' : '全站讨论';
   mount.querySelector('#description').textContent = en ?
-    'Browse discussions in English and Chinese. Select a post to read or reply on the original guide page.' :
-    '这里汇集了中英文攻略页的讨论。点开一条发言，就能回到原页阅读和回复。';
+    'Public comments from both language editions link back to the original guide page for the full thread and replies.' :
+    '这里汇集了中英文攻略页的公开留言，完整对话和回复都在原页。';
   const style = document.createElement('style');
   style.textContent = `
     #dw-discussion-hub {

@@ -6,7 +6,7 @@ toc-depth: 3
 search: false
 ---
 
-*Demons Within* tracks the Memory Codex and Sprite Viewer separately. If you’ve met a character but can’t open their profile, check the Codex list. If you can open it but an expression, outfit or special form is missing, check the Sprite Viewer list. This guide contains **Public 15.0** story spoilers and omits full Codex entries and game artwork.
+*Demons Within* tracks the Memory Codex and Sprite Viewer separately, so unlocking a character’s profile can still leave expressions, outfits and special forms locked. This guide contains **Public 15.0** story spoilers and omits full Codex entries and game artwork.
 
 [Memory Codex](#memorium) · [Sprite Viewer](#sprite-viewer)
 
@@ -14,7 +14,7 @@ search: false
 
 The main story has **41 Memory Codex entries** covering 14 characters, 10 events, 10 environments and seven factions. You need to **click** highlighted words in the story for 35 of them, while the other six unlock automatically.
 
-Open **Memorium → Memory Codex** and find the empty slot. Select the same category, page and position below to see how to fill it. Each page has **3 columns × 4 rows** in reading order, starting at the top left. A dash (—) means there’s no entry in that slot.
+The grid follows **Memorium → Memory Codex** by category and page, with **3 columns × 4 rows** in reading order from the top left. A dash (—) marks an unused slot.
 
 :::: {.dw-lookup-tabs .dw-memory-tabs}
 
@@ -137,7 +137,7 @@ Rows 2–4 are empty.
 - For **Exalted Donations**, let Sam ask his question during Truth or Dare without intervening, then click the highlighted phrase.
 
 ::: {.callout-note title="Version note" #memorium-limit}
-Both Public 14.6 and 15.0 check the old Codex records for Red-eyes Wolf and Red-eyes Fox at startup. Each entry carries over if you previously unlocked it. If an entry you had unlocked still appears locked, quit the game completely and relaunch it before checking the Codex again. This only restores those two entries. If you’re continuing from an older story save, keep the original and save in a different slot once it loads.
+Public 14.6 and 15.0 check just two old Codex entries at startup, Red-eyes Wolf and Red-eyes Fox, and restore whichever of the two you unlocked. If a previously unlocked entry still appears locked, quit the game completely and relaunch it before checking the Codex again. When continuing from an older story save, keep the original and save in a different slot once it loads.
 
 To unlock [Dawn Tournament (Public 14.6 only)]{#mem-dawn-tournament}, click the highlighted phrase when the Order’s competition comes up during recovery. Public 15.0 removed the event from the Codex and the link from the English text.
 
@@ -167,7 +167,7 @@ To unlock [Dawn Tournament (Public 14.6 only)]{#mem-dawn-tournament}, click the 
 | [Jen]{#mem-jen} | On Bear Day, click “weasel” at the Heirdall Library front desk. |
 | [Helen]{#mem-helen} | On Tiger Day, click “the fox” when Helen appears later in the tavern. |
 | [Jayden]{#mem-jayden} | On Tiger Day, click Jayden's name when you first meet him in the tavern. |
-| [Boris]{#mem-boris} | On Tiger Day, click “Boris” when you first meet him. On either route, you can also click his name when he grabs Resnick’s shoulder from behind at The Weary Soldier. |
+| [Boris]{#mem-boris} | Click “Boris” when you first meet him on Tiger Day or, on either route, when he grabs Resnick’s shoulder from behind at The Weary Soldier. |
 | [Red-eyes Wolf]{#mem-red-eyes-wolf} | Late in the Sloth chapter, click “wolf” as Resnick thinks about the two Red-eyes while changing into his uniform in his room. See the [version note](#memorium-limit) for older records. |
 | [Red-eyes Fox]{#mem-red-eyes-fox} | Late in the Sloth chapter, Resnick changes into his uniform in his room. Click “fox” in the same sentence as “wolf” to unlock the fox separately. See the [version note](#memorium-limit) for older records. |
 | [Russel]{#mem-russel} | Click “RUSSEL?!” when Resnick reunites with his brother after the Sloth awakening. |
@@ -185,7 +185,7 @@ To unlock [Dawn Tournament (Public 14.6 only)]{#mem-dawn-tournament}, click the 
 | [Spare Days]{#mem-spare-days} | Click “spare day” when the group discusses their plans in the baths after the warehouse incident. |
 | [Resnick's Favorite Book]{#mem-resnick-s-favorite-book} | On Bear Day, click ‘Through Prestige and Honor’ as Resnick and Ludwig pick out books together after Ludwig returns. |
 | [Prank on Edwin]{#mem-prank-on-edwin} | On Bear Day, skip any of the first three Wheels at the library table. Click “prank on Edwin” when the two go back to reading and reminisce. Choosing Lust at all three skips this conversation. |
-| [Fishing with Father]{#mem-fishing-with-father} | As soon as the scene shifts to the river in Day of Reprieve, click “all the time with his father” in the narration. The link is gone by the time the brothers sit down to talk. |
+| [Fishing with Father]{#mem-fishing-with-father} | Click “all the time with his father” in the opening narration of the river scene in Day of Reprieve, before the brothers sit down to talk. |
 | [Bacon in the Water]{#mem-bacon-in-the-water} | In Day of Reprieve, click “dad dropped one of mom’s bacon wraps in the water” during the brothers’ conversation by the river. |
 | [Russel's Best Prank]{#mem-russel-s-best-prank} | Unlocks with the next four entries as the brothers reminisce by the river in Day of Reprieve. |
 | [Meeting Sam]{#mem-meeting-sam} | Unlocks automatically during the riverside conversation in Day of Reprieve. |
@@ -210,7 +210,7 @@ To unlock [Dawn Tournament (Public 14.6 only)]{#mem-dawn-tournament}, click the 
 | [Heirdall Library]{#mem-heirdall-library} | Click “Heirdall’s library” on arrival during Bear Day. |
 | [The Weary Soldier]{#mem-the-weary-soldier} | Click “The Weary Soldier” on arrival during Tiger Day. |
 | [Old Warehouse]{#mem-old-warehouse} | Click “abandoned warehouse” during the report in the infirmary after the warehouse incident. |
-| [The Marshlands]{#mem-the-marshlands} | On Bear Day, let Resnick keep researching alone and click “Marshlands” when he reads about where the Red-eyes live. Lust skips this passage. |
+| [The Marshlands]{#mem-the-marshlands} | On Bear Day, skip Lust while Resnick researches alone so you can click “Marshlands” when he reads about where the Red-eyes live. |
 | [The Capital]{#mem-the-capital} | Click “the Capital” while Resnick and Russel clean the Watch House after the Sloth awakening. |
 
 
@@ -223,7 +223,7 @@ To unlock [Dawn Tournament (Public 14.6 only)]{#mem-dawn-tournament}, click the 
 | Entry | Where and how to unlock |
 |---|---|
 | [Dawnbreak Order]{#mem-dawnbreak-order} | Click “Dawnbreak Order” as Resnick looks out at the training courtyard from the infirmary. |
-| [Red-eyes]{#mem-red-eyes} | On Bear Day, let Resnick keep researching alone and click “Red-eyes” in the introduction. Lust skips this passage. |
+| [Red-eyes]{#mem-red-eyes} | On Bear Day, skip Lust while Resnick researches alone so you can click “Red-eyes” in the introduction. |
 | [Grand Marshall Alistair]{#mem-grand-marshall-alistair} | Click “Grand Marshall Alistair” when Russel first arrives after the Sloth awakening and talks about the Order. |
 | [Earning a Name]{#mem-earning-a-name} | Click “second name” during the conversation in the Watch House baths after the Sloth awakening. |
 | [Commander Arlington]{#mem-commander-arlington} | Click “Commander Arlington” during the later conversation in the officers’ bath. |
@@ -391,7 +391,7 @@ Garret’s two new poses in Public 15.0, one in armor and one shirtless, are ava
 
 ::::
 
-You can invite only one visitor per Tiger Day. To unlock the other visitor’s states, reload before the confrontation behind the tavern and change your choice. You’ll still need Lust to open the door and again to have him join in.
+Only one visitor can come on Tiger Day, so reload before the confrontation with Boris behind the tavern and change your choice for the other visitor’s sprites. For either visitor, choose Lust on Resnick to open the door and again on the visitor to have him join in.
 
 The Viewer groups several poses and outfits together. When Garret, Gunther or Red-eyes Wolf changes appearance in the story, check the table to see which group it belongs to.
 
@@ -399,8 +399,10 @@ The Viewer groups several poses and outfits together. When Garret, Gunther or Re
 
 <div id="unlock-title"></div>
 
-<section id="bear-day-lookup" class="unlock-card" aria-labelledby="bear-title"><div class="bear-eyebrow">BEAR DAY · UNLOCK HELP</div><h3 id="bear-title" class="unlock-card-title">Bear Day: two easily confused unlocks</h3><p class="bear-intro">Missing the Marshlands or Red-eyes entries, or unsure how Prank on Edwin relates to Ludwig’s Viewer groups? Check these two separate points.</p><a class="bear-route" href="../guide/choices.qmd#bear-library">Full library walkthrough →</a><div class="bear-body"></div><p class="bear-footer">Memorium entries require clicking highlighted words; Viewer states unlock automatically. </p><a href="#memorium">Back to the slot lookup ↑</a></section><section id="tiger-day-lookup" class="unlock-card" aria-labelledby="tiger-title"><div class="bear-eyebrow">TIGER DAY</div><h3 id="tiger-title" class="unlock-card-title">Boris / Jayden: the visitor is chosen earlier</h3><p class="bear-intro">For the other visitor’s Viewer group, reload before confronting Boris behind the tavern, not just before the knock.</p><ul class="bear-records"><li><strong>Behind the tavern: Lust → Boris</strong><div><details><summary>Full conditions</summary><div data-original-condition="sprite-boris-tiger-day"></div></details><a class="bear-original" href="#sprite-boris-tiger-day">Original entry ↗</a></div></li><li><strong>Behind the tavern: do not intervene → Jayden</strong><div><details><summary>Full conditions</summary><div data-original-condition="sprite-jayden-tiger-day"></div></details><a class="bear-original" href="#sprite-jayden-tiger-day">Original entry ↗</a></div></li></ul><p class="bear-caution">Both routes then require Lust at the door and again at the visitor’s own wheel. The intervening locked double wheel does not change the visitor; one run cannot unlock both groups.</p><p class="bear-footer">Boris’s casual outfit is not a guaranteed reward from this replay.</p><a class="bear-route" href="../guide/choices.qmd#boris-jayden">Full visitor branch walkthrough →</a></section>
+<section id="bear-day-lookup" class="unlock-card" aria-labelledby="bear-title"><div class="bear-eyebrow">BEAR DAY · UNLOCK HELP</div><h3 id="bear-title" class="unlock-card-title">Bear Day: two easily confused unlocks</h3><p class="bear-intro">Resnick can unlock the Marshlands and Red-eyes entries while researching alone. The later choices at the table determine whether you get Prank on Edwin or Ludwig’s extra sprites.</p><a class="bear-route" href="../guide/choices.qmd#bear-library">Full library walkthrough →</a><div class="bear-body"></div><p class="bear-footer">Click the highlighted words for these two Codex entries. Ludwig’s sprites unlock automatically on his branch.</p><a href="#memorium">Back to the slot lookup ↑</a></section><section id="tiger-day-lookup" class="unlock-card" aria-labelledby="tiger-title"><div class="bear-eyebrow">TIGER DAY</div><h3 id="tiger-title" class="unlock-card-title">Boris / Jayden: the visitor is chosen earlier</h3><p class="bear-intro">For the other visitor’s Viewer group, reload before confronting Boris behind the tavern, not just before the knock.</p><ul class="bear-records"><li><strong>Behind the tavern: Lust → Boris</strong><div><details><summary>Full conditions</summary><div data-original-condition="sprite-boris-tiger-day"></div></details><a class="bear-original" href="#sprite-boris-tiger-day">Original entry ↗</a></div></li><li><strong>Behind the tavern: do not intervene → Jayden</strong><div><details><summary>Full conditions</summary><div data-original-condition="sprite-jayden-tiger-day"></div></details><a class="bear-original" href="#sprite-jayden-tiger-day">Original entry ↗</a></div></li></ul><p class="bear-caution">Both routes then require Lust at the door and again at the visitor’s own wheel. The intervening locked double wheel does not change the visitor; one run cannot unlock both groups.</p><p class="bear-footer">Boris’s casual outfit is not a guaranteed reward from this replay.</p><a class="bear-route" href="../guide/choices.qmd#boris-jayden">Full visitor branch walkthrough →</a></section>
 
+<link rel="stylesheet" href="../assets/dw-missing.css">
+<script src="../assets/dw-missing.js" defer></script>
 <link rel="stylesheet" href="../assets/dw-unlock-help.css">
 <script src="../assets/dw-unlock-help.js" defer></script>
 

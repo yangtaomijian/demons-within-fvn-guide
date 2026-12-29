@@ -131,7 +131,7 @@ main.content .dw-memory-enhanced > .dw-tab-panel { padding-bottom: 1.1rem; }
 .dw-memory-detail h3 { margin: 0 0 .2rem; font: inherit; font-size: 1.08rem; font-weight: 700; color: var(--dw-heading); }
 .dw-memory-detail-meta { color: var(--dw-text-soft); font-size: .82rem; margin: 0 0 .55rem; }
 .dw-memory-detail-body { line-height: 1.65; }
-.dw-memory-prompt { margin: 0; color: var(--dw-text-soft); }
+.dw-memory-detail:empty { display: none; }
 main.content .dw-memory-browse { margin-block: 1.5rem 2rem; }
 main.content .dw-memory-browse > summary { min-height: 44px; display: flex; align-items: center; }
 main.content .dw-memory-browse .dw-condition-tabs { margin: 0; }

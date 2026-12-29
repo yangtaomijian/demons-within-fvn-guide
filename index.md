@@ -72,5 +72,5 @@ include-after-body:
 ::: {.dw-discussions-entry}
 [查看全站讨论](discussions.md)
 
-浏览中英文攻略页的公开讨论，点开留言即可回到原页阅读和回复。
+这里汇集了中英文攻略页的公开留言，完整对话和回复都在原页。
 :::

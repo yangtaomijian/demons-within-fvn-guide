@@ -34,6 +34,11 @@ Game release dates and guide updates are listed separately.
 
 ## Layout and navigation {#layout-updates .update-group}
 
+### <time datetime="2026-12-30">30 December 2026</time> {#collection-checks}
+
+- [Missing unlocks](collectibles/memorium.md) covers 12 questions about the Codex, sprites and CG variants. If you’ve met Sam but his entry is still locked, or an outfit disappears after a restart, you can check which scene to replay.
+- Collection tables now adjust to the available width when you switch categories or rotate your screen.
+
 ### <time datetime="2026-12-29">29 December 2026</time> {#reader-tools}
 
 - Hover over a link with a small note icon for a **preview** showing when to save before a choice or how to use the Wheel. On a touchscreen, tap once to preview and again to open the link.

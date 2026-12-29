@@ -16,7 +16,7 @@
     },
     "discussions.html": {
       "title": "全站讨论 – Demons Within 玩家攻略",
-      "description": "这里汇集了中英文攻略页的讨论。点开一条留言，就能回到对应的攻略页查看上下文或回复。",
+      "description": "这里汇集了中英文攻略页的公开留言，完整对话和回复都在原页。",
       "share_title": "全站讨论 – Demons Within Public 15.0",
       "share_description": "浏览玩家讨论，回到对应攻略页阅读和回复。留言可能涉及后续剧情。"
     },
@@ -32,7 +32,7 @@
     },
     "en/discussions.html": {
       "title": "All guide discussions – Demons Within Player Guide",
-      "description": "Browse discussions in English and Chinese. Select a post to read the full thread or reply on the original guide page.",
+      "description": "Public comments from both language editions link back to the original guide page for the full thread and replies.",
       "share_title": "All guide discussions – Demons Within Public 15.0",
       "share_description": "Browse player discussions and reply on the original guide page. Comments may contain spoilers."
     },
