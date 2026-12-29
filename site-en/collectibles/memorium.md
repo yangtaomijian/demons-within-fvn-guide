@@ -6,15 +6,15 @@ toc-depth: 3
 search: false
 ---
 
-This page covers the Memory Codex and Sprite Viewer unlocks in the **Public 15.0** main story of *Demons Within*. The Codex holds character, event, environment and faction entries; the Sprite Viewer separately records expressions, outfits and special forms. This guide does not reproduce the Codex text or game assets, but it does contain story spoilers.
+*Demons Within* tracks the Memory Codex and Sprite Viewer separately. If you’ve met a character but can’t open their profile, check the Codex list. If you can open it but an expression, outfit or special form is missing, check the Sprite Viewer list. This guide contains **Public 15.0** story spoilers and omits full Codex entries and game artwork.
 
 [Memory Codex](#memorium) · [Sprite Viewer](#sprite-viewer)
 
 ## Memory Codex {#memorium}
 
-The main story has **41 Memory Codex entries**: 14 characters, 10 events, 10 environments and seven factions. Of these, 35 require you to **click** the highlighted term in the story; six unlock automatically.
+The main story has **41 Memory Codex entries** covering 14 characters, 10 events, 10 environments and seven factions. You need to **click** highlighted words in the story for 35 of them, while the other six unlock automatically.
 
-Open **Memorium → Memory Codex** in the game, check the category, page and missing slot, then select the matching entry below. Each page has **3 columns × 4 rows**, filled left to right, then top to bottom. “—” means there is no entry in that slot.
+Open **Memorium → Memory Codex** and find the empty slot. Select the same category, page and position below to see how to fill it. Each page has **3 columns × 4 rows** in reading order, starting at the top left. A dash (—) means there’s no entry in that slot.
 
 :::: {.dw-lookup-tabs .dw-memory-tabs}
 
@@ -130,16 +130,16 @@ Rows 2–4 are empty.
 
 ### Easy-to-Miss Branches {#memorium-missables}
 
-- **Six entries require Bear Day:** Jen, Heirdall Library, The Marshlands, Red-eyes, Resnick's Favorite Book and Prank on Edwin.
-- **Prank on Edwin and Ludwig's later-interaction Viewer states need separate replays:** leave any of the first three table opportunities alone to click Prank on Edwin during the conversation after they return to reading. Lust at all three opens the later interaction and its Viewer states. Once there, neither of the final two choices can return you to the reading scene containing Prank on Edwin. Replay from before the first table opportunity.
-- **Three entries require Tiger Day:** Helen, Jayden and The Weary Soldier. Boris appears earlier on Tiger Day, but his name is clickable again in the later shared story, so his entry is not exclusive to Tiger Day.
-- To compare Bear Day and Tiger Day, reload a save from before choosing Edwin's or Ludwig's day off. See [the day-off branches](../guide/choices.qmd#day-off) for the choices and save advice.
-- **Exalted Donations** also depends on Sam's turn: reach his question, don't intervene, then click the term. All three steps are required.
+- **Six entries require Bear Day** and all are in the library. Look for Jen, Heirdall Library, The Marshlands, Red-eyes, Resnick's Favorite Book and Prank on Edwin. Let Resnick continue his research without intervening to find The Marshlands and Red-eyes.
+- **Save before the first Wheel at the table** to collect both Prank on Edwin and Ludwig’s Viewer states. Skip any of the first three Wheels and click the highlighted phrase when the two go back to reading. Reload, choose Lust four times in a row and finish the scene for both of Ludwig’s groups. By the fourth Wheel, it’s too late to go back to reading.
+- **Three entries require Tiger Day** to unlock, namely Helen, Jayden and The Weary Soldier. If you miss Boris here, you can still click his name later in the main story.
+- To switch days, reload a save from the baths before Edwin approaches. See [the day-off branches](../guide/choices.qmd#day-off).
+- For **Exalted Donations**, let Sam ask his question during Truth or Dare without intervening, then click the highlighted phrase.
 
 ::: {.callout-note title="Version note" #memorium-limit}
-Public 14.6 fixes the Red-eyes Wolf and Red-eyes Fox Codex record issues and adds compatibility for older records.
+Both Public 14.6 and 15.0 check the old Codex records for Red-eyes Wolf and Red-eyes Fox at startup. Each entry carries over if you previously unlocked it. If an entry you had unlocked still appears locked, quit the game completely and relaunch it before checking the Codex again. This only restores those two entries. If you’re continuing from an older story save, keep the original and save in a different slot once it loads.
 
-[Dawn Tournament (Public 14.6 only)]{#mem-dawn-tournament}: In 14.6, click the highlighted phrase when the Order’s competition comes up during recovery. Public 15.0 no longer lists this event in the Memory Codex.
+To unlock [Dawn Tournament (Public 14.6 only)]{#mem-dawn-tournament}, click the highlighted phrase when the Order’s competition comes up during recovery. Public 15.0 removed the event from the Codex and the link from the English text.
 
 :::
 
@@ -158,20 +158,20 @@ Public 14.6 fixes the Red-eyes Wolf and Red-eyes Fox Codex record issues and add
 
 | Entry | Where and how to unlock |
 |---|---|
-| [Resnick]{#mem-resnick} | Click the highlighted reference to Resnick in the infirmary at the start of his recovery. |
+| [Resnick]{#mem-resnick} | Click “himself” in the infirmary at the start of Resnick’s recovery. |
 | [Ludwig]{#mem-ludwig} | Click Ludwig's name as he stays beside the bed at the start of Resnick's recovery. |
 | [Edwin]{#mem-edwin} | Click Edwin's name when he comes to the infirmary window during recovery. |
 | [Sam]{#mem-sam} | Click Sam's name when he examines Resnick in the infirmary after the warehouse incident. |
 | [Garret]{#mem-garret} | Click Garret's name when Resnick reports to his office before the first warehouse fight. |
-| [Gunther]{#mem-gunther} | Click Gunther's name during the infirmary report after the warehouse incident. |
-| [Jen]{#mem-jen} | On Ludwig's Bear Day, click Jen's name at the Heirdall Library front desk. |
-| [Helen]{#mem-helen} | On Edwin's Tiger Day, click Helen's name when she appears later in the tavern scene. |
+| [Gunther]{#mem-gunther} | Click “bull” during the report in the infirmary after the warehouse incident. |
+| [Jen]{#mem-jen} | On Bear Day, click “weasel” at the Heirdall Library front desk. |
+| [Helen]{#mem-helen} | On Tiger Day, click “the fox” when Helen appears later in the tavern. |
 | [Jayden]{#mem-jayden} | On Tiger Day, click Jayden's name when you first meet him in the tavern. |
-| [Boris]{#mem-boris} | Click Boris's name when you first meet him on Tiger Day. If you miss it, his name is clickable again at The Weary Soldier later in the shared main story. |
-| [Red-eyes Wolf]{#mem-red-eyes-wolf} | Continue from the black wolf ambush into the Sloth story, then click his name in the later passage describing Red-eyes Wolf and Red-eyes Fox. See the [version note](#memorium-limit) for the 14.6 fix and older records. |
-| [Red-eyes Fox]{#mem-red-eyes-fox} | Appears in the same passage as Red-eyes Wolf; click this name separately. See the [version note](#memorium-limit) for the 14.6 fix and older records. |
-| [Russel]{#mem-russel} | Click Russel's name when Resnick reunites with his brother in the shared story after the Sloth awakening. |
-| [Brigham]{#mem-brigham} | Unlocks automatically during Fated Encounter after the market incident; no name click needed. |
+| [Boris]{#mem-boris} | On Tiger Day, click “Boris” when you first meet him. On either route, you can also click his name when he grabs Resnick’s shoulder from behind at The Weary Soldier. |
+| [Red-eyes Wolf]{#mem-red-eyes-wolf} | Late in the Sloth chapter, click “wolf” as Resnick thinks about the two Red-eyes while changing into his uniform in his room. See the [version note](#memorium-limit) for older records. |
+| [Red-eyes Fox]{#mem-red-eyes-fox} | Late in the Sloth chapter, Resnick changes into his uniform in his room. Click “fox” in the same sentence as “wolf” to unlock the fox separately. See the [version note](#memorium-limit) for older records. |
+| [Russel]{#mem-russel} | Click “RUSSEL?!” when Resnick reunites with his brother after the Sloth awakening. |
+| [Brigham]{#mem-brigham} | Unlocks automatically at the end of the scene where Resnick cleans the infirmary early in Fated Encounter, before the chase in the market. |
 
 
 :::
@@ -182,16 +182,16 @@ Public 14.6 fixes the Red-eyes Wolf and Red-eyes Fox Codex record issues and add
 
 | Entry | Where and how to unlock |
 |---|---|
-| [Spare Days]{#mem-spare-days} | Click the highlighted phrase when the group discusses days off in the baths after the warehouse incident. |
-| [Resnick's Favorite Book]{#mem-resnick-s-favorite-book} | On Bear Day, click the book title while choosing books together after Ludwig returns to the library. |
-| [Prank on Edwin]{#mem-prank-on-edwin} | Leave any of the first three opportunities at the Bear Day library table alone. During the conversation after they return to reading, click the highlighted phrase as they recall the past. Lust at all three leads to a different conclusion without this link. |
-| [Fishing with Father]{#mem-fishing-with-father} | During the riverside fishing scene in Day of Reprieve, click the highlighted phrase as the brothers discuss their childhood. |
-| [Bacon in the Water]{#mem-bacon-in-the-water} | Click the highlighted phrase in the same riverside recollection. |
-| [Russel's Best Prank]{#mem-russel-s-best-prank} | Unlocks automatically during a sequence of recollections in the riverside conversation in Day of Reprieve. |
-| [Meeting Sam]{#mem-meeting-sam} | Unlocks automatically in the same passage as the preceding entry. |
-| [Passing Out in the Baths]{#mem-passing-out-in-the-baths} | Unlocks automatically in the same passage as the preceding entry. |
-| [Captain's Worst Punishment]{#mem-captain-s-worst-punishment} | Unlocks automatically in the same passage as the preceding entry. |
-| [Scary Sounds at Night]{#mem-scary-sounds-at-night} | Unlocks automatically in the same passage as the preceding entry. |
+| [Spare Days]{#mem-spare-days} | Click “spare day” when the group discusses their plans in the baths after the warehouse incident. |
+| [Resnick's Favorite Book]{#mem-resnick-s-favorite-book} | On Bear Day, click ‘Through Prestige and Honor’ as Resnick and Ludwig pick out books together after Ludwig returns. |
+| [Prank on Edwin]{#mem-prank-on-edwin} | On Bear Day, skip any of the first three Wheels at the library table. Click “prank on Edwin” when the two go back to reading and reminisce. Choosing Lust at all three skips this conversation. |
+| [Fishing with Father]{#mem-fishing-with-father} | As soon as the scene shifts to the river in Day of Reprieve, click “all the time with his father” in the narration. The link is gone by the time the brothers sit down to talk. |
+| [Bacon in the Water]{#mem-bacon-in-the-water} | In Day of Reprieve, click “dad dropped one of mom’s bacon wraps in the water” during the brothers’ conversation by the river. |
+| [Russel's Best Prank]{#mem-russel-s-best-prank} | Unlocks with the next four entries as the brothers reminisce by the river in Day of Reprieve. |
+| [Meeting Sam]{#mem-meeting-sam} | Unlocks automatically during the riverside conversation in Day of Reprieve. |
+| [Passing Out in the Baths]{#mem-passing-out-in-the-baths} | Unlocks automatically during the riverside conversation in Day of Reprieve. |
+| [Captain's Worst Punishment]{#mem-captain-s-worst-punishment} | Unlocks automatically during the riverside conversation in Day of Reprieve. |
+| [Scary Sounds at Night]{#mem-scary-sounds-at-night} | Unlocks automatically during the riverside conversation in Day of Reprieve. |
 
 
 :::
@@ -202,16 +202,16 @@ Public 14.6 fixes the Red-eyes Wolf and Red-eyes Fox Codex record issues and add
 
 | Entry | Where and how to unlock |
 |---|---|
-| [Infirmary]{#mem-infirmary} | Click the highlighted place name when Resnick identifies the room at the start of his recovery. |
-| [Resnick's Bedroom]{#mem-resnick-s-bedroom} | Click the highlighted place name on returning to the bedroom for the first night after recovery. |
-| [Baths]{#mem-baths} | Click the highlighted place name when visiting the Watch House baths after the warehouse incident. |
-| [Inner Courtyard]{#mem-inner-courtyard} | Click the highlighted place name while looking into the courtyard from the infirmary window during recovery. |
-| [Heirdall City]{#mem-heirdall-city} | Click the city name when Resnick resumes patrol before the first warehouse fight. |
-| [Heirdall Library]{#mem-heirdall-library} | On Bear Day, click the highlighted place name after arriving at the library. |
-| [The Weary Soldier]{#mem-the-weary-soldier} | On Tiger Day, click the highlighted place name after arriving at the tavern. |
-| [Old Warehouse]{#mem-old-warehouse} | Click the highlighted place name during the infirmary report after the warehouse incident. |
-| [The Marshlands]{#mem-the-marshlands} | Click the highlighted place name while researching the Red-eyes alone on Bear Day. Choosing Lust during the solo research skips this passage. |
-| [The Capital]{#mem-the-capital} | Click the highlighted place name while cleaning the Watch House with Russel and discussing the capital in the shared story after the Sloth awakening. |
+| [Infirmary]{#mem-infirmary} | Click “infirmary” when Resnick recognizes the room at the start of his recovery. |
+| [Resnick's Bedroom]{#mem-resnick-s-bedroom} | Click “bedroom” when Resnick returns to his room on the first night after recovery. |
+| [Baths]{#mem-baths} | Click “baths” when Resnick visits the Watch House baths after the warehouse incident. |
+| [Inner Courtyard]{#mem-inner-courtyard} | Click “inner courtyard” when Resnick looks out of the infirmary window during recovery. |
+| [Heirdall City]{#mem-heirdall-city} | Click “Heirdall” when Resnick resumes his patrol before the first warehouse fight. |
+| [Heirdall Library]{#mem-heirdall-library} | Click “Heirdall’s library” on arrival during Bear Day. |
+| [The Weary Soldier]{#mem-the-weary-soldier} | Click “The Weary Soldier” on arrival during Tiger Day. |
+| [Old Warehouse]{#mem-old-warehouse} | Click “abandoned warehouse” during the report in the infirmary after the warehouse incident. |
+| [The Marshlands]{#mem-the-marshlands} | On Bear Day, let Resnick keep researching alone and click “Marshlands” when he reads about where the Red-eyes live. Lust skips this passage. |
+| [The Capital]{#mem-the-capital} | Click “the Capital” while Resnick and Russel clean the Watch House after the Sloth awakening. |
 
 
 :::
@@ -222,13 +222,13 @@ Public 14.6 fixes the Red-eyes Wolf and Red-eyes Fox Codex record issues and add
 
 | Entry | Where and how to unlock |
 |---|---|
-| [Dawnbreak Order]{#mem-dawnbreak-order} | Click the organization name while looking from the infirmary toward the training courtyard during recovery. |
-| [Red-eyes]{#mem-red-eyes} | Click the faction name during Bear Day's solo research. Choosing Lust there skips this passage. |
-| [Grand Marshall Alistair]{#mem-grand-marshall-alistair} | Click the name when Russel first arrives and discusses the Order in the shared story after the Sloth awakening. |
-| [Earning a Name]{#mem-earning-a-name} | In the same shared-story passage, click the highlighted phrase when the group discusses earning a second name. |
-| [Commander Arlington]{#mem-commander-arlington} | Click the name during the later officers' bath conversation. |
-| [Dawnbreak Elites]{#mem-dawnbreak-elites} | Click the highlighted phrase when the Order's elite troops are discussed by the river during Day of Reprieve. |
-| [Exalted Donations]{#mem-exalted-donations} | **Don't intervene** on Sam's Truth or Dare turn, then click the highlighted phrase. Lust changes the question and removes the link. See [Sam's Truth or Dare question](../guide/choices.qmd#truth-or-dare). |
+| [Dawnbreak Order]{#mem-dawnbreak-order} | Click “Dawnbreak Order” as Resnick looks out at the training courtyard from the infirmary. |
+| [Red-eyes]{#mem-red-eyes} | On Bear Day, let Resnick keep researching alone and click “Red-eyes” in the introduction. Lust skips this passage. |
+| [Grand Marshall Alistair]{#mem-grand-marshall-alistair} | Click “Grand Marshall Alistair” when Russel first arrives after the Sloth awakening and talks about the Order. |
+| [Earning a Name]{#mem-earning-a-name} | Click “second name” during the conversation in the Watch House baths after the Sloth awakening. |
+| [Commander Arlington]{#mem-commander-arlington} | Click “Commander Arlington” during the later conversation in the officers’ bath. |
+| [Dawnbreak Elites]{#mem-dawnbreak-elites} | Click “Dawnbreak Elites” during the riverside conversation in Day of Reprieve. |
+| [Exalted Donations]{#mem-exalted-donations} | **Don't intervene** on Sam’s turn in Truth or Dare, then click “Exalted donations”. Choosing Lust changes his question and skips the link. See [Sam's Truth or Dare question](../guide/choices.qmd#truth-or-dare). |
 
 
 :::
@@ -237,11 +237,11 @@ Public 14.6 fixes the Red-eyes Wolf and Red-eyes Fox Codex record issues and add
 
 ## Sprite Viewer {#sprite-viewer}
 
-This page lists **24 groups of Sprite Viewer variations**. Twenty-three can be unlocked through normal play in the Public 15.0 main story; the remaining group has no known normal main-story unlock. Each group may include several expressions, outfits or forms, and unlocks separately from the character's Codex entry.
+The checklist covers **24 groups of Sprite Viewer variations**, each of which can include several expressions, outfits or forms. You can unlock 23 through the Public 15.0 main story. There’s no known way to unlock the remaining group through normal play.
 
 To open the Viewer, unlock the character's Memory Codex entry, open their profile and click the eye icon.
 
-Viewer states unlock automatically at the story points below; you do not need to click highlighted words.
+The story unlocks the variations automatically at the points listed below, independently of the character’s Codex entry. You don’t need to click any highlighted words for these.
 
 <div id="sprite-common"></div>
 <div id="sprite-route"></div>
@@ -267,12 +267,12 @@ Viewer states unlock automatically at the story points below; you do not need to
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Resnick: first-night states]{#sprite-resnick-first-night} | Complete the first night after recovery and reach its shared conclusion. The dual Wheel's target and the final intervention do not affect this unlock. |
-| [Resnick: bath states]{#sprite-resnick-baths} | Complete the Watch House bath scene after the warehouse incident; unlocks at the shared conclusion before the day-off branch. |
+| [Resnick: first-night states]{#sprite-resnick-first-night} | Finish the first night after recovery. Either side of the dual Wheel works, with or without Lust at the final Wheel. |
+| [Resnick: bath states]{#sprite-resnick-baths} | Finish the Watch House bath scene after the warehouse incident. The unlock comes after Resnick settles his plans for the day off, whichever companion he chooses. |
 | [Resnick: camp states]{#sprite-resnick-camp} | Reach the end of the camp scene in Day of Reprieve. |
-| [Resnick: warehouse battle states]{#sprite-resnick-warehouse-battle} | Take the normal continuation from the first warehouse fight: Lust at both optional escape opportunities, then all four locked actions. The capture outcome does not unlock this group. |
-| [Resnick: combat form]{#sprite-resnick-battle-form} | Unlocks at the end of the normal warehouse transformation: Lust at both optional escape opportunities, then all four locked actions. |
-| [Resnick: Lust form]{#sprite-resnick-lust-form} | Unlocks at the end of the normal warehouse transformation: Lust at both optional escape opportunities, then all four locked actions. See [the first warehouse fight](../guide/choices.qmd#warehouse). |
+| [Resnick: warehouse battle states]{#sprite-resnick-warehouse-battle} | Use Lust on Gunther in the corner and again at the window, then complete the four locked Wheels and finish the warehouse chapter. Getting captured skips this group. |
+| [Resnick: combat form]{#sprite-resnick-battle-form} | Use Lust twice on Gunther to escape and four times on Resnick during the transformation. The form unlocks at the end of the warehouse chapter. |
+| [Resnick: Lust form]{#sprite-resnick-lust-form} | Use Lust twice on Gunther to escape and four times on Resnick during the transformation. The form unlocks at the end of the warehouse chapter. See [the first warehouse fight](../guide/choices.qmd#warehouse). |
 
 
 :::
@@ -283,10 +283,10 @@ Viewer states unlock automatically at the story points below; you do not need to
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Ludwig: bath states]{#sprite-ludwig-baths} | Complete the Watch House bath scene after the warehouse incident; unlocks at the shared conclusion before the day-off branch. |
-| [Ludwig: Bear Day special expression]{#sprite-ludwig-bear-day-expression} | Enter Bear Day. Choose Lust at the first three library table opportunities, then again at the fourth, which targets Ludwig. This unlocks the group. Because you chose Lust at the first three Wheels, this run cannot include the reading scene containing Prank on Edwin. |
-| [Ludwig: other Bear Day states]{#sprite-ludwig-bear-day-states} | Choose Lust at the first three table opportunities and finish the later interaction. For both of Ludwig's groups in one run, also choose Lust at the fourth opportunity, then finish the scene. See [Bear Day: the library](../guide/choices.qmd#bear-library) for the sequence and the Prank on Edwin branch. |
-| [Ludwig: Sloth form]{#sprite-ludwig-sloth-form} | Choose Lust during the black wolf ambush, then finish the seven locked stages of the Sloth sequence: three Sloth stages advance automatically and four Lust choices require input. Unlocks during the later use of Sloth on Sam. See [the ambush and Sloth awakening](../guide/choices.qmd#black-wolf). |
+| [Ludwig: bath states]{#sprite-ludwig-baths} | Finish the Watch House bath scene after the warehouse incident. The unlock comes after Resnick settles his plans for the day off, whichever companion he chooses. |
+| [Ludwig: Bear Day special expression]{#sprite-ludwig-bear-day-expression} | Choose Lust four times in a row at the library table on Bear Day. The fourth Wheel targets Ludwig. Keep reading until someone knocks on the door, as the expression unlocks just before the knock. This branch skips Prank on Edwin. |
+| [Ludwig: other Bear Day states]{#sprite-ludwig-bear-day-states} | Choose Lust at the first three table Wheels on Bear Day. For the special expression as well, choose Lust at the fourth Wheel too. Either way, keep reading to the end of the day, past the point where they pick out books to take home. If one expression is still missing, quit the game completely and check again after restarting. See [Bear Day: the library](../guide/choices.qmd#bear-library) for the Prank on Edwin branch. |
+| [Ludwig: Sloth form]{#sprite-ludwig-sloth-form} | Choose Lust during the ambush, then complete the seven locked Wheels. Three use Sloth automatically and four require you to choose Lust. After using Sloth on Sam, continue to the end of the chapter to unlock this form. See [the ambush and Sloth awakening](../guide/choices.qmd#black-wolf). |
 
 
 :::
@@ -297,9 +297,9 @@ Viewer states unlock automatically at the story points below; you do not need to
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Edwin: first-night states]{#sprite-edwin-first-night} | Complete the first night after recovery and reach its shared conclusion. The dual Wheel's target and the final intervention do not affect this unlock. |
-| [Edwin: bath states]{#sprite-edwin-baths} | Complete the Watch House bath scene after the warehouse incident; unlocks at the shared conclusion before the day-off branch. |
-| [Edwin: Gluttony form]{#sprite-edwin-gluttony} | Public 15.0: continue into the following day in [The Shard of Gluttony](../guide/choices.qmd#shard-of-gluttony), until Resnick reflects on the tavern incident. The form unlocks automatically in the shared story, separately from Edwin’s Codex entry. |
+| [Edwin: first-night states]{#sprite-edwin-first-night} | Finish the first night after recovery. Either side of the dual Wheel works, with or without Lust at the final Wheel. |
+| [Edwin: bath states]{#sprite-edwin-baths} | Finish the Watch House bath scene after the warehouse incident. The unlock comes after Resnick settles his plans for the day off, whichever companion he chooses. |
+| [Edwin: Gluttony form]{#sprite-edwin-gluttony} | In Public 15.0, play [The Shard of Gluttony](../guide/choices.qmd#shard-of-gluttony) through to the next day. The form unlocks automatically when Resnick recalls the tavern incident. Edwin’s Codex entry unlocks separately. |
 
 
 :::
@@ -310,8 +310,8 @@ Viewer states unlock automatically at the story points below; you do not need to
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Sam: bath towel states]{#sprite-sam-bath-towel} | Reach the Watch House baths in the shared story after the Sloth awakening. |
-| [Sam: bath underwear states]{#sprite-sam-bath-underwear} | Continue the same bath scene to the second display. This is separate from the preceding group. |
+| [Sam: bath towel states]{#sprite-sam-bath-towel} | In the Watch House baths after the Sloth awakening, keep reading until Edwin flexes his arm and Sam appears in a towel. You can see this outfit in the Sprite Viewer right away, but if you quit here, only the underwear may appear after a restart. Keep reading until Sam changes into his underwear. |
+| [Sam: bath underwear states]{#sprite-sam-bath-underwear} | In the Watch House baths after the Sloth awakening, keep reading until the group starts dressing and Sam changes into his underwear. Both outfits are now recorded. If only the underwear appears after a restart, reload a save from the baths and read through Sam’s change of clothes. |
 | [Sam: camp states]{#sprite-sam-camp} | Reach the end of the camp scene in Day of Reprieve. |
 
 
@@ -323,10 +323,10 @@ Viewer states unlock automatically at the story points below; you do not need to
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Garret: bath states]{#sprite-garret-baths} | Complete the Watch House bath scene after the warehouse incident; unlocks at the shared conclusion before the day-off branch. This is the early Watch House bath, not the later officers' bath. |
-| [Garret: casual clothes]{#sprite-garret-casual} | Unlocks early in the black wolf ambush chapter, before the Essence Wheel that determines the ambush outcome. |
+| [Garret: bath states]{#sprite-garret-baths} | Finish the early Watch House bath scene after the warehouse incident. These unlock before the day off, well before the officers’ bath. |
+| [Garret: casual clothes]{#sprite-garret-casual} | These unlock early in the black wolf ambush chapter, before the Wheel that decides the outcome. |
 
-Public 15.0 adds two poses to Garret’s default Viewer options: one in armor and one shirtless. Neither has a separate unlock requirement.
+Garret’s two new poses in Public 15.0, one in armor and one shirtless, are available by default in the Viewer.
 
 
 :::
@@ -337,7 +337,7 @@ Public 15.0 adds two poses to Garret’s default Viewer options: one in armor an
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Gunther: rematch states]{#sprite-gunther-second-battle} | Finish the Gunther rematch after the market and reach the shared encounter afterward. All three Essence Wheel choices lead there. |
+| [Gunther: rematch states]{#sprite-gunther-second-battle} | All three choices in the rematch after the market chase work. Once the black wolf appears, keep reading until Resnick leaves the alley and the screen fades to black. |
 
 
 :::
@@ -350,8 +350,8 @@ Public 15.0 adds two poses to Garret’s default Viewer options: one in armor an
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Boris: Tiger Day states]{#sprite-boris-tiger-day} | Enter Tiger Day and choose Lust at the earlier opportunity behind the tavern to select Boris as the visitor. Later in the private room, choose Lust to open the door, then Lust again at Boris's own Wheel to unlock this group. |
-| [Boris: casual clothes]{#sprite-boris-casual} | No known main-story unlock route is available for this outfit in Public 15.0. Don’t treat it as a guaranteed reward from the Boris / Jayden visitor branch. |
+| [Boris: Tiger Day states]{#sprite-boris-tiger-day} | On Tiger Day, choose Lust behind the tavern so Boris comes to the door. After the locked dual Wheel in the private room, use Lust on Resnick to open the door, then use Lust on Boris so he joins in. Keep reading until Boris leaves and Resnick and Edwin burst out laughing. |
+| [Boris: casual clothes]{#sprite-boris-casual} | There’s no known way to unlock this outfit in the Public 15.0 main story. Getting Boris to join in doesn’t unlock it. |
 
 
 :::
@@ -362,7 +362,7 @@ Public 15.0 adds two poses to Garret’s default Viewer options: one in armor an
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Jayden: Tiger Day states]{#sprite-jayden-tiger-day} | Enter Tiger Day and leave the earlier opportunity behind the tavern alone to select Jayden. Then choose Lust to open the door and Lust at Jayden's own Wheel. See [Boris / Jayden](../guide/choices.qmd#boris-jayden) for changing visitors. |
+| [Jayden: Tiger Day states]{#sprite-jayden-tiger-day} | On Tiger Day, skip the Wheel behind the tavern so Jayden comes to the door. After the locked dual Wheel in the private room, use Lust on Resnick to open the door, then use Lust on Jayden so he joins in. After Jayden leaves, advance past the line where Resnick and Edwin smile at each other to unlock the group. See [Boris / Jayden](../guide/choices.qmd#boris-jayden) to switch visitors. |
 
 
 :::
@@ -384,16 +384,16 @@ Public 15.0 adds two poses to Garret’s default Viewer options: one in armor an
 
 | Viewer group | Where and how to unlock |
 |---|---|
-| [Red-eyes Wolf: rematch states]{#sprite-red-eyes-wolf-second-battle} | Finish the Gunther rematch after the market and reach the shared encounter afterward. All three Essence Wheel choices lead there. Different battle poses in the story do not add another Viewer group. |
+| [Red-eyes Wolf: rematch states]{#sprite-red-eyes-wolf-second-battle} | All three choices in the rematch after the market chase work. Once the black wolf appears, keep reading until Resnick leaves the alley and the screen fades to black. The different battle poses count as one group. |
 
 
 :::
 
 ::::
 
-A single Tiger Day playthrough lets you invite either Boris or Jayden. For the other visitor's Viewer state, reload from before confronting Boris behind the tavern, choose the other visitor, then complete the choices to open the door and have him join.
+You can invite only one visitor per Tiger Day. To unlock the other visitor’s states, reload before the confrontation behind the tavern and change your choice. You’ll still need Lust to open the door and again to have him join in.
 
-Garret, Gunther and Red-eyes Wolf show various actions, outfits and battle poses in the story. Viewer unlocks follow the groups above; not every visual change counts as a separate group.
+The Viewer groups several poses and outfits together. When Garret, Gunther or Red-eyes Wolf changes appearance in the story, check the table to see which group it belongs to.
 
 ## Help with tricky unlocks {#difficult-unlocks}
 

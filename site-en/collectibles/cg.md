@@ -6,81 +6,85 @@ toc-depth: 2
 search: false
 ---
 
-This page covers CGs and special illustrations in the **Public 15.0 main story** of *Demons Within*, organized by scene and viewing requirements.
+*Demons Within* has no official gallery in **Public 15.0**. Use the scene names below to find the CGs and special illustrations in the main story.
 
-The current version has no official gallery; these are categories used by this guide. Visual and story spoilers follow.
+These groupings are specific to the guide. The descriptions contain visual and story spoilers.
 
 | Scene group | Where it appears | Main requirement |
 |---|---|---|
-| [First Night](#first-night) | The first night after recovery | Compare Lust and no intervention at the final Wheel |
-| [Lust Transformation](#lust-transformation) | The first warehouse fight | Complete the sequence that continues the main story |
-| [Warehouse Bad Ending](#bad-ending-1) | After capture in the warehouse | Choose Lust after capture, then finish the locked sequence |
-| [Sloth Reveal](#sloth-reveal) | After the black wolf ambush | Survive the ambush and continue |
-| [Sloth Choke](#sloth-choke) | Later in the Sloth sequence | Continue through the same main-story sequence |
-| [Officer Bath](#officer-bath) | The officers' bath | The scene appears on either branch; character presentation differs |
-| [Campfire Conversation](#campfire-conversation) | Dinner during the woodland respite | Reach the scene in the main story |
-| [Garret Asleep](#garret-asleep) | After drinks in Garret's office | Sloth → Sloth → Lust |
-| [Gluttony Reveal](#gluttony-reveal) | After Resnick leaves the tavern | Reach the reveal in the shared main story |
+| [First Night](#first-night) | The first night after recovery | Save before the final Wheel to try both Lust and no intervention |
+| [Lust Transformation](#lust-transformation) | The first warehouse fight | Choose Lust twice to escape, then finish four locked Wheels |
+| [Warehouse Bad Ending](#bad-ending-1) | After capture in the warehouse | Choose Lust after capture, then finish five locked Wheels |
+| [Sloth Reveal](#sloth-reveal) | After the black wolf ambush | After the shorter stranger tells the wolf to hurry, use Lust on Resnick as the wolf advances |
+| [Sloth Choke](#sloth-choke) | Later in the Sloth sequence | Continue through the seven locked Wheels |
+| [Officer Bath](#officer-bath) | The officers' bath | Both routes show the scene, with a different officer staying behind |
+| [Campfire Conversation](#campfire-conversation) | Dinner during the woodland respite | The dinner illustration is automatic. See below for the optional flashback in Truth or Dare. |
+| [Garret Asleep](#garret-asleep) | After drinks in Garret's office | Start when Garret’s Wheel offers both Essences and choose Sloth → Sloth → Lust |
+| [Gluttony Reveal](#gluttony-reveal) | When Resnick returns to the tavern | Appears on both routes |
 | [Tavern Confrontation](#gluttony-tavern-opening) | After Gluttony Reveal | Complete the six locked Wheels to see the second half |
 
 ## First Night {#first-night}
 
-These images appear on Resnick's first night sharing a bedroom with Edwin during his recovery. After two locked tutorials, a dual Wheel determines who takes the lead and changes the accompanying text. The optional Wheel near the end determines the two main visual versions: **Lust** leads to a more intense ending, while advancing without intervening gives a gentler one.
+On Resnick’s first night in the bedroom with Edwin, save before the final optional Wheel. Choose **Lust** for the more intense set of images, then reload and skip the Wheel for the gentler set.
 
-The two versions are mutually exclusive. To see both, replay from before that final optional Wheel. You do not need to replay both sides of the earlier dual Wheel just for the main CGs. See [the first night after recovery](../guide/choices.qmd#first-night) for the full sequence.
+The locked dual Wheel after the two tutorials determines who takes the lead. Whichever side you choose, you can get both sets of images by replaying just the final choice. For the full sequence, see [the first night after recovery](../guide/choices.qmd#first-night).
 
 ## Lust Transformation {#lust-transformation}
 
-During the first warehouse fight, Gunther and his companions surround Resnick. Choose **Lust** at both optional escape opportunities, then complete four locked Lust actions to see the normal transformation. Not intervening at either of the first two Wheels leads to capture.
+Use **Lust** on Gunther, on the right, both in the corner and at the window. If you skip either Wheel, Gunther captures Resnick and you miss the transformation.
 
-The transformation's stages play consecutively in the same scene, on the path that continues the main story. See [the warehouse walkthrough](../guide/choices.qmd#warehouse) or [the escape opportunities](../reference/interventions.md#warehouse-escape) for the exact moments.
+As the Wheel moves to Resnick’s side on the left, choose Lust on all four locked Wheels to see the transformation unfold. For timing, see [the warehouse walkthrough](../guide/choices.qmd#warehouse) or [the escape opportunities](../reference/interventions.md#warehouse-escape).
 
 ## Bad Ending 1 {#bad-ending-1}
 
-This group belongs to the ending after capture in the warehouse. Leave either escape opportunity alone to have Resnick subdued. At the separate Wheel after capture, choose **Lust**, then complete the locked actions that follow to reach this sequence.
+Skip either chance to escape in the warehouse so Gunther captures Resnick. Choose **Lust** on the right after capture and keep choosing Lust on the next five locked Wheels. The four stages of this ending play in order as you go.
 
-Its four main stages appear in order on the same ending path. Not intervening after capture leads to a different, shorter ending without the full group. To compare the normal transformation and both capture outcomes, replay from a save before the warehouse; see [the warehouse walkthrough](../guide/choices.qmd#warehouse).
+Skipping the Wheel after capture leads to a shorter ending without the full sequence. To compare both endings with the normal transformation, reload a save from before the warehouse. See [the warehouse walkthrough](../guide/choices.qmd#warehouse).
 
 ## Sloth Reveal {#sloth-reveal}
 
-After the day off, Resnick encounters two cloaked figures near the Watch House, and the black wolf corners him. Choose **Lust** when the wolf attacks to avoid the immediate ending and continue toward the Sloth awakening. The reveal plays at the start of that sequence.
+Several weeks after his day off, Resnick comes across two cloaked figures near the Watch House. When the shorter one tells the black wolf to hurry and the wolf advances again, choose **Lust** on Resnick’s Wheel or the story ends here.
 
-The reveal's main stages play in sequence along the same branch. See [the black wolf ambush and Sloth awakening](../guide/choices.qmd#black-wolf).
+The reveal plays in full at the start of the Sloth awakening. See [the black wolf ambush and Sloth awakening](../guide/choices.qmd#black-wolf).
 
 ## Sloth Choke {#sloth-choke}
 
-Later in the same Sloth sequence, the confrontation escalates and Ludwig's enormous form pins Resnick to the bed. The artwork changes as the scene progresses.
+Later in the same sequence, Ludwig’s enormous form pins Resnick to the bed. The artwork changes as the confrontation unfolds.
 
-Continue through the seven locked stages after Sloth Reveal to see this group in the same playthrough: three Sloth stages advance automatically and four Lust choices require input. No separate replay is needed for this group.
+To see both groups in one run, continue through the seven locked Wheels after Sloth Reveal. Three trigger Sloth automatically and four require you to choose Lust.
 
 ## Officer Bath {#officer-bath}
 
-The layered images begin when Garret, Brigham and Resnick are together in the public baths. The first Wheel determines who stays: no intervention leaves Brigham with Resnick, while **Sloth** sends Brigham away and leaves Garret. Both branches use the same image group, with different expressions, poses and subsequent presentation.
+The images begin when Resnick meets Garret and Brigham in the public baths. At the first Wheel, choose **Sloth** to send Brigham away and keep Garret there. Skip the Wheel to stay with Brigham.
 
-Either normal branch shows the group. To compare the two characters' versions, replay from before the first Sloth opportunity.
+Both branches show this scene. To compare the officers’ expressions, poses and actions, reload before the first Sloth Wheel.
 
-Garret's branch later has a usable Lust choice. The Lust option on Brigham's branch is unavailable in the current version and only displays a future-update message. See [the officers' bath](../guide/choices.qmd#officer-bath) for the full choices.
+If Garret stays, you can use Lust on Resnick once Garret leaves him alone in the bath. If Brigham stays, Lust only shows a message about a future update. See [the officers' bath](../guide/choices.qmd#officer-bath).
 
 ## Campfire Conversation {#campfire-conversation}
 
-This special illustration appears during Day of Reprieve, as the group eats, drinks and talks around a campfire at dusk. It appears along the shared main story with no extra prerequisites.
+In Day of Reprieve, this illustration appears as the group eats, drinks and talks around the campfire at dusk. No special choices are needed.
+
+A separate flashback illustration can appear on the first turn of Truth or Dare. Choose Lust at the first three Wheels at the library table on Bear Day so Resnick slips under the table. Then skip Edwin’s Wheel at the campfire. His question about Ludwig’s physique brings back the memory.
 
 ## Garret Asleep {#garret-asleep}
 
-While drinking in Garret's office, choose **Sloth** at the three-way choice, then use **Sloth** on Garret again. Once he falls asleep, the first two images appear consecutively. Choose **Lust** at the later Wheel to see the third.
+In Garret’s office, choose **Sloth** when both Lust and Sloth appear, then **Sloth** again when Garret yawns. Once he falls asleep, the first two images appear in order. Choose **Lust** on the Wheel in the center for the third.
 
-All three can be seen in one sequence. You do not need to reload just for these images. Comparing the no-intervention text or other main dialogue branches still requires an earlier save. See [Garret's office](../guide/choices.qmd#garret-office) for prerequisites and save advice.
+You can see all three in one run. To compare the dialogue when you skip a Wheel or choose a different Essence, see [Garret's office](../guide/choices.qmd#garret-office) for where to save.
 
 ## Gluttony Reveal {#gluttony-reveal}
 
-Earlier choices change who Resnick talks to in the tavern, but the paths lead to the same reveal after he leaves. The reveal needs no Essence choice. Edwin’s Gluttony transformation plays out in one sequence, with no reload needed for its different stages.
+When Resnick returns to the tavern and sees the throne made of kegs and chairs, Edwin’s Gluttony transformation unfolds in one sequence without any Essence choices or reloading.
+
+To see all three conversations before Resnick steps outside, save in the baths before Edwin invites him out. After Bear Day, Resnick talks to Ludwig. After Tiger Day, he talks to Boris only if Boris joined them in the private room. Otherwise he overhears Boris and Ludwig talking. If Boris is already set to visit on Tiger Day, you can compare those last two conversations from a save just before deciding whether to open the door.
 
 This was the last scene in Public 14.6. In Public 15.0, the story continues into [The Shard of Gluttony](../guide/choices.qmd#shard-of-gluttony).
 
 ## Tavern Confrontation {#gluttony-tavern-opening}
 
-This group begins after Gluttony Reveal, when Edwin and Resnick face off inside the tavern.
+After Gluttony Reveal, Edwin and Resnick face off inside the tavern.
 
 ::: {#gluttony-tavern-return}
-Complete the [six locked Wheels](../reference/interventions.md#gluttony-shard-wheels) to see the second half of the same confrontation. Sloth steps in to help Lust stop Gluttony. The images appear in story order, with no need to reload.
+Complete the [six locked Wheels](../reference/interventions.md#gluttony-shard-wheels) to see the second half of the confrontation, when Sloth steps in to help Lust stop Gluttony. The entire scene plays in order without reloading.
 :::

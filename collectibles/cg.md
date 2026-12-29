@@ -6,83 +6,87 @@ toc-depth: 2
 search: false
 ---
 
-本页按剧情位置整理 *心魔在焉* **Public 15.0 主线**的 CG 和特殊插画，并说明观看条件。
+*心魔在焉* **Public 15.0 主线**没有官方画廊。下表按剧情顺序列出 CG 和特殊插画，点场景名可以查看具体走法。
 
-请注意目前版本无官方画廊，本站的查阅分类仅供参考。下文会涉及画面与剧情剧透。
+场景分组仅供查阅，下文涉及画面与剧情剧透。
 
 | 场景组 | 剧情位置 | 核心要求 |
 |---|---|---|
-| [First Night](#first-night) | 康复后的第一晚 | 比较最后一处色欲与不干预 |
-| [Lust 变身](#lust-transformation) | 仓库初战 | 走正常继续的连续操作 |
-| [仓库 Bad Ending](#bad-ending-1) | 仓库被俘后 | 被俘后选择色欲并完成锁定链 |
-| [Sloth Reveal](#sloth-reveal) | 黑狼伏击之后 | 先从伏击继续主线 |
-| [Sloth Choke](#sloth-choke) | 懒惰段后半 | 随同一段主线顺序出现 |
-| [Officer Bath](#officer-bath) | 长官浴场 | 场景本身可见；人物呈现有分流 |
-| [篝火谈话](#campfire-conversation) | 林中休整的篝火晚餐 | 随主线到达即可观看 |
-| [Garret Asleep](#garret-asleep) | Garret 办公室喝酒后 | 懒惰 → 懒惰 → 色欲 |
-| [Gluttony Reveal](#gluttony-reveal) | Resnick 离开酒馆后 | 沿共同主线到达揭示 |
+| [First Night](#first-night) | 康复后的第一晚 | 在最后一次圆盘前存档，选色欲看一套画面，读档后不干预看另一套 |
+| [Lust 变身](#lust-transformation) | 仓库初战 | 两次脱身都选色欲，再完成四次锁定轮 |
+| [仓库 Bad Ending](#bad-ending-1) | 仓库被俘后 | 被俘后选色欲，再完成五次锁定轮 |
+| [Sloth Reveal](#sloth-reveal) | 黑狼伏击之后 | 矮个子催促后，黑狼再次逼近时对 Resnick 选色欲 |
+| [Sloth Choke](#sloth-choke) | 懒惰段后半 | 继续完成懒惰段的七次锁定轮 |
+| [Officer Bath](#officer-bath) | 长官浴场 | 两条路线都能看到，留下的人不同 |
+| [篝火谈话](#campfire-conversation) | 林中休整的篝火晚餐 | 晚餐插画随主线出现，首轮回忆插图另需满足下文的条件 |
+| [Garret Asleep](#garret-asleep) | Garret 办公室喝酒后 | 等 Garret 的圆盘同时出现两种本源，再按懒惰 → 懒惰 → 色欲的顺序选 |
+| [Gluttony Reveal](#gluttony-reveal) | Resnick 回到酒馆时 | 无论和谁休假都能看到 |
 | [酒馆对峙](#gluttony-tavern-opening) | 暴食揭示之后 | 沿主线完成六处锁定轮，继续观看后半段 |
 
 ## First Night {#first-night}
 
-这组画面出现在 Resnick 康复期间、与 Edwin 共处卧室的第一晚。两次锁定教学之后的双轮选择决定谁先主动以及相应的文字表现；真正决定两套主要画面的是临近收尾的非锁定窗口：选择 **色欲** 会进入较强烈的方向，不干预并继续文本则进入较温和的方向。
+Resnick 和 Edwin 在卧室共度第一晚时，临近结束的那次选择决定会看到哪套画面。选 **色欲** 会让收尾更激烈，直接推进对话则更温和。
 
-两套画面互斥，想都看需要从最后一处非锁定窗口之前回看。双轮两侧的主动者差分不要求为了主要 CG 再单独重跑。完整的窗口顺序见[康复后的第一晚](../guide/choices.qmd#first-night)。
+想看两套画面，读最后一次选择前的存档即可。前两次教学后的锁定双轮决定谁主导，不影响这两套画面，完整顺序见[康复后的第一晚](../guide/choices.qmd#first-night)。
 
 ## Lust Transformation {#lust-transformation}
 
-仓库初战中，Resnick 被 Gunther 等人围住。要看到正常变身画面，前两处非锁定窗口必须依次选择 **色欲**，随后再完成四次锁定的色欲操作；少做前两步中的任何一步都会转入被俘段落。
+Gunther 等人在仓库围住 Resnick 后，先在墙角对右侧的 Gunther 选一次 **色欲**，等他在窗边抓住 Resnick 时再选一次。只要有一次不干预，Resnick 就会被俘，错过这组变身画面。
 
-变身的多个阶段会在同一段连续播放，它也是继续主线所经过的方向；具体操作位置见[仓库初战](../guide/choices.qmd#warehouse)或[仓库窗口索引](../reference/interventions.md#warehouse-escape)。
+变身时还有四次锁定轮，每次都在左侧选色欲，各阶段的画面就会依次出现。具体时机见[仓库初战](../guide/choices.qmd#warehouse)或[仓库窗口索引](../reference/interventions.md#warehouse-escape)。
 
 ## Bad Ending 1 {#bad-ending-1}
 
-这一组同样来自仓库，但属于被俘后的终止路线。前两处脱身窗口中任一处不干预，Resnick 都会被制服；到被俘后的另一处窗口时选择 **色欲**，再完成随后出现的锁定操作，才会进入这组分阶段画面。
+想看这组画面，在仓库的两次脱身机会中任选一次不干预，让 Resnick 被俘。被俘后在右侧选 **色欲**，接下来五次锁定轮都选色欲，期间会依次看到四个主要阶段。
 
-组内四个主要阶段沿同一条终止路线顺序出现，被俘后继续不干预会到达另一种较短的终止结果，并不会展示这组完整画面。若还要比较正常变身与两种被俘结果，应从仓库前的较早存档重走，详见[仓库初战](../guide/choices.qmd#warehouse)。
+被俘后如果仍不干预，会进入另一个较短的结局，看不到这组完整画面。想同时比较正常变身和两个被俘结局，建议从进入仓库前的存档重走，详见[仓库初战](../guide/choices.qmd#warehouse)。
 
 ## Sloth Reveal {#sloth-reveal}
 
-休假日结束后，Resnick 在哨所附近遭遇两名披风人物，并被黑狼逼入险境。黑狼攻击时选择 **色欲** 才能避开当场终止的结果、继续到后面的懒惰能力转折；Reveal 就在这段转折开场顺序播放。
+休假几周后，Resnick 在哨所附近遇见两个披着斗篷的陌生人。等矮个子催促黑狼、黑狼再次逼近时，在 Resnick 一侧选 **色欲**，否则剧情会在这里结束。
 
-这组动态揭示内部的主要变化阶段不互斥。进入方式可查[黑狼伏击与懒惰转折](../guide/choices.qmd#black-wolf)。
+避开伏击结局后，懒惰本源显现时会依次展示这组画面，无需读档。详见[黑狼伏击与懒惰转折](../guide/choices.qmd#black-wolf)。
 
 ## Sloth Choke {#sloth-choke}
 
-这组画面位于同一懒惰段的后半：冲突升级后，Ludwig 的巨大形态将 Resnick 压制在床上，场景通过正文中的分层画面顺序呈现。
+懒惰段后半，Ludwig 以巨大的身形将 Resnick 压制在床上，画面也会随之变化。
 
-沿上一组 Reveal 后的七个锁定阶段继续即可在同一流程看到这一组：三次懒惰会自动推进，四次色欲需要手动选择，无需为了该组回档。
+从上一组 Reveal 继续，完成七次锁定轮即可一次看完这两组画面。其中三次懒惰会自动触发，另外四次要手动选色欲。
 
 ## Officer Bath {#officer-bath}
 
-Garret、Brigham 与 Resnick 一同进入公共浴场时，这组分层画面便开始出现。稍后的第一处窗口会改变谁留下：不干预进入 Brigham 留下的段落，选择 **懒惰** 则让 Brigham 先离开，进入 Garret 留下的段落。两边共用同一组画面资源，但人物表情、姿势与后续呈现不同。
+Resnick 在公共浴场见到 Garret 和 Brigham 时就会看到这组画面。第一次选 **懒惰** 会让 Brigham 先离开，留下 Garret，不干预则会留下 Brigham。
 
-只想看到这个场景组，沿任一正常方向继续即可；想比较两侧的主要人物呈现，则需要从第一次懒惰窗口之前回看。
+两条路线共用这组画面，人物的表情、姿势和接下来的动作各有不同。想比较两人的版本，读第一次出现懒惰前的存档即可。
 
-Garret 一侧随后还有可执行的色欲差分；Brigham 一侧显示的色欲在当前版本尚未开放，正常界面只会给出未来更新提示。完整操作见[长官浴场](../guide/choices.qmd#officer-bath)。
+如果留下的是 Garret，等他也离开、浴场里只剩 Resnick 时，还能对 Resnick 使用一次色欲。如果留下的是 Brigham，色欲只会显示未来更新的提示，详见[长官浴场](../guide/choices.qmd#officer-bath)。
 
 ## Campfire Conversation {#campfire-conversation}
 
-这张特殊插画出现在 Day of Reprieve 的林中休整：众人在傍晚时分围着篝火吃饭、喝酒和交谈。它随共同主线直接展示，没有任何前置条件。
+Day of Reprieve 傍晚，众人在林中围着篝火吃饭、喝酒、交谈时就会出现这张特殊插画，没有额外条件。
+
+稍后真心话大冒险的第一轮还有一张回忆插图。要看到它，先在 Bear Day 图书馆桌边连续三次选色欲，让 Resnick 钻到桌下。等到篝火旁 Edwin 出题时不干预，他问起 Ludwig 的身材，Resnick 就会想起图书馆那一幕。
 
 ## Garret Asleep {#garret-asleep}
 
-在 Garret 办公室喝酒的场景中，先在三向窗口选择 **懒惰**，稍后再次对 Garret 选择 **懒惰**。他睡着后，前两种画面会在同一条流程中先后出现；再在后面的窗口选择 **色欲**，即可继续看到第三种画面。
+在 Garret 办公室喝酒时，等色欲和懒惰同时出现，选 **懒惰**，等 Garret 再次打哈欠时再选一次 **懒惰**。他睡着后，前两种画面会接连出现，接下来在画面中央选 **色欲** 就能看到第三种。
 
-上述三种画面可连续看到，无需仅为这三张画面额外回档。若还想比较同一段的不干预文字或其他主要文字分支，仍需从更早的窗口回看。路线前提与分层存档建议见[Garret 办公室](../guide/choices.qmd#garret-office)。
+三种画面可以一次看完，只有想比较不干预时的描述或其他谈话分支，才需要读相应选择前的存档。存档时机见[Garret 办公室](../guide/choices.qmd#garret-office)。
 
 ## Gluttony Reveal {#gluttony-reveal}
 
-酒馆剧情会根据先前的选择出现不同谈话对象，但都汇入 Resnick 离开酒馆后的同一段揭示。这段揭示不需要选择本源。Edwin 的暴食异变在同一段展示中依次展开，无需为不同阶段回档。
+Resnick 回到酒馆，看见酒桶和椅子堆成的王座时，Edwin 的暴食异变就会依次展开，无需选择本源或读档。
 
-Public 14.6 的主线到此结束；Public 15.0 看完后会继续进入[暴食碎片](../guide/choices.qmd#shard-of-gluttony)。
+想看离开酒馆前的三种对话，可以在浴场里 Edwin 提出休假邀请前存档。走 Bear Day 时，Resnick 会和 Ludwig 交谈。走 Tiger Day 时，只有先前在私人房间让 Boris 加入，Resnick 才会和他交谈，否则就会听见 Boris 和 Ludwig 的谈话。如果只想比较 Tiger Day 的两种对话，确认来访的是 Boris 后，读决定是否开门前的存档即可。
+
+Public 14.6 的主线到此结束，Public 15.0 会继续进入[暴食碎片](../guide/choices.qmd#shard-of-gluttony)。
 
 ## 酒馆对峙 {#gluttony-tavern-opening}
 
-看完暴食揭示后，Edwin 与 Resnick 在酒馆内对峙，这组画面从这里开始。
+暴食揭示之后，Edwin 和 Resnick 开始在酒馆内对峙。
 
 ::: {#gluttony-tavern-return}
-沿主线完成[六处锁定轮](../reference/interventions.md#gluttony-shard-wheels)，就能看到同一场对峙的后半段。懒惰（Sloth）在这时介入，协助色欲（Lust）阻止暴食。整组画面随剧情顺序出现，无需回档。
+完成[六处锁定轮](../reference/interventions.md#gluttony-shard-wheels)后，就能看到对峙的后半段，懒惰（Sloth）会在这时介入，协助色欲（Lust）阻止暴食。整组画面可以一次看完。
 :::
 
-**Public 15.0 简体中文版：** 这段酒馆剧情中有连续三句旁白显示为英文，之后恢复中文。可以照常推进对白。
+**Public 15.0 简体中文版**在这段酒馆剧情中会连续显示三句英文旁白，之后恢复中文，可以照常推进对白。

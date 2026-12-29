@@ -6,225 +6,231 @@ toc-depth: 3
 search: false
 ---
 
-This page lists the Essence Wheels in the **Public 15.0 main story** in story order, including locked tutorials, dual Wheels, brief displays and options unavailable in this version. It contains branch and ending spoilers.
+Follow the Essence Wheels in the **Public 15.0 main story** from the first tutorial onward. The list includes dual Wheels, brief displays and options that are still unavailable. Expect branch and ending spoilers.
 
-“No intervention” means leaving every Essence unselected at an optional Wheel and advancing the text. Locked Wheels cannot be skipped this way: a few stages advance automatically, while the rest require the available action. For longer sequences and save planning, follow the links to [Key Choices & Save Strategy](../guide/choices.qmd).
+“No intervention” means advancing the dialogue at an optional Wheel without choosing an Essence. Locked Wheels require you to select an Essence or wait for an automatic sequence to finish. For longer routes and save points, see [Key Choices & Save Strategy](../guide/choices.qmd).
 
 ## Early Story: Lust & the Warehouse {#前期lust-与仓库}
 
 ### First Night After Recovery {#first-night}
 
-Four opportunities follow after returning to the bedroom. See [the first night](../guide/choices.qmd#first-night) for the full sequence and save advice.
+The Wheel appears four times in the bedroom. For save points, see [the first night](../guide/choices.qmd#first-night).
 
-1. **First locked tutorial: Resnick.** Choose **Lust** on Resnick's side. Advancing the text cannot skip it. Edwin's tutorial follows.
-2. **Second locked tutorial: Edwin.** Choose **Lust** on Edwin's side, then continue to the dual Wheel.
-3. **Locked dual Wheel: Resnick or Edwin.** Both sides offer Lust; choose one to decide who leads the interaction. Choosing Edwin also changes a response in a later Tiger Day recollection.
-4. **Final opportunity: optional.** Lust gives a more intense ending; no intervention gives a gentler one. Both finish the night. If you later leave both Edwin's and Ludwig's day-off invitations alone, this choice determines which day you get.
+1. Choose **Lust** on Resnick’s side to complete the first locked tutorial.
+2. Choose **Lust** on Edwin’s side to complete the second.
+3. On the **locked dual Wheel**, choose Lust on the side of the person you want to take the lead. Choosing Edwin also changes a response when the two look back on this night during Tiger Day.
+4. The **final Wheel is optional**. Choose Lust for a more intense ending or skip it for a gentler one. If you skip both day-off invitations later, this choice decides who spends the day with Resnick. Even if you accept an invitation, the way the first night ended changes a few lines on Tiger Day and a thought Resnick has if you choose Lust at the fifth Wheel at the library table on Bear Day.
 
 ### Warehouse: Two Escape Opportunities {#warehouse-escape}
 
-After Gunther and his companions surround Resnick in the abandoned warehouse, two optional opportunities can appear. See [the first warehouse fight](../guide/choices.qmd#warehouse) for the sequence that continues the story and advice on where to save.
+When Gunther and his companions surround Resnick in the abandoned warehouse, use **Lust** on Gunther both times to continue the main story. Both Wheels appear on the right. For save points, see [the first warehouse fight](../guide/choices.qmd#warehouse).
 
-- **First: cornered against the wall.** Targets Resnick; **Lust** is available. It opens the second opportunity. No intervention leads straight to capture.
-- **Second: Gunther catches Resnick at the broken window.** Also targets Resnick, and only appears after Lust at the first opportunity. Choose **Lust** again for the normal transformation. No intervention leads to capture.
+1. When Gunther backs Resnick into a corner, choose **Lust** so Resnick will try to escape through the broken window high on the wall.
+2. When Gunther grabs Resnick’s tail at the window, choose **Lust** again to reach the transformation scene.
 
 ### Warehouse: Normal Transformation {#warehouse-transformation}
 
-This four-action sequence requires Lust at both escape opportunities. All four Wheels are locked, target Resnick and offer only **Lust**. Complete each in order to continue the normal main story. Waiting does not produce a no-intervention branch, and one click cannot complete all four.
+The Wheel moves to Resnick’s side on the left during the transformation. Choose **Lust** on all four locked Wheels to continue the story.
 
 ### Warehouse: Two Outcomes After Capture {#warehouse-captured}
 
-Leaving either escape opportunity alone leads to capture. A separate optional Wheel appears afterward: no intervention reaches the **Story Ending**; **Lust** starts another ending sequence.
+If you let the dialogue advance without intervening in the corner or at the window, Gunther captures Resnick. The next Wheel determines which warehouse ending you’ll get.
 
-That sequence contains five consecutive locked Wheels, each offering only Lust. Complete them in order to reach the **Horny Ending**. They do not have individual optional branches. Both endings stop at the warehouse and do not return to the main story.
+For the **Story Ending**, advance the dialogue without choosing an Essence. For the **Horny Ending**, choose **Lust** on the right and then **Lust** on all five locked Wheels that follow. The first appears on the left and the other four in the center.
 
 ## The Watch House & Days Off {#watch-house-与休假日}
 
 ### Watching Wrestling Practice {#watchhouse-wrestling}
 
-Looking into the courtyard from his room, Resnick first watches Garret and Ludwig, then turns his attention to Edwin and Sam.
+As Resnick watches wrestling practice from his window, you can use Lust on him to take a closer look at one of two pairs.
 
-- **First opportunity: Garret / Ludwig.** Targets Resnick. **Lust** has him focus on their practice, then go straight to the baths. Only no intervention continues to the second pair.
-- **Second opportunity: Edwin / Sam.** Also targets Resnick. **Lust** expands his observations of this pair; no intervention sends him straight to the baths.
+- Choose **Lust** to watch **Garret / Ludwig** train before heading straight to the baths, or skip this Wheel to watch the next pair.
+- **Edwin / Sam** get a longer scene if you choose **Lust** here. Skip it to go straight to the baths.
 
-Both are optional local variations, but the second appears only if you don't intervene at the first. Both observation scenes lead to the baths. These choices only affect this scene; you do not need to replay them for later consequences.
+All three choices lead to the baths and only affect this scene.
 
 ### Early Bath with Garret {#garret-early-bath}
 
-At the Watch House baths, an optional Wheel targets Resnick as Garret talks about a gray wolf he knew when he was younger.
+At the Watch House baths, Garret says Resnick reminds him of a young wolf with the same gray fur. An optional Wheel then appears on Resnick’s side.
 
 - **No intervention:** Garret holds back before the conversation is interrupted.
-- **Lust:** Resnick encourages him. Garret's story and their reactions become more suggestive, but the conversation is interrupted at the same point.
+- **Lust:** Resnick encourages Garret to keep talking. The story and their reactions grow more suggestive before the same interruption.
 
-Lust changes a little dialogue at the start of Bear Day's research scene and in the later officers' bath, without changing access to either. See [the early bath with Garret](../guide/choices.qmd#garret-early-bath) for save advice.
+Choosing Lust here lets Resnick recall this conversation later. The library scene is specific to Bear Day, but the memory in the officers’ bath can come up on either route if you choose Sloth to keep Garret there. See [the early bath with Garret](../guide/choices.qmd#garret-early-bath) for save advice.
 
 ### Edwin's / Ludwig's Day-Off Invitations {#day-off}
 
-In the bath conversation after the warehouse incident, Edwin invites Resnick first, then Ludwig. Both opportunities are optional and offer Lust.
+In the baths after the warehouse incident, both invitations give you the option of using Lust on Resnick.
 
-- **Edwin's invitation:** Lust selects **Tiger Day** and skips Ludwig's Wheel. No intervention continues to Ludwig.
-- **Ludwig's invitation:** Lust selects **Bear Day**. If you leave this one alone too, the first night's final choice decides: no intervention that night gives Tiger Day; Lust gives Bear Day.
+- **Edwin’s invitation** leads to **Tiger Day** if you choose Lust. Skip this Wheel to hear Ludwig’s invitation.
+- **Ludwig’s invitation** leads to **Bear Day** if you choose Lust. If you skip both invitations, the final Wheel on the first night decides which day you get. Skipping it gives you Tiger Day and choosing Lust gives you Bear Day.
 
-Both days rejoin the main story. To compare them directly, use the choices in [the day-off branches](../guide/choices.qmd#day-off) instead of relying on the fallback.
+Both days rejoin the main story. To try each one from the same save, see [the day-off branches](../guide/choices.qmd#day-off).
 
 ## Bear Day & Tiger Day {#bear-day-与-tiger-day}
 
 ### Bear Day: Researching Alone {#bear-library-research}
 
-Requires Ludwig's day off. While Ludwig is away from the library, an optional Wheel targets Resnick during his solo research.
+On Ludwig’s day off, wait until he steps away and Resnick starts looking for books on his own. You can use Lust on Resnick here.
 
-- **No intervention:** Continue researching the Red-eyes and his symptoms.
-- **Lust:** Switch to different reading material. This changes a few recollections later that day and a line in the officers' bath. Resnick takes the erotic book home; Russel later finds it under the mattress during his visit and teases him.
+- **No intervention:** Resnick keeps researching the Red-eyes and his symptoms. Later, Russel finds the book under his mattress and asks whether the raid sparked his interest.
+- **Lust:** Resnick switches to an erotic book, changing some of his thoughts later that day. He takes the book home, where Russel later finds it under the mattress and teases him about it.
 
-In either branch, Resnick waits for Ludwig to return. Neither blocks the later interaction at the table.
+Whichever book Resnick picks, the two sit down at the table when Ludwig returns.
 
 ### Bear Day: Five Opportunities After Ludwig Returns {#bear-library-ludwig}
 
-Once they sit at the table, the chain has up to five optional Lust opportunities:
+At the table, you can use Lust up to five times. Each Wheel is optional.
 
-1. **Resnick:** Lust has him move closer and opens the second opportunity. No intervention ends the chain and returns to reading.
-2. **Ludwig:** Lust has him respond and opens the third. Without intervention, he withdraws his hand and the chain ends.
-3. **Resnick:** Lust starts the later interaction and opens the fourth. No intervention leads to a friendly conclusion.
-4. **Ludwig:** Lust makes him more active; no intervention keeps his response restrained. Both continue until someone approaches and the fifth opportunity appears.
-5. **Resnick:** Lust continues the riskier interaction; no intervention stops it there. Both then conclude the scene.
+1. Choose Lust to have **Resnick** move closer, or skip this Wheel to go back to reading.
+2. Choose Lust for **Ludwig** to respond, or skip this Wheel to see him pull his hand away.
+3. With Lust, **Resnick** slips under the table while Ludwig stays in his chair. Otherwise the two share a friendly moment and go back to reading.
+4. **Ludwig** takes a more active role with Lust and holds back without it. Either way, someone approaches.
+5. Choose Lust if you want **Resnick** to risk carrying on, or skip the Wheel to have him stop immediately.
 
-Leaving any of the first three opportunities alone ends the chain early. The last two change an interaction already underway. See [Bear Day: the library](../guide/choices.qmd#bear-library) for replay and save advice.
+Choosing Lust at all three opening Wheels gives you the last two. Resnick will also recall the encounter in the officers’ bath if you keep Garret there and then choose Lust after he leaves. See [Bear Day: the library](../guide/choices.qmd#bear-library) for save points.
 
-The **Prank on Edwin** link only appears during the conversation after they return to reading, after leaving at least one of the first three opportunities alone. Lust at all three enters Ludwig's later interaction. Not intervening at the fourth or fifth does not return to the Prank on Edwin passage. See the [Memory Codex & Sprite Viewer Checklist](../collectibles/memorium.md#memorium-missables) for collecting both branches.
+For **Prank on Edwin**, skip any of the first three Wheels and click the link when the two go back to reading. Skipping the fourth or fifth Wheel won’t take you back there. To collect both of Ludwig’s Sprite Viewer groups as well, reload and follow the [Memory Codex & Sprite Viewer Checklist](../collectibles/memorium.md#memorium-missables).
 
 ### Tiger Day: Choosing the Visitor Earlier {#tiger-boris-jayden}
 
-Requires Edwin's day off. An optional Wheel targets Resnick when he confronts Boris behind the tavern:
+On Edwin’s day off, watch for Resnick’s Wheel as he confronts Boris behind the tavern.
 
-- **Lust:** Continue the confrontation and set Boris as the later visitor.
-- **No intervention:** Talk to Jayden instead; he becomes the visitor.
+- **Lust:** Resnick continues the confrontation. Boris will knock on the door. Later in the story, he asks about Resnick’s shoulder even if he never joined them in the room.
+- **No intervention:** Resnick talks to Jayden, who will knock later.
 
-This choice decides who knocks later. Opening the door and having the visitor join depend on subsequent room choices. See [Tiger Day: Boris / Jayden](../guide/choices.qmd#boris-jayden) for where to replay from.
+Choices inside the room decide whether Resnick opens the door and whether the visitor joins in. To switch visitors, replay from behind the tavern. See [Tiger Day: Boris / Jayden](../guide/choices.qmd#boris-jayden).
 
 ### Tiger Day: Two Wheels in the Room {#tiger-bedroom}
 
-In the private room, Resnick and Edwin first get a locked dual Wheel. Both sides offer Lust: choose Resnick for him to lead, or Edwin for Edwin to lead. You must choose one side; there is no no-intervention route. Both lead into the same interaction.
+On the locked dual Wheel in the private room, you must choose Lust on either Resnick’s or Edwin’s side. This decides who takes the lead, and both choices lead into the same scene.
 
-A later optional Lust opportunity targets Resnick:
+The next Wheel offers Lust on Resnick’s side.
 
-- **No intervention:** Keep the interaction at its current intensity. The previously chosen visitor still knocks, but Resnick tells him to leave without opening the door. The visitor's own Wheel does not appear.
-- **Lust:** Resnick intensifies the interaction, then opens the door when the visitor knocks. This is required to reach the visitor's Wheel.
+- **No intervention:** The two carry on as before. When the visitor knocks, Resnick sends him away without opening the door, so the visitor’s Wheel never appears.
+- **Lust:** Things get more intense between Resnick and Edwin. When the visitor knocks, Resnick opens the door and the visitor’s Wheel appears.
 
-The earlier dual Wheel only changes who leads between Resnick and Edwin; it cannot change the visitor. The later Wheel opens the visitor branch.
+Neither Wheel in the room can change who knocks.
 
 ### Tiger Day: The Visitor at the Door {#tiger-visitor}
 
-Only appears after choosing Lust to open the door. The earlier choice behind the tavern determines which version you get:
+After you choose Lust to open the door, the next Wheel targets whoever came to visit.
 
-- **Boris:** Targets Boris. Lust has him accept and join in. Without intervention, he refuses and leaves, returning the scene to Resnick and Edwin.
-- **Jayden:** Targets Jayden. Lust has him accept and join in. Without intervention, he refuses and leaves, also returning to Resnick and Edwin.
+- **Boris** accepts if you choose Lust on his side. Otherwise he declines and leaves Resnick and Edwin alone.
+- **Jayden** also needs Lust on his side to join in. Otherwise he declines and leaves Resnick and Edwin alone.
 
-Whether the visitor joins also changes a little later dialogue.
+When Russel mentions the tavern rumors, Resnick wonders if the visitor who joined them told someone. If neither visitor joined in, he suspects Edwin instead.
+
+At the party in the tavern, Resnick talks to Boris if Boris joined them in the room. Otherwise he overhears Boris and Ludwig talking. If Jayden joined them, he and Resnick also talk about that day once Resnick steps outside.
 
 ## The Black Wolf Ambush & Sloth {#黑狼伏击与-sloth}
 
 ### Black Wolf Ambush {#black-wolf}
 
-On the shared main story after the day off, an optional Lust opportunity targets Resnick when the black wolf draws his axe and corners him.
+Several weeks after either day off, Resnick fights the black wolf near the Watch House. After the shorter stranger tells the wolf to hurry, Resnick’s optional Lust Wheel appears as the wolf advances again.
 
-- **Lust:** Resnick gains strength, the confrontation is interrupted, and the story continues toward the Sloth awakening.
-- **No intervention:** Reach the “black wolf ambush ending.” The story ends here.
+- **Lust:** The fox senses something and calls a halt to the attack. The story continues toward the Sloth awakening.
+- **No intervention:** The story stops here at the “black wolf ambush ending.”
 
-Both Bear Day and Tiger Day lead to this shared scene. See [the black wolf ambush and Sloth awakening](../guide/choices.qmd#black-wolf) for scene cues and save advice.
+For where to save and how to recognize the scene, see [the black wolf ambush and Sloth awakening](../guide/choices.qmd#black-wolf).
 
 ### Sloth Shard Fight: Seven Locked Stages {#sloth-shard}
 
-Continuing from the ambush leads to the Sloth shard ability sequence. Resnick and a Sloth-affected Ludwig are on screen, but all seven Essence Wheels target Resnick.
+After the ambush, Resnick faces Ludwig, who is under the influence of Sloth. All seven Wheels target Resnick.
 
-All seven block story progression until they finish. Three are automatic; four require input:
+You can’t skip any of the seven Wheels, but only four require a click. The other three advance automatically.
 
-1. **Sloth (automatic):** Advances on its own; no click needed.
-2. **Sloth (automatic):** Advances on its own again.
-3. **Lust (manual):** Choose Lust to continue.
-4. **Lust (manual):** Choose Lust again.
-5. **Lust (manual):** The third manual Lust choice.
-6. **Sloth (automatic):** Advances on its own.
-7. **Lust (manual):** Choose Lust to finish the sequence.
+1. **Sloth (automatic)** — wait.
+2. **Sloth (automatic)** — wait again.
+3. **Lust (manual)** — choose Lust.
+4. **Lust (manual)** — choose Lust again.
+5. **Lust (manual)** — choose Lust a third time.
+6. **Sloth (automatic)** — wait.
+7. **Lust (manual)** — choose Lust to finish.
 
-These locked stages have no no-intervention branch.
+If you lose your place, the Wheels that need a click are the third, fourth, fifth and seventh.
 
 ### The Wheel When Sam Wakes {#sam-sloth}
 
-After the ability sequence, Sam wakes and asks what happened. A Wheel briefly appears, but you cannot use it. Advance the text to dismiss it.
+When Sam wakes and asks what happened, a Wheel briefly appears with no usable options. Advance the dialogue to dismiss it.
 
-The actual locked action follows: it targets Sam and only offers **Sloth**. Choose it to put Sam back to sleep and continue to Arrival.
+Choose **Sloth** on Sam’s side when the locked Wheel appears. He falls asleep again and the story continues to Arrival.
 
 ## Middle & Later Story {#中后段}
 
 ### Officers' Bath: Who Stays {#officer-bath}
 
-The first opportunity while Resnick bathes with Garret and Commander Brigham is an optional Sloth Wheel.
+When Resnick joins Garret and Commander Brigham in the public baths, the first Sloth Wheel decides who stays.
 
-- **No intervention:** Garret leaves; Brigham stays with Resnick.
-- **Sloth:** Brigham leaves, sleepy; Garret stays with Resnick.
+- **No intervention:** Garret leaves first and Brigham stays with Resnick.
+- **Sloth:** Brigham gets sleepy and leaves, so Garret stays with Resnick.
 
-On Garret's branch, a later optional Lust Wheel targets Resnick once he is alone in the bath. Lust changes this short passage; no intervention keeps the more restrained version. Both continue to the next day, with no need to replay this choice for later consequences. See [the officers' bath](../guide/choices.qmd#officer-bath).
+If Garret stays, another Wheel appears after he too has left and Resnick is alone in the bath. Use Lust on Resnick or skip it for a more restrained scene. The next day plays out the same either way. See [the officers' bath](../guide/choices.qmd#officer-bath).
 
 ### Officers' Bath: Brigham's Unavailable Option {#brigham-wip}
 
-If you leave the first Wheel alone and Brigham stays, Lust appears later, but **the normal Public 15.0 interface cannot perform this intervention**. Clicking it only displays a future-update message; it changes no outcome and opens no other scene. Advance the text to finish the existing conversation and reach the next day.
+If you skip the first Wheel and Brigham stays, Lust appears with a message about a future update. **You can’t use Lust here in Public 15.0**, so advance the dialogue to finish the conversation and reach the next day.
 
 ### Truth or Dare: Four Turns {#truth-or-dare}
 
-During the woodland respite, Edwin, Ludwig, Resnick and Sam each lead a turn, in that order. All four Lust opportunities are optional. Earlier choices do not skip later turns.
+In the woods, all four friends take a turn in order. Each Wheel targets the person asking the question or setting the dare. You can use Lust or skip it without losing any later turns.
 
-1. **Edwin's turn; targets Edwin.** Without intervention, he asks Ludwig about his physique. Lust changes the question to a bolder experience from Ludwig's past. Both proceed to Ludwig's turn.
-2. **Ludwig's turn; targets Ludwig.** Without intervention, he asks Resnick for an action such as a foot massage. With Lust, Ludwig asks Resnick to wear less clothing for the rest of Truth or Dare. Choosing Lust also affects Ludwig's later massage scene.
-3. **Resnick's turn; targets Resnick.** Without intervention, he gives Sam a lighthearted dare. Lust changes it to an intimate interaction between Sam and Edwin. This gets a brief callback in Edwin's later river scene.
-4. **Sam's turn; targets Sam.** Without intervention, he asks about Edwin's money, revealing the **Exalted Donations** link. You must still click it to unlock the entry. Lust makes him ask about more personal experiences, removing that link.
+1. **Edwin** asks about Ludwig’s physique unless you choose Lust, which shifts the question to a bolder experience from Ludwig’s past. If you chose Lust at the first three Wheels at the library table on Bear Day, skip Edwin’s Wheel to see a flashback illustration.
+2. **Ludwig** asks Resnick to massage his feet. With Lust, he dares Resnick to take off his clothes for the rest of the game. On the Bear Day route, this also skips the first Wheel when Ludwig gives Resnick a massage in Resnick’s tent.
+3. **Resnick** gives Sam a playful dare. Lust changes it to an intimate moment between Sam and Edwin and alters the start of the next turn. On the Tiger Day route, Resnick also jokes about the dare if you choose Lust on Edwin’s first Wheel at the river.
+4. **Sam** asks where Edwin gets his money. Click the highlighted phrase in the reply for **Exalted Donations**. Choosing Lust changes the question to something more personal and skips the link.
 
-To get the entry, save before Sam's turn and let the text continue without selecting an Essence. To compare the main dialogue from all four turns, replay from before Truth or Dare begins.
+To collect the entry, save before Sam’s turn and skip his Wheel. To compare the four questions and dares, save before Truth or Dare begins. If you missed the scene under the table and want the first turn’s flashback illustration, go back to a save before the first Wheel at the library table on Bear Day.
 
 ### Edwin at the River {#edwin-river}
 
-Requires having chosen Edwin's day off earlier. When they sit close together in the river, the first optional Lust opportunity targets Edwin.
+This scene only appears if Resnick spent his day off with Edwin. When the two sit close together in the river, Edwin’s Wheel offers Lust.
 
-- **First, no intervention:** Keep the close but restrained cuddling and scratching behind his ears, then finish the riverside evening. The second Wheel does not appear.
-- **First, Lust:** Make the interaction more direct and open a second Edwin opportunity later.
-- **Second, no intervention:** Continue the intimate interaction already underway, with a more restrained conclusion.
-- **Second, Lust:** Intensify it further, then reach the same end of the evening.
+- **First Wheel, no intervention:** The evening ends with cuddling and a scratch behind the ears. There’s no second Wheel.
+- **First Wheel, Lust:** The two get closer and Edwin’s second Wheel appears later.
+- **Second Wheel, no intervention:** The two continue with a more restrained finish.
+- **Second Wheel, Lust:** Things grow more intense before the same end to the evening.
 
-The second opportunity requires Lust at the first. Lust during Resnick's Truth or Dare turn changes a short recollection here, but is not required to reach the river or its first Wheel.
+To hear Resnick joke about Sam’s dare, choose Lust on Resnick’s turn in Truth or Dare and again on Edwin’s first Wheel at the river. Save before the third turn of Truth or Dare to compare the two versions of the river conversation.
 
 ### Ludwig's Massage {#ludwig-massage}
 
-Requires having chosen Ludwig's day off earlier. While Ludwig massages Resnick in the tent, an optional Lust opportunity normally targets Ludwig first.
+Ludwig only visits Resnick’s tent for the massage if they spent the day off together. If you chose Lust on Ludwig’s turn in Truth or Dare, the massage in the tent goes straight to the first Lust outcome. Otherwise you get to choose on Ludwig’s first Wheel.
 
-- **First, no intervention:** Continue an ordinary massage, move to the feet, then finish. The second Wheel does not appear.
-- **First, Lust:** Make the massage more intimate and open the second opportunity.
-- **Second, no intervention:** Ludwig continues mainly using his hands and finishes the interaction.
-- **Second, Lust:** Ludwig responds more actively, then reaches the same end of the evening.
+- **First Wheel, no intervention:** Ludwig finishes the massage with a foot rub. There’s no second Wheel.
+- **First Wheel, Lust:** The massage becomes more intimate and a second Wheel follows.
+- **Second Wheel, no intervention:** Ludwig finishes the massage mainly with his hands.
+- **Second Wheel, Lust:** Ludwig takes a more active role before the same end to the evening.
 
-If you chose Lust during Ludwig's Truth or Dare turn, the massage goes straight to the first Lust outcome without offering that first Wheel. The second opportunity still appears afterward.
+If only the second Wheel appears and you want the ordinary massage, reload before Ludwig’s turn in Truth or Dare. Skip his Wheel there and the first one during the massage.
+
+Once you reach the second Wheel, the conversation after the massage depends on what happened on Bear Day, whichever option you choose here. If you chose Lust at the first three Wheels at the library table, Ludwig says he’s glad he could return the favor.
 
 ### Gunther Rematch After the Market {#gunther-rematch}
 
-When Resnick fights Gunther again in the old district, an optional three-way opportunity targets Gunther.
+When Resnick fights Gunther again in the old district, Gunther’s Wheel offers both Lust and Sloth.
 
-- **No intervention:** Gunther gradually tires during the ordinary fight.
-- **Lust:** He becomes distracted and restless, with a change in clothing.
-- **Sloth:** He becomes noticeably slow and exhausted, with a different clothing state.
+- **No intervention:** Gunther gradually tires as they fight.
+- **Lust:** Gunther grows distracted and restless, and his clothing changes.
+- **Sloth:** Gunther slows down from exhaustion. His clothing differs from the Lust version.
 
-All three continue to the black wolf's arrival. Gunther's clothing and some reactions carry over into the next passage. See [the Gunther rematch](../guide/choices.qmd#gunther-rematch) for save advice.
+The black wolf appears whatever you choose. Gunther’s clothing and some of his reactions still reflect your choice in the next scene. See [the Gunther rematch](../guide/choices.qmd#gunther-rematch) for save points.
 
 ### Drinks in Garret's Office {#garret-office}
 
-An initial optional Lust opportunity targets Resnick as Garret opens his shirt. With Lust, Resnick tries to move closer, but Garret firmly refuses before returning to their drinks and conversation. No intervention goes straight to that same conversation.
+If you use Lust on Resnick when Garret unbuttons his shirt, Resnick resists the infusion and a few extra lines appear at the edges of the screen. Either way, the two keep talking over drinks.
 
-After Garret mentions a young wolf he used to know, the main optional three-way choice appears:
+Garret looks out the window and says Resnick reminds him of someone he used to know. His Wheel then offers both Lust and Sloth.
 
 - **No intervention:** Garret continues talking about his past, then ends the evening.
-- **Lust:** The conversation turns to attraction and hesitation, but Garret holds back and ends the evening.
-- **Sloth:** Garret grows drowsy and the later sequence becomes available.
+- **Lust:** Garret approaches Resnick and starts to offer help, then thinks better of it and ends the evening.
+- **Sloth:** Garret gets drowsy and you get a second chance to use Sloth.
 
-After Sloth, a second Wheel appears when Garret again tells Resnick to leave. Only **Sloth** produces an intervention here: no intervention ends the night; Sloth puts him to sleep and shows the first two images in order. At the final optional Lust opportunity, no intervention gives a different observation passage before leaving, while Lust shows the third image before the scene ends.
+If you chose Sloth on Garret’s first Wheel, you get another choice when he tells Resnick to leave. Skip it to end the conversation, or choose **Sloth** again to put Garret to sleep and see the first two images. Choose Lust on the Wheel in the center for the third, or skip it for a different passage before Resnick leaves.
 
-To see all three images, use Sloth → Sloth → Lust. For the full no-intervention and first-Lust conversations too, replay from an earlier save. See [drinks in Garret's office](../guide/choices.qmd#garret-office).
+If you chose Sloth when Garret’s Wheel offered both Lust and Sloth, Resnick notices that Garret misses dinner. At breakfast the next morning, Garret says nothing about the previous night. You’ll see both lines even if you skip the second Sloth Wheel.
+
+Sloth → Sloth → Lust lets you see all three images in one run. To compare Resnick’s reaction to Lust with the dialogue if you skip his Wheel, reload from before Garret unbuttons his shirt. See [drinks in Garret's office](../guide/choices.qmd#garret-office).
 
 ## The Shard of Gluttony
 
@@ -232,8 +238,8 @@ To see all three images, use Sloth → Sloth → Lust. For the full no-intervent
 
 Continue the main story past [Gluttony Reveal](../collectibles/cg.md#gluttony-reveal). All six Wheels are on Resnick's side.
 
-**Select Lust manually on each of the first two Wheels.** Both infusions fail, and the story continues after each one.
+**Choose Lust on each of the first two Wheels.** Both infusions fail, but you still need to click to continue.
 
-**Wait through the last four Wheels.** Each one triggers Gluttony first, then Lust, automatically. The story continues when the final Wheel sequence ends.
+**Wait through the last four Wheels.** Each one automatically triggers Gluttony followed by Lust. The story continues once all six Wheels are complete.
 
-The Wheel’s light effects and pulses intensify as the scene progresses. See [the chapter and its day-off dialogue variation](../guide/choices.qmd#shard-of-gluttony).
+The Wheel glows and pulses more strongly each time. For how your earlier choice affects the next day, see [the chapter and its day-off dialogue variation](../guide/choices.qmd#shard-of-gluttony).

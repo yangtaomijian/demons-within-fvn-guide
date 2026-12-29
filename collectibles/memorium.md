@@ -6,15 +6,15 @@ toc-depth: 3
 search: false
 ---
 
-本页整理 *心魔在焉* **Public 15.0** 主线中的辞书与 Sprite Viewer 查漏条件。两者是不同记录：辞书收录人物、事件、环境与派系条目；Sprite Viewer 则在角色条目之外记录可查看的表情、衣着或特殊形态。这里不直接搬运辞书正文或游戏素材，但会涉及剧情剧透。
+*心魔在焉* **Public 15.0** 会分开记录辞书和 Sprite Viewer 的解锁进度。见过某个角色却找不到介绍，可以先查辞书，已经能打开介绍但还缺表情、衣着或特殊形态，则查 Sprite Viewer。下文涉及剧情剧透，不收录辞书全文或游戏素材。
 
 [跳到辞书](#memorium) · [跳到 Sprite Viewer](#sprite-viewer)
 
 ## 辞书 {#memorium}
 
-当前主线共有 **41 个辞书条目**：14 个角色、10 个事件、10 个环境和 7 个派系。其中 35 个要在正文中看到对应高亮词后**主动点击**；另外 6 个由剧情自动解锁。
+主线共有 **41 个辞书条目**，包括 14 个角色、10 个事件、10 个环境和 7 个派系。35 个需要**主动点击**正文里的高亮词，另有 6 个随剧情自动解锁。
 
-打开游戏内“记闻”中的“辞书”，确认类别、页码和空缺所在的行列，再点下表中的条目查看解锁条件。每页 **3 列 × 4 行**，从左到右、从上到下排列；「—」表示该位置没有条目。
+在游戏的“记闻”里打开“辞书”，记下空缺的类别、页码和位置，再点下表同一位置的条目查看解锁条件。每页 **3 列 × 4 行**，从左到右、从上到下排列，「—」表示这里没有条目。
 
 :::: {.dw-lookup-tabs .dw-memory-tabs}
 
@@ -130,18 +130,18 @@ search: false
 
 ### 容易漏掉的路线 {#memorium-missables}
 
-- **Bear Day 有 6 个路线限定条目：**Jen、Heirdall图书馆、沼泽地、红眼怪、Resnick喜欢的书、捉弄Edwin。
-- **捉弄Edwin 与 Ludwig 的后半互动 Viewer 需要分支回看：**前三处桌边窗口任一处不干预，才能在阅读收尾点击捉弄Edwin；前三处都选色欲才会进入后半互动并取得对应 Viewer 状态。已经进入后半互动后，最后两处是否干预都不会回到捉弄Edwin 所在的阅读收尾。建议从桌边第一处窗口前重走。
-- **Tiger Day 有 3 个路线限定条目：**Helen、Jayden、疲兵酒馆。Boris 在 Tiger Day 较早出现，但后来的共同主线还有一次可点击机会，因此不属于只能在 Tiger Day 取得的条目。
-- 要比较 Bear Day 与 Tiger Day，需读取选择 Edwin 或 Ludwig 休假日前的存档；进入方式与存档建议见[休假日分流](../guide/choices.qmd#day-off)。
-- **崇高之捐赠** 还受 Sam 那一轮操作影响：先到达对应提问，再选择不干预并点击词条，缺一不可。
+- **Bear Day 独有的 6 个条目**包括 Jen、Heirdall图书馆、沼泽地、红眼怪、Resnick喜欢的书和捉弄Edwin。独自查资料时不要干预，否则会漏掉沼泽地和红眼怪。
+- **想同时补捉弄Edwin 和 Ludwig 的 Viewer 状态**，建议在图书馆桌边第一次出现圆盘前存档。前三次任选一次不干预，回去读书时就能点击捉弄Edwin。读档后连续四次选色欲，再看完这段剧情，就能解锁 Ludwig 的两组状态。前三次都选了色欲，之后再不干预也回不到读书的收尾。
+- **只有 Tiger Day 能解锁 Helen、Jayden 和疲兵酒馆**。Boris 在这天也能解锁，漏掉了还可以在后来的主线里补。
+- 想补另一个休假日的条目，读浴室里 Edwin 邀请前的存档，按[休假日分流](../guide/choices.qmd#day-off)重选。
+- **崇高之捐赠** 只在真心话大冒险的第四轮出现，轮到 Sam 提问时不要干预，随后点击高亮词。
 
 ::: {.callout-note title="版本说明" #memorium-limit}
-Public 14.6 已修复红眼狼与红眼狐狸的辞书记录问题，并加入旧记录兼容支持。
+Public 14.6 和 15.0 启动时都会检查红眼狼和红眼狐狸这两项旧辞书记录，哪一项已解锁就补记哪一项。如果原来解锁过的条目还显示为锁定，完全退出游戏再启动，然后打开辞书查看。补记只涉及这两项，想继续旧版剧情，建议先保留原档，读档成功后另存到空位。
 
-[破晓竞技赛（Public 14.6 旧条目）]{#mem-dawn-tournament}：在 14.6 中，康复段谈到骑士团比赛时，点击高亮词可以解锁。Public 15.0 已从辞书列表移除这项事件，英文对白也去掉了该链接，因此不计入 15.0 的收集清单。
+[破晓竞技赛（Public 14.6 旧条目）]{#mem-dawn-tournament}可在康复段解锁，等两人谈到骑士团比赛时点击高亮词即可。Public 15.0 已从辞书列表中移除这项事件，英文对白也去掉了该链接。
 
-**Public 15.0 简体中文版：** 康复段的「破晓竞技赛」高亮链接点击后会触发 `TypeError`。直接推进对白即可，这项事件不计入当前版本的辞书收集。
+**Public 15.0 简体中文版**仍会在康复期间显示「破晓竞技赛」高亮词，点击会触发 `TypeError`。直接推进对白即可，这项事件不计入当前版本的辞书收集。
 
 :::
 
@@ -160,20 +160,20 @@ Public 14.6 已修复红眼狼与红眼狐狸的辞书记录问题，并加入�
 
 | 条目 | 出现位置与操作 |
 |---|---|
-| [Resnick]{#mem-resnick} | 康复开场，在医务室点击指向他本人的高亮词。 |
+| [Resnick]{#mem-resnick} | 康复开场，在医务室点击「他自己」。 |
 | [Ludwig]{#mem-ludwig} | 康复开场，Ludwig 守在病床边时点击名字。 |
 | [Edwin]{#mem-edwin} | 康复期间，Edwin 来到医务室窗口时点击名字。 |
-| [Sam]{#mem-sam} | 仓库事件后在医务室醒来、Sam 为 Resnick 检查时点击名字。 |
+| [Sam]{#mem-sam} | 仓库事件后，Resnick 在医务室醒来，等 Sam 为他检查时点击「Sam」。 |
 | [Garret]{#mem-garret} | 仓库初战前，Resnick 到队长办公室汇报时点击名字。 |
-| [Gunther]{#mem-gunther} | 仓库事件后的医务室汇报中点击名字。 |
-| [Jen]{#mem-jen} | 进入 Ludwig 的 Bear Day，在 Heirdall图书馆前台见到她时点击名字。 |
-| [Helen]{#mem-helen} | 进入 Edwin 的 Tiger Day，在酒馆后段见到她时点击名字。 |
+| [Gunther]{#mem-gunther} | 仓库事件后，在医务室汇报时点击「牛」。 |
+| [Jen]{#mem-jen} | Bear Day 在 Heirdall图书馆前台见到 Jen 时点击「黄鼠狼」。 |
+| [Helen]{#mem-helen} | Tiger Day 在酒馆见到 Helen 时点击「那狐女」。 |
 | [Jayden]{#mem-jayden} | 进入 Tiger Day，第一次在酒馆见到他时点击名字。 |
-| [Boris]{#mem-boris} | Tiger Day 初见时可以点击；若当时漏掉，后来的共同主线还会在疲兵酒馆再次出现可点击名字。 |
-| [红眼狼]{#mem-red-eyes-wolf} | 从黑狼伏击继续到懒惰主线，在后续说明两名红眼怪的文字中点击对应名字。14.6 修复与旧记录升级说明见[版本说明](#memorium-limit)。 |
-| [红眼狐狸]{#mem-red-eyes-fox} | 与红眼狼同一段出现，需单独点击对应名字。14.6 修复与旧记录升级说明见[版本说明](#memorium-limit)。 |
-| [Russel]{#mem-russel} | 懒惰转折后的共同主线中，Resnick 与兄长重逢时点击名字。 |
-| [Brigham]{#mem-brigham} | 市场事件后的 Fated Encounter 中由剧情自动解锁，不需要点击名字。 |
+| [Boris]{#mem-boris} | Tiger Day 初次见面时可以点击「Boris」。两条休假路线都能在后来的疲兵酒馆补这项，等 Boris 从背后抓住 Resnick 的肩膀时点击他的名字。 |
+| [红眼狼]{#mem-red-eyes-wolf} | 懒惰篇后段，Resnick 回到卧室换制服，想起两名红眼怪时点击「狼」。旧记录兼容情况见[版本说明](#memorium-limit)。 |
+| [红眼狐狸]{#mem-red-eyes-fox} | 懒惰篇后段，Resnick 回到卧室换制服时，「狼」和「狐狸」在同一句里，要单独点击「狐狸」。旧记录兼容情况见[版本说明](#memorium-limit)。 |
+| [Russel]{#mem-russel} | 懒惰段结束后，Resnick 和兄长重逢时点击「Russel？！」。 |
+| [Brigham]{#mem-brigham} | Fated Encounter 开头，等 Resnick 清扫医务室的场景结束即自动解锁，无需等到市场追逐。 |
 
 
 :::
@@ -185,15 +185,15 @@ Public 14.6 已修复红眼狼与红眼狐狸的辞书记录问题，并加入�
 | 条目 | 出现位置与操作 |
 |---|---|
 | [休息日]{#mem-spare-days} | 仓库事件后的浴场谈话中，众人讨论休假日时点击高亮词。 |
-| [Resnick喜欢的书]{#mem-resnick-s-favorite-book} | Bear Day 的图书馆内，Ludwig 回来后一起挑书时点击书名。 |
-| [捉弄Edwin]{#mem-prank-on-edwin} | Bear Day 图书馆桌边连续互动的前三处中，任一处不干预，随后进入阅读收尾并点击两人回忆旧事时出现的高亮词。若前三处都选择色欲，剧情会进入另一种收尾并绕开该链接。 |
-| [与父亲一起钓鱼]{#mem-fishing-with-father} | Day of Reprieve 的河边钓鱼段，兄弟谈起童年时点击高亮词。 |
-| [水中培根]{#mem-bacon-in-the-water} | 同一段河边回忆中点击高亮词。 |
-| [Russel最棒的恶作剧]{#mem-russel-s-best-prank} | Day of Reprieve 的河边闲谈推进到一组往事回忆时自动解锁。 |
-| [遇见Sam]{#mem-meeting-sam} | 与上一项在同一段剧情自动解锁。 |
-| [晕倒在浴室]{#mem-passing-out-in-the-baths} | 与上一项在同一段剧情自动解锁。 |
-| [队长最烂的惩罚]{#mem-captain-s-worst-punishment} | 与上一项在同一段剧情自动解锁。 |
-| [夜中怪声]{#mem-scary-sounds-at-night} | 与上一项在同一段剧情自动解锁。 |
+| [Resnick喜欢的书]{#mem-resnick-s-favorite-book} | Bear Day 在图书馆等 Ludwig 回来，两人一起挑书时点击《荣耀与声望》。 |
+| [捉弄Edwin]{#mem-prank-on-edwin} | Bear Day 坐到图书馆桌边后，前三次任选一次不干预。两人回去读书、回忆往事时点击「捉弄Edwin」。前三次都选色欲会错过这段对话。 |
+| [与父亲一起钓鱼]{#mem-fishing-with-father} | Day of Reprieve 刚转到河边时，在旁白里点击「和父亲一起钓鱼」。等兄弟俩坐下聊天就已经错过了。 |
+| [水中培根]{#mem-bacon-in-the-water} | Day of Reprieve 在河边聊到童年时，点击「爸爸把妈妈做的培根卷掉到水里的事」。 |
+| [Russel最棒的恶作剧]{#mem-russel-s-best-prank} | Day of Reprieve 在河边回忆往事时，连同下面四项一起自动解锁。 |
+| [遇见Sam]{#mem-meeting-sam} | Day of Reprieve 在河边回忆往事时自动解锁。 |
+| [晕倒在浴室]{#mem-passing-out-in-the-baths} | Day of Reprieve 在河边回忆往事时自动解锁。 |
+| [队长最烂的惩罚]{#mem-captain-s-worst-punishment} | Day of Reprieve 在河边回忆往事时自动解锁。 |
+| [夜中怪声]{#mem-scary-sounds-at-night} | Day of Reprieve 在河边回忆往事时自动解锁。 |
 
 
 :::
@@ -205,14 +205,14 @@ Public 14.6 已修复红眼狼与红眼狐狸的辞书记录问题，并加入�
 | 条目 | 出现位置与操作 |
 |---|---|
 | [疗养处]{#mem-infirmary} | 康复开场，Resnick 辨认所在房间时点击地点。 |
-| [Resnick的宿舍]{#mem-resnick-s-bedroom} | 康复后的第一晚回到卧室时点击地点。 |
+| [Resnick的宿舍]{#mem-resnick-s-bedroom} | 康复后的第一晚回到卧室时点击「房间」。 |
 | [浴室]{#mem-baths} | 仓库事件后去哨所浴场时点击地点。 |
 | [中庭]{#mem-inner-courtyard} | 康复期间从医务室窗口望向院内时点击地点。 |
 | [Heirdall城]{#mem-heirdall-city} | 仓库初战前重新外出巡逻时点击城市名。 |
 | [Heirdall图书馆]{#mem-heirdall-library} | 进入 Bear Day、抵达图书馆后点击地点。 |
 | [疲兵酒馆]{#mem-the-weary-soldier} | 进入 Tiger Day、抵达酒馆后点击地点。 |
-| [旧仓库]{#mem-old-warehouse} | 仓库事件后的医务室汇报中点击地点。 |
-| [沼泽地]{#mem-the-marshlands} | Bear Day 独自调查红眼怪资料时点击地点；若独自查资料时选择色欲，会绕开这段文字。 |
+| [旧仓库]{#mem-old-warehouse} | 仓库事件后，在医务室汇报时点击「废弃的大仓库」。 |
+| [沼泽地]{#mem-the-marshlands} | Bear Day 独自查资料时不干预，读到红眼怪的栖息地时点击「沼泽地」。选色欲会错过这段文字。 |
 | [首都]{#mem-the-capital} | 懒惰转折后的共同主线中，与 Russel 清理哨所并谈到首都时点击地点。 |
 
 
@@ -225,12 +225,12 @@ Public 14.6 已修复红眼狼与红眼狐狸的辞书记录问题，并加入�
 | 条目 | 出现位置与操作 |
 |---|---|
 | [破晓骑士团]{#mem-dawnbreak-order} | 康复期间从医务室望向训练院时点击组织名。 |
-| [红眼怪]{#mem-red-eyes} | Bear Day 独自调查资料时点击派系名；若独自查资料时选择色欲，会绕开这段文字。 |
+| [红眼怪]{#mem-red-eyes} | Bear Day 独自查资料时不干预，读到红眼怪的介绍时点击「红眼怪」。选色欲会错过这段文字。 |
 | [Alistair团长]{#mem-grand-marshall-alistair} | 懒惰转折后的共同主线中，Russel 首次到来并谈起骑士团时点击名字。 |
-| [取得生前名]{#mem-earning-a-name} | 同一段共同主线中，众人谈到获得第二个名字时点击高亮词。 |
+| [取得生前名]{#mem-earning-a-name} | 懒惰段结束后，在哨所浴场谈到取名时点击「第二个名字」。 |
 | [Arlington指挥官]{#mem-commander-arlington} | 后来的长官浴场谈话中点击名字。 |
-| [破晓精英小队]{#mem-dawnbreak-elites} | Day of Reprieve 河边谈到骑士团精锐时点击高亮词。 |
-| [崇高之捐赠]{#mem-exalted-donations} | 真心话大冒险轮到 Sam 提问时**不干预**，随后点击出现的高亮词。选择色欲会改成另一组问题并绕开它；详见[Sam 的条目机会](../guide/choices.qmd#truth-or-dare)。 |
+| [破晓精英小队]{#mem-dawnbreak-elites} | Day of Reprieve 在河边谈到骑士团精锐时点击「骑士团精英」。 |
+| [崇高之捐赠]{#mem-exalted-donations} | 真心话大冒险轮到 Sam 提问时**不干预**，随后点击「崇高之捐赠」。选色欲会换个问题，错过这个词。详见[Sam 的条目机会](../guide/choices.qmd#truth-or-dare)。 |
 
 
 :::
@@ -239,11 +239,11 @@ Public 14.6 已修复红眼狼与红眼狐狸的辞书记录问题，并加入�
 
 ## Sprite Viewer {#sprite-viewer}
 
-本页列出 **24 组 Sprite Viewer 状态**：其中 23 组可随当前正常主线解锁，另有 1 组目前没有已知的正常主线取得方法。每组可包含多个表情、衣着或身体状态，与角色的辞书条目分开解锁。
+下表列出 **24 组 Sprite Viewer 状态**，每组可以包含多个表情、衣着或身体状态。Public 15.0 的主线能解锁其中 23 组，另有 1 组尚未找到在正常主线中解锁的方法。
 
-Viewer 的入口在辞书的角色条目中，需要先解锁相应条目，再打开角色介绍并点击眼睛图标。
+想打开 Viewer，先解锁该角色的辞书条目，再打开角色介绍，点击眼睛图标。
 
-到达下表对应剧情后，Viewer 状态会自动解锁，无需点击正文高亮词。
+立绘状态与辞书条目分开记录。走到下表对应的剧情就能自动解锁立绘，无需另点高亮词。
 
 <div id="sprite-common"></div>
 <div id="sprite-route"></div>
@@ -269,12 +269,12 @@ Viewer 的入口在辞书的角色条目中，需要先解锁相应条目，再�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Resnick：第一晚状态]{#sprite-resnick-first-night} | 完成康复后的第一晚并进入共同收尾时自动解锁；双轮选谁、最后一处是否干预都不改变这组解锁。 |
-| [Resnick：浴场状态]{#sprite-resnick-baths} | 完成仓库事件后的哨所浴场段，在休假日分流前的共同收尾解锁。 |
+| [Resnick：第一晚状态]{#sprite-resnick-first-night} | 双轮选谁、最后一次是否干预都不影响解锁，完成康复后的第一晚即可。 |
+| [Resnick：浴场状态]{#sprite-resnick-baths} | 仓库事件后，在哨所浴场定下休假安排，等浴场剧情结束即自动解锁，和谁休假都可以。 |
 | [Resnick：营地状态]{#sprite-resnick-camp} | Day of Reprieve 推进到营地段收尾时解锁。 |
-| [Resnick：仓库战斗状态]{#sprite-resnick-warehouse-battle} | 仓库初战必须走正常继续：前两处非锁定窗口都选择色欲，再完成四次锁定操作。被俘结果不会解锁这组。 |
-| [Resnick：战斗形态]{#sprite-resnick-battle-form} | 仓库初战走正常继续，在正常变身收尾解锁；前两处非锁定窗口都选择色欲，再完成四次锁定操作。 |
-| [Resnick：色欲形态]{#sprite-resnick-lust-form} | 仓库初战走正常继续，在正常变身收尾解锁；前两处非锁定窗口都选择色欲，再完成四次锁定操作。完整操作见[仓库初战](../guide/choices.qmd#warehouse)。 |
+| [Resnick：仓库战斗状态]{#sprite-resnick-warehouse-battle} | 在墙角和窗边各对 Gunther 选一次色欲，再完成四次锁定轮，继续到仓库剧情结束。被俘后无法解锁这组。 |
+| [Resnick：战斗形态]{#sprite-resnick-battle-form} | 两次脱身都对 Gunther 选色欲，变身时再对 Resnick 选四次色欲，仓库剧情结束时解锁。 |
+| [Resnick：色欲形态]{#sprite-resnick-lust-form} | 两次脱身都对 Gunther 选色欲，变身时再对 Resnick 选四次色欲，仓库剧情结束时解锁。详见[仓库初战](../guide/choices.qmd#warehouse)。 |
 
 
 :::
@@ -285,10 +285,10 @@ Viewer 的入口在辞书的角色条目中，需要先解锁相应条目，再�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Ludwig：浴场状态]{#sprite-ludwig-baths} | 完成仓库事件后的哨所浴场段，在休假日分流前的共同收尾解锁。 |
-| [Ludwig：Bear Day 特殊表情]{#sprite-ludwig-bear-day-expression} | 先进入 Bear Day。图书馆桌边连续互动的前三处都选择色欲；第四处以 Ludwig 为目标时也选择色欲，剧情随即解锁这组。这样会走后半互动，不能在同一次流程进入捉弄Edwin 所在的阅读收尾。 |
-| [Ludwig：Bear Day 其他状态]{#sprite-ludwig-bear-day-states} | 同样先完成桌边前三处色欲并进入后半互动；把该段走到收尾时解锁。若要在一次流程取得 Ludwig 两组，第四处也选择色欲，再完成场景。逐窗口关系与捉弄Edwin 分支见[Bear Day 图书馆](../guide/choices.qmd#bear-library)。 |
-| [Ludwig：懒惰形态]{#sprite-ludwig-sloth-form} | 黑狼伏击时选择色欲继续主线，再走完懒惰能力段的七个锁定阶段，其中三次懒惰自动推进、四次色欲需要手动选择；在后续对 Sam 使用懒惰的剧情中解锁。进入方式见[黑狼伏击与懒惰转折](../guide/choices.qmd#black-wolf)。 |
+| [Ludwig：浴场状态]{#sprite-ludwig-baths} | 仓库事件后，在哨所浴场定下休假安排，等浴场剧情结束即自动解锁，和谁休假都可以。 |
+| [Ludwig：Bear Day 特殊表情]{#sprite-ludwig-bear-day-expression} | Bear Day 在图书馆桌边连续四次选色欲，第四次对 Ludwig 使用后继续往下读，表情会在敲门声响起前解锁。这条分支会错过「捉弄Edwin」。 |
+| [Ludwig：Bear Day 其他状态]{#sprite-ludwig-bear-day-states} | Bear Day 在图书馆桌边前三次都选色欲，再读到两人挑好要带走的书、休假日结束。如果此时仍缺一个表情，先完全退出游戏再启动，看看是否已补上。想同时解锁特殊表情，第四次也要选色欲，具体分歧见[Bear Day 图书馆](../guide/choices.qmd#bear-library)。 |
+| [Ludwig：懒惰形态]{#sprite-ludwig-sloth-form} | 黑狼伏击时选色欲，接着完成七次锁定轮，其中三次懒惰自动触发，四次色欲要手动选。对 Sam 使用懒惰后，继续到这一章结束时解锁，详见[黑狼伏击与懒惰转折](../guide/choices.qmd#black-wolf)。 |
 
 
 :::
@@ -299,9 +299,9 @@ Viewer 的入口在辞书的角色条目中，需要先解锁相应条目，再�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Edwin：第一晚状态]{#sprite-edwin-first-night} | 完成康复后的第一晚并进入共同收尾时自动解锁；双轮选谁、最后一处是否干预都不改变这组解锁。 |
-| [Edwin：浴场状态]{#sprite-edwin-baths} | 完成仓库事件后的哨所浴场段，在休假日分流前的共同收尾解锁。 |
-| [Edwin：暴食形态]{#sprite-edwin-gluttony} | Public 15.0：[暴食碎片](../guide/choices.qmd#shard-of-gluttony)推进到翌日，Resnick 回想酒馆事件时，形态会随共同剧情自动解锁，与 Edwin 的辞书条目分开。 |
+| [Edwin：第一晚状态]{#sprite-edwin-first-night} | 双轮选谁、最后一次是否干预都不影响解锁，完成康复后的第一晚即可。 |
+| [Edwin：浴场状态]{#sprite-edwin-baths} | 仓库事件后，在哨所浴场定下休假安排，等浴场剧情结束即自动解锁，和谁休假都可以。 |
+| [Edwin：暴食形态]{#sprite-edwin-gluttony} | Public 15.0 的[暴食碎片](../guide/choices.qmd#shard-of-gluttony)中，等到第二天 Resnick 回想酒馆事件时自动解锁。Edwin 的辞书条目需另行解锁。 |
 
 
 :::
@@ -312,8 +312,8 @@ Viewer 的入口在辞书的角色条目中，需要先解锁相应条目，再�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Sam：浴场毛巾状态]{#sprite-sam-bath-towel} | 懒惰转折后的共同主线抵达哨所浴场时解锁。 |
-| [Sam：浴场内衣状态]{#sprite-sam-bath-underwear} | 沿同一段浴场剧情继续到第二次展示时解锁；这是与上一项分开的目标。 |
+| [Sam：浴场毛巾状态]{#sprite-sam-bath-towel} | 懒惰转折后，在哨所浴场读到 Edwin 秀出手臂肌肉、Sam 裹着毛巾出场时，查看器就会显示这套立绘。先别退出，继续读到他换上内衣，以免重启后只显示内衣。 |
+| [Sam：浴场内衣状态]{#sprite-sam-bath-underwear} | 懒惰转折后，在哨所浴场等大家开始穿衣，Sam 换上内衣时解锁，此时两套立绘都已登记。若重启后只剩内衣，读回浴场的存档，继续到 Sam 换好衣服。 |
 | [Sam：营地状态]{#sprite-sam-camp} | Day of Reprieve 推进到营地段收尾时解锁。 |
 
 
@@ -325,8 +325,8 @@ Viewer 的入口在辞书的角色条目中，需要先解锁相应条目，再�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Garret：浴场状态]{#sprite-garret-baths} | 完成仓库事件后的哨所浴场段，在休假日分流前的共同收尾解锁；这是前期哨所浴场，不是后来的长官浴场。 |
-| [Garret：便服状态]{#sprite-garret-casual} | 进入黑狼伏击章节的较早展示时解锁，发生在决定伏击结果的本源之轮之前。 |
+| [Garret：浴场状态]{#sprite-garret-baths} | 仓库事件后的哨所浴场剧情结束时解锁。此时还没进入休假日，无需等到后来的长官浴场。 |
+| [Garret：便服状态]{#sprite-garret-casual} | 黑狼伏击章节开头就能解锁，早于决定伏击结果的本源之轮。 |
 
 Public 15.0 在 Garret 的默认 Viewer 选项中增加两种姿势：一套着甲，一套裸上身。两种都没有额外解锁条件。
 
@@ -339,7 +339,7 @@ Public 15.0 在 Garret 的默认 Viewer 选项中增加两种姿势：一套着�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Gunther：二次战状态]{#sprite-gunther-second-battle} | 完成市场后的 Gunther 二次战并进入随后共同遭遇时解锁；三种本源之轮操作都会到达这一共同段。 |
+| [Gunther：二次战状态]{#sprite-gunther-second-battle} | 市场追逐后与 Gunther 再次交手，黑狼出现后还要继续读到 Resnick 离开小巷、画面淡出时才会解锁。三种打法都可以。 |
 
 
 :::
@@ -352,8 +352,8 @@ Public 15.0 在 Garret 的默认 Viewer 选项中增加两种姿势：一套着�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Boris：Tiger Day 状态]{#sprite-boris-tiger-day} | 先进入 Tiger Day；酒馆后方的较早窗口选择色欲，把访客确定为 Boris。私人房间后段还要选择色欲开门，并在 Boris 自己的窗口再次选择色欲，之后才解锁。 |
-| [Boris：便服状态]{#sprite-boris-casual} | Public 15.0 暂无明确的正常主线取得方法。请勿将这组衣着视为 Boris / Jayden 访客分支的必得奖励。 |
+| [Boris：Tiger Day 状态]{#sprite-boris-tiger-day} | Tiger Day 在酒馆后方选色欲，让 Boris 来敲门。进入私人房间后，锁定双轮任选一侧，接着对 Resnick 选色欲开门，再对 Boris 选一次色欲，让他加入。等 Boris 离开、Resnick 和 Edwin 相视大笑时再查立绘。 |
+| [Boris：便服状态]{#sprite-boris-casual} | Public 15.0 暂未找到正常主线中的解锁方法。邀请 Boris 参与也不会解锁这组便服。 |
 
 
 :::
@@ -364,7 +364,7 @@ Public 15.0 在 Garret 的默认 Viewer 选项中增加两种姿势：一套着�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [Jayden：Tiger Day 状态]{#sprite-jayden-tiger-day} | 先进入 Tiger Day；酒馆后方的较早窗口不干预，把访客确定为 Jayden。随后同样需要选择色欲开门，并在 Jayden 自己的窗口选择色欲。更换访客的操作见[Boris / Jayden](../guide/choices.qmd#boris-jayden)。 |
+| [Jayden：Tiger Day 状态]{#sprite-jayden-tiger-day} | Tiger Day 在酒馆后方不干预，让 Jayden 来敲门。进入私人房间后，锁定双轮任选一侧，接着对 Resnick 选色欲开门，再对 Jayden 选一次色欲，让他加入。等 Jayden 离开、Resnick 和 Edwin 相视一笑后再往下读一句，立绘就已解锁。换人方法见[Boris / Jayden](../guide/choices.qmd#boris-jayden)。 |
 
 
 :::
@@ -386,16 +386,16 @@ Public 15.0 在 Garret 的默认 Viewer 选项中增加两种姿势：一套着�
 
 | Viewer 目标 | 取得位置与操作 |
 |---|---|
-| [红眼狼：二次战状态]{#sprite-red-eyes-wolf-second-battle} | 完成市场后的 Gunther 二次战并进入随后共同遭遇时解锁；三种本源之轮操作都会到达这一共同段。剧情里看见不同战斗姿态，不会额外增加另一个 Viewer 目标。 |
+| [红眼狼：二次战状态]{#sprite-red-eyes-wolf-second-battle} | 市场追逐后与 Gunther 再次交手，黑狼出现后还要继续读到 Resnick 离开小巷、画面淡出时才会解锁。三种打法都可以，战斗姿态不同也只算一组。 |
 
 
 :::
 
 ::::
 
-一次 Tiger Day 流程只能邀请 Boris 或 Jayden 中的一人。想解锁另一人的 Viewer 状态，需要读取酒馆后方与 Boris 对峙前的存档，重新选择访客，再完成开门和邀请对方参与的操作。
+在一次 Tiger Day 中只能邀请 Boris 或 Jayden 其中一人。想补另一人的 Viewer 状态，读酒馆后方与 Boris 对峙前的存档，换一个选择。无论谁来敲门，都要先对 Resnick 选色欲开门，再对访客选色欲让他加入。
 
-Garret、Gunther 与红眼狼等角色在剧情里会出现多种动作、衣着或战斗表现；Viewer 按上表分组解锁，每次画面变化并不都另算一项。
+Garret、Gunther 和红眼狼在剧情里会换衣服或变换姿势。Viewer 按表中的组别解锁，画面每次变化未必都会多出一项。
 
 ## 难解锁条目补充 {#difficult-unlocks}
 
