@@ -152,9 +152,35 @@ SHAPE = '''
           results16 = null;
 '''
 
-def adapt_quarto(src):
+def mobile_filters(s):
+ s=once(s,'      tabs.length > 2 && h("div", {','''      tabs.length > 2 && h("button", {
+        key:view.query, type:"button", class:"g16-filter", "aria-expanded":"false",
+        onClick(e) {
+          const b=e.currentTarget;
+          b.setAttribute("aria-expanded",String(b.getAttribute("aria-expanded")!=="true"));
+        },
+        onKeyDown(e) {
+          if (e.key==="Escape") setIsOpen(false);
+          if (e.key==="Tab" && e.shiftKey) {
+            e.preventDefault();
+            e.currentTarget.closest(".aa-DetachedContainer").querySelector(".aa-Input").focus();
+          }
+        }
+      },filter==="all"?(en16?"Filter":"筛选"):tabs.find(t=>t.key===filter).label),
+      tabs.length > 2 && h("div", {''')
+ s=once(s,'''        onClick() {
+          if (view !== results16 || key === filter) return;''','''        onClick(e) {
+          const pick=e.currentTarget.parentElement.previousElementSibling;
+          if (pick?.matches(".g16-filter") && pick.offsetWidth) {
+            pick.setAttribute("aria-expanded","false");
+            pick.focus({preventScroll:true});
+          }
+          if (view !== results16 || key === filter) return;''')
+ return once(s,'const button = event.target.closest(".aa-DetachedContainer").querySelector(".g16-tab");','const button = [...event.target.closest(".aa-DetachedContainer").querySelectorAll(".g16-filter,.g16-tab")].find(b=>b.offsetWidth);')
+
+def adapt_quarto(src, controls=CONTROLS):
     src = once(src, 'const limit = quartoSearchOptions.limit;', 'const limit = window.guide16?.plan ? Number.MAX_SAFE_INTEGER : quartoSearchOptions.limit;')
-    src = once(src, '  let lastState = null;', '  let lastState = null;\n' + CONTROLS)
+    src = once(src, '  let lastState = null;', '  let lastState = null;\n' + controls)
     src = once(src, '      resetHighlighting(state.query);', '''      resetHighlighting(state.query);
       if (results16 && results16.query !== state.query) results16 = null;''')
     src = once(src, '          validateItems(items);', '          validateItems(items);\n' + SHAPE)
@@ -222,13 +248,17 @@ def apply(root):
     urls = {}
     for name, data in bundles():
         (assets / name).write_bytes(data)
+        if name in ('guide16.1e5718107b6d.css', 'guide16.bbbf40ad8937.js'):
+            continue
         urls[name.split('.')[0] + Path(name).suffix] = '/assets/reader/' + name
     tags = (f'<link rel="stylesheet" href="{urls["guide16.css"]}">'
             f'<script defer src="{urls["guide16.js"]}" data-guide="{SITE}"></script>')
     search = {}
     for lang in ('', 'en'):
         script = root / lang / 'site_libs/quarto-search/quarto-search.js'
-        search[script.resolve()] = version(script, adapt_quarto(script.read_text(encoding='utf-8')))
+        raw = script.read_text(encoding='utf-8')
+        version(script, adapt_quarto(raw))  # Keep the previous bundle for cached tabs.
+        search[script.resolve()] = version(script, adapt_quarto(raw, mobile_filters(CONTROLS)))
     count = 0
     for page in root.rglob('*.html'):
         if 'save-check' in page.parts:

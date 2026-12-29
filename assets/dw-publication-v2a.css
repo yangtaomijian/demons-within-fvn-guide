@@ -390,3 +390,29 @@ body #dw-page-toc-panel #TOC .guide-toc-branch-toggle[hidden] { display: none !i
     border-left-color: var(--dw-accent) !important;
   }
 }
+
+/* Extend both layers beneath floating mobile browser controls. Equal padding
+   keeps the panel's last item above the controls at the end of the scroll. */
+@media (max-width: 991.98px) and (hover: none) {
+  :root { --drawer-bleed: max(96px, 100lvh - 100dvh); }
+  body #quarto-sidebar.show:has(.dw-nav-language),
+  #quarto-sidebar-glass.show {
+    bottom: calc(-1 * var(--drawer-bleed)) !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+  body #quarto-sidebar.show:has(.dw-nav-language) {
+    padding-bottom: calc(var(--drawer-bleed) + 0px) !important;
+  }
+}
+@media (max-width: 767.98px) and (hover: none) {
+  html body.dw-mobile-toc-enabled #dw-page-toc-panel,
+  body .dw-mobile-toc-backdrop {
+    bottom: calc(-1 * var(--drawer-bleed)) !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+  html body.dw-mobile-toc-enabled #dw-page-toc-panel {
+    padding-bottom: calc(var(--drawer-bleed) + 1rem) !important;
+  }
+}

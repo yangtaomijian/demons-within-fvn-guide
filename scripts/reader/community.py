@@ -23,6 +23,10 @@ def bundles():
         data = (DATA / ('visits.' + ext)).read_bytes()
         digest = hashlib.sha256(data).hexdigest()[:12]
         yield f'visits.{digest}.{ext}', data
+        for part in ('thread', 'hub'):
+            payload = data + b'\n;' + (DATA / (part + '.' + ext)).read_bytes() if ext == 'js' else data + b'\n' + (DATA / (part + '.' + ext)).read_bytes()
+            key = hashlib.sha256(payload).hexdigest()[:12]
+            yield f'visits-{part}.{key}.{ext}', payload
 
 
 def config(rel, index, text):
@@ -55,7 +59,10 @@ def apply(root):
     for name, data in bundles():
         (assets / name).write_bytes(data)
         url = '/assets/reader/' + name
-        urls[name.rsplit('.', 1)[1]] = url
+        if name.startswith('visits-thread.'):
+            urls[name.rsplit('.', 1)[1]] = url
+        if not name.startswith('visits-hub.'):
+            continue
         head += (f'<link rel="stylesheet" href="{url}">' if name.endswith('.css') else
                  f'<script defer data-site="{SITE}" src="{url}"></script>')
     if SITE == 'dw':

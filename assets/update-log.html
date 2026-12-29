@@ -60,6 +60,40 @@
   font-variant-numeric: tabular-nums;
   color: var(--dw-read-ink2);
 }
+
+/* A touch anywhere on the label belongs to the native disclosure. */
+@media (hover: none), (pointer: coarse) {
+  #quarto-document-content .update-group > details > summary h2 {
+    pointer-events: none;
+    text-decoration: none !important;
+  }
+  #quarto-document-content .update-group > details > summary .anchorjs-link {
+    display: none !important;
+  }
+}
+
+#quarto-document-content section.update-group { position: relative; }
+#quarto-document-content .update-group > .update-share {
+  position: absolute;
+  z-index: 1;
+  inset: .35rem 2.5rem auto auto;
+  transform: none;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  width: 44px;
+  height: 44px;
+}
+#quarto-document-content .update-group > .update-share + details > summary {
+  grid-template-columns: minmax(0,1fr) 2rem;
+  gap: 48px;
+}
+#quarto-document-content .update-group > .update-share + details > summary h2 {
+  padding-right: 0 !important;
+}
+#quarto-document-content .update-group > .update-share + details > summary .anchorjs-link {
+  display: none !important;
+}
 </style>
 <script>
 (() => {
@@ -73,6 +107,13 @@
     summary.append(heading);
     details.append(summary, ...group.childNodes);
     group.append(details);
+    // Keep the existing address and handlers, outside the disclosure's hit area.
+    const share = heading.querySelector("button.dw-share-anchor");
+    if (share) {
+      share.classList.add("update-share");
+      share.setAttribute("aria-label", share.getAttribute("aria-label") + " · " + heading.textContent.trim());
+      group.prepend(share);
+    }
   }
 
   function revealTarget() {

@@ -176,7 +176,7 @@
       }
       for (const key of ['cursor', 'limit', 'section'])
         if (request[key] !== null && request[key] !== undefined) url.searchParams.set(key, request[key]);
-      const response = await fetch(url, { method: 'GET', mode: 'cors', credentials: 'omit',
+      const response = await fetch(url, { headers:{Accept:'application/json; format=spans-v1'}, method: 'GET', mode: 'cors', credentials: 'omit',
         referrerPolicy: 'no-referrer', signal });
       if (!response.ok) throw Error('DISCUSSION_READ_FAILED');
       return response.json();
@@ -229,7 +229,7 @@
     async postComment(input) {
       const payload = {
         schemaVersion: 1, pageKey: input.pageKey, locale: input.locale,
-        guideVersion: input.guideVersion, displayName: input.displayName, body: input.body,
+        guideVersion: input.guideVersion, displayName: input.displayName, body: input.body, ...(input.format ? {format:input.format} : {}),
         pageHash: input.pageHash, parentCommentId: input.parentCommentId,
         replyToCommentId: input.replyToCommentId ?? null,
         turnstileToken: input.turnstileToken, honeypot: input.honeypot,
