@@ -239,6 +239,7 @@
     if(window.__dwShare && d.rootCommentId)meta.append(window.__dwShare.comment(d,d.matchId || d.rootCommentId,url.pathname));
     const warning = d.spoiler ? (runtime.spoilers[d.spoiler] || runtime.spoilers.ending) :
       d.replySpoiler ? (en ? 'Replies contain spoilers' : '回复含剧透') : '';
+    if (community) window.characterBadges?.append(meta,d.badge);
     window.route19?.('card',meta,d,url.pathname);article.append(meta,title,node('p',warning || d.summary,warning ? 'summary dw-protected' : 'summary'),time);return article;
   }
   let applied = {}, cursor = null, pending = false, pages = 0;

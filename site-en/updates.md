@@ -13,6 +13,7 @@ Game release dates and guide updates are listed separately.
 
 ### <time datetime="2026-12-30">30 December 2026</time> {#discussion-source}
 
+- Choose from 8 **character badges** and pick a color. The pixel portrait and character name appear next to your name on comments and replies.
 - When you start a discussion, choose a **Section** so readers can jump straight to the passage you mean. Leave **This page** selected if your comment is about the whole guide page.
 
 ### <time datetime="2026-12-29">29 December 2026</time> {#discussion-search}

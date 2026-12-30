@@ -19,6 +19,10 @@ SECTIONS = {'sec-garret-early-bath': ['Garret', 'Garret'],
 
 
 def bundles():
+    sprite, = DATA.glob('characters.*.svg')
+    yield sprite.name, sprite.read_bytes()
+    css = (DATA / 'badges.css').read_bytes()
+    yield 'badges.' + hashlib.sha256(css).hexdigest()[:12] + '.css', css
     for ext in ('css', 'js'):
         data = (DATA / ('visits.' + ext)).read_bytes()
         digest = hashlib.sha256(data).hexdigest()[:12]
@@ -59,6 +63,8 @@ def apply(root):
     for name, data in bundles():
         (assets / name).write_bytes(data)
         url = '/assets/reader/' + name
+        if name.startswith('badges.'):
+            badges = '<script>' + (DATA / 'badges.js').read_text().replace('__BADGE_CSS__', name) + '</script>'
         if name.startswith('visits-thread.'):
             urls[name.rsplit('.', 1)[1]] = url
         if not name.startswith('visits-hub.'):
@@ -89,6 +95,8 @@ def apply(root):
             raise ValueError('Missing or duplicate share integration on ' + rel)
         # Hubs have immediately visible threads. Other pages use the on-demand entry.
         entry = head if file.name == 'discussions.html' else lazy
+        if '-public-discussion' in text or file.name == 'discussions.html':
+            entry += badges
         file.write_text(text.replace('</head>', entry + '</head>'))
         count += 1
     if count != 16:

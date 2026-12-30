@@ -691,6 +691,7 @@
     if (published) {
       const meta = make('div', 'dw-discussion-meta');
       meta.append(make('strong', 'dw-discussion-author', authorName(comment)));
+      if (community) window.characterBadges?.append(meta,comment.badge);
       if (community) {
         const tag = value => meta.append(make('span','dw-discussion-tag',value));
         if (isRoot || comment.isStarter === true) tag(en ? 'OP' : '楼主');
@@ -1131,6 +1132,7 @@
   form.append(replyTargetNotice, identity, nameLabel, nameInput, nameError, nickname.row, bodyLabel, bodyInput, bodyError,
     subscriptionControls, honeypot, verifySlot, formStatus, verifyRetry, confirmUnpublished, actions);
   richText.mount(bodyInput);
+  const badges = community && writeEnabled ? window.characterBadges?.create(nameInput,saveDraft) : null;
   if (writeEnabled) composerHost.append(form);
 
   let turnstileScript = null;
@@ -1215,7 +1217,7 @@
     if (!state.activeTarget) return;
     // Keep the existing in-document form state separate from the durable text.
     const body = bodyInput.value;
-    state.drafts.set(activeKey, { category:category.value, spoiler:spoiler.value, name: nickname.draft(), body: bodyInput.value, ranges:bodyInput.fx.spans(), sourceHash:state.sourceHash, subscriptionOptin:subscriptionOptin.checked,
+    state.drafts.set(activeKey, { category:category.value, spoiler:spoiler.value, name: nickname.draft(), badgeChoice: badges?.draft(), body: bodyInput.value, ranges:bodyInput.fx.spans(), sourceHash:state.sourceHash, subscriptionOptin:subscriptionOptin.checked,
       subscriptionEmail:subscriptionEmail.value, subscriptionProof:draftSubscriptionProof });
     if (event?.target !== bodyInput && event?.target !== sourceSelect) return;
     draftNotice.hidden = !body.trim();
@@ -1406,6 +1408,7 @@
 
   function updateSubmit() {
     sourceClear.disabled = sourceSelect.disabled = state.posting;
+    badges?.lock(state.posting || state.uncertainTargets.has(state.activeTarget));
     const blockedReply = state.activeTarget?.startsWith('reply:') && !canReplyTo(findReplyContext(state.activeTarget.slice(6)));
     submit.disabled = state.pending || state.posting || !token || !state.activeTarget || state.uncertainTargets.has(state.activeTarget) || blockedReply;
     verifyRetry.disabled = confirmUnpublished.disabled = state.pending || state.posting || Boolean(blockedReply);
@@ -1547,7 +1550,7 @@
     if (community && draft.body && !state.drafts.has(activeKey))
       draftInfo.textContent += en ? ' Check the spoiler warning before posting.' : ' 发布前请核对剧透提醒。';
     showSource(target, draft);
-    nickname.sync(draft?.name); bodyInput.value = draft?.body ?? ''; bodyInput.fx.restore(draft);
+    nickname.sync(draft?.name); badges?.restore(draft?.badgeChoice); bodyInput.value = draft?.body ?? ''; bodyInput.fx.restore(draft);
     subscriptionOptin.checked = draft?.subscriptionOptin === true;
     subscriptionEmail.value = draft?.subscriptionEmail ?? ''; draftSubscriptionProof = draft?.subscriptionProof ?? null;
     subscriptionEmailGroup.hidden = !subscriptionOptin.checked;
@@ -1734,9 +1737,11 @@
     }
     if (subscriptionSnapshot.proof) payload.subscriptionProof = subscriptionSnapshot.proof;
     try {
+      if (badges?.value()) payload.badge = badges.value();
       const posted = await runtime.transport.postComment(payload);
       if (posted?.httpStatus !== 201) throw Error('DISCUSSION_POST_FAILED');
       nickname.commit(payload.displayName);
+      badges?.commit();
       window.route19?.('posted',posted.commentId,payload.parentCommentId,payload.guideVersion,replyContext?.root);
       state.drafts.delete(activeKey); state.uncertainTargets.delete(target);
       try {
