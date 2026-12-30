@@ -230,9 +230,15 @@
       const syncTheme = () => {
         const label = english ? (body.classList.contains('quarto-dark') ? 'Switch to light mode' : 'Switch to dark mode') : (body.classList.contains('quarto-dark') ? '切换至浅色模式' : '切换至深色模式');
         theme.title = label; theme.setAttribute('aria-label', label);
-        try { auto.setAttribute('aria-pressed', String(localStorage.getItem('quarto-color-scheme') === null)); } catch {}
+        try { auto.setAttribute('aria-pressed', String((window.__guideDisplay || window.localStorage).getItem("quarto-color-scheme") === null)); } catch {}
       };
-      auto.addEventListener('click', () => { try { localStorage.removeItem('quarto-color-scheme'); location.reload(); } catch {} });
+      auto.addEventListener("click", () => {
+        const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+        if (document.body.classList.contains("quarto-dark") !== dark) window.quartoToggleColorScheme();
+        // The native toggle saves its choice. Drop that override to resume live system changes.
+        (window.__guideDisplay || window.localStorage).removeItem("quarto-color-scheme");
+        syncTheme();
+      });
       tools.append(auto); syncTheme();
       new MutationObserver(syncTheme).observe(body, {attributes:true, attributeFilter:['class']});
       const language = [...navbar.querySelectorAll('a')].find(a => a.textContent.trim() === (english ? '中文' : 'EN'));
