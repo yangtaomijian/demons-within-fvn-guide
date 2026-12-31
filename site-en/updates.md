@@ -35,6 +35,10 @@ Game release dates and guide updates are listed separately.
 
 ## Layout and navigation {#layout-updates .update-group}
 
+### <time datetime="2026-12-31">31 December 2026</time> {#search-history}
+
+- **Save search history** is off by default. When it’s on, this browser remembers your last eight searches. A term is saved only when you select a result or press Enter. The English and Chinese guides share one list. Turning off search history clears the list.
+
 ### <time datetime="2026-12-30">30 December 2026</time> {#collection-checks}
 
 - [Missing unlocks](collectibles/memorium.md) covers 12 questions about the Codex, sprites and CG variants. If you’ve met Sam but his entry is still locked, or an outfit disappears after a restart, you can check which scene to replay.

@@ -35,6 +35,10 @@ include-after-body:
 
 ## 界面与排版 {#layout-updates .update-group}
 
+### <time datetime="2026-12-31">2026 年 12 月 31 日</time> {#search-history}
+
+- 「**记住搜索历史**」默认关闭。开启后，点选搜索结果或按回车确认才会保存搜索词。当前浏览器最多保留 8 条，关闭这项功能就会清空记录。中英文攻略共用这份记录。
+
 ### <time datetime="2026-12-30">2026 年 12 月 30 日</time> {#collection-checks}
 
 - [收集查漏](collectibles/memorium.md)按辞书、角色立绘和 CG 差分整理了 12 个常见问题。比如见过 Sam 却找不到他的辞书条目，或重启后少了一套立绘，都能查到该从哪段剧情补起。
