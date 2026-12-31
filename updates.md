@@ -95,7 +95,7 @@ include-after-body:
 
 ### Public 15.0 · 攻略更新 {#public-15}
 
-**攻略更新于 2026 年 11 月 10 日。**
+**攻略更新于 <time datetime="2026-11-10">2026 年 11 月 10 日</time>。**
 
 游戏于 2026 年 11 月 9 日公开，新增主线剧情与插画，详见 [Sleth 的 Public 15 官方公告](https://sleths.itch.io/demons-within/devlog/1765179/demons-within-update-15-is-now-public)。
 

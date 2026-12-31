@@ -95,7 +95,7 @@ Game release dates and guide updates are listed separately.
 
 ### Public 15.0 · Guide update {#public-15}
 
-**Guide updated on 10 November 2026.**
+**Guide updated on <time datetime="2026-11-10">10 November 2026</time>.**
 
 The public release on 9 November 2026 added a new chapter and illustrations. See [Sleth’s official Public 15 announcement](https://sleths.itch.io/demons-within/devlog/1765179/demons-within-update-15-is-now-public).
 
