@@ -24,6 +24,7 @@ PAGES = {
     "index.html",
     "discussions.html",
     "updates.html",
+    "guide/profiles.html",
     "guide/choices.html",
     "guide/faq.html",
     "reference/interventions.html",
@@ -372,7 +373,17 @@ def verify_search_v2() -> None:
             raise AssertionError(f"Search v2 core differs from source: {path}")
 
     for path in expected_content_pages():
-        if SEARCH_ADAPTER_MARKER not in path.read_text(encoding="utf-8"):
+        text = path.read_text(encoding="utf-8")
+        if path.name == "profiles.html":
+            # The standalone reader lazy-loads the same core without Quarto.
+            script, = re.findall(r'src="(/assets/profiles/profiles\.[0-9a-f]{12}\.js)"', text)
+            app = (SITE / script.lstrip("/")).read_text()
+            lookup, = re.findall(r"node.src = '(/assets/profiles/lookup\.[0-9a-f]{12}\.js)'", app)
+            bundle = (SITE / lookup.lstrip("/")).read_bytes()
+            if source not in bundle or b"DWSearchCore.search(term,docs,lang)" not in bundle:
+                raise AssertionError(f"{path}: profile search differs from Search v2")
+            continue
+        if SEARCH_ADAPTER_MARKER not in text:
             raise AssertionError(f"Search v2 adapter missing from guide page: {path}")
 
 
@@ -460,6 +471,14 @@ def verify_discussion_cutover(pages: dict[Path, Page]) -> None:
             'script.dataset.category = "Guide Feedback";',
         )):
             raise AssertionError(f"{path}: active Giscus integration must not appear")
+        # Standalone profiles have no comment thread or feedback runtime.
+        if logical.removeprefix("en/") == "guide/profiles.html":
+            if any(v in text for v in ("dw-discussion-", "__dwDiscussion", "dw-feedback-slot", "noindex")):
+                raise AssertionError(f"{path}: unexpected discussion configuration or noindex")
+            for marker in ('id="privacy"', 'id="cast-search"', 'id="language"', 'id="notice"', '/assets/profiles/profiles.'):
+                if marker not in text:
+                    raise AssertionError(f"{path}: missing cast control or script {marker}")
+            continue
         for name, expected in (
             ("dw-discussion-environment", "production"),
             ("dw-discussion-api", "https://discussion.carambi.com"),

@@ -40,4 +40,5 @@ PY
 python3 "$root/scripts/normalize-layout.py" "$root/_site"
 python3 "$root/scripts/finalize-publication.py"
 python3 -B "$root/scripts/reader/build.py"
+python3 -B "$root/scripts/profiles/build.py"
 python3 -B "$root/scripts/compatible.py"

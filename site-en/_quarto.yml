@@ -57,6 +57,8 @@ website:
             text: "CG Scenes"
           - href: collectibles/memorium.md
             text: "Memory Codex & Sprite Viewer"
+      - href: guide/profiles.html
+        text: "Character Profiles"
       - href: updates.md
         text: "Updates"
   navbar:
@@ -80,6 +82,8 @@ website:
             text: CG Scenes
           - href: collectibles/memorium.md
             text: Memory Codex & Sprite Viewer
+      - href: guide/profiles.html
+        text: "Character Profiles"
       - href: updates.md
         text: "Updates"
 format:

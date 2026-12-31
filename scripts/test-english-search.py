@@ -23,7 +23,17 @@ class EnglishBoundaryTests(base.SafeSearchTests):
 class EnglishCorpusTests(unittest.TestCase):
     def test_built_queries_and_language_boundary(self):
         records = json.loads((root / '_site/en/search.json').read_text())
-        self.assertEqual(len(records), 127)
+        cast = [r for r in records if r["href"].split("#")[0] == "guide/profiles.html"]
+        self.assertEqual(len(records) - len(cast), 127)
+        names = "Resnick Edwin Ludwig Sam Garret Russel Boris Jayden Gunther".split()
+        expected = {"": "Character Profiles", "#compare-0": "Character Comparisons",
+                    **{"#" + name.lower(): name for name in names}}
+        self.assertEqual(len(cast), len(expected))
+        for row in cast:
+            suffix = row["href"].removeprefix("guide/profiles.html")
+            self.assertEqual(row["text"], expected[suffix])
+            self.assertEqual(row["section"], expected[suffix] if suffix else "")
+            self.assertEqual(row["title"], "Character Profiles")
         quick_start = [r for r in records if r["href"] == "index.html#quick-start"]
         self.assertEqual(len(quick_start), 1)
         self.assertIn("optional Essence Wheel", quick_start[0]["text"])

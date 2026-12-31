@@ -35,6 +35,11 @@ include-after-body:
 
 ## 界面与排版 {#layout-updates .update-group}
 
+### <time datetime="2027-01-01">2027 年 1 月 1 日</time> {#character-profiles}
+
+- [人物志](guide/profiles.html)收录了 Resnick 等九位角色的资料，搜角色名可以直接找到对应的人物页。切换到「人物对读」后，可以对照几个人对同一件事的看法，涉及后续剧情和分支的内容默认收起。
+- 讨论区新增了 Russel 的角色徽章。
+
 ### <time datetime="2026-12-31">2026 年 12 月 31 日</time> {#search-history}
 
 - 「**记住搜索历史**」默认关闭。开启后，点选搜索结果或按回车确认才会保存搜索词。当前浏览器最多保留 8 条，关闭这项功能就会清空记录。中英文攻略共用这份记录。

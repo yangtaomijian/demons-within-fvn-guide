@@ -47,6 +47,11 @@
       "description": "Essence Wheel, save and Memory Codex questions for Demons Within Public 15.0.",
       "share_title": "FAQ – Demons Within Public 15.0"
     },
+    "en/guide/profiles.html": {
+      "title": "Character Profiles – Demons Within Player Guide",
+      "description": "Meet nine characters from Demons Within Public 15.0 and compare their perspectives across story branches, with references to the game.",
+      "share_title": "Character Profiles – Demons Within Public 15.0"
+    },
     "en/index.html": {
       "title": "Demons Within Public 15.0 Player Guide",
       "description": "Unofficial Demons Within Public 15.0 guide to Essence Wheel choices, branches, endings, CG scenes, Memory Codex entries and Sprite Viewer unlocks."
@@ -71,6 +76,11 @@
       "title": "常见问题 – Demons Within 玩家攻略",
       "description": "心魔在焉 Public 15.0 的本源之轮、存档与辞书常见问题。",
       "share_title": "常见问题 – Demons Within Public 15.0"
+    },
+    "guide/profiles.html": {
+      "title": "人物志 – Demons Within 玩家攻略",
+      "description": "心魔在焉 Public 15.0 九位人物的经历、日常与彼此的关系，附分支对读和原作出处。",
+      "share_title": "人物志 – Demons Within Public 15.0"
     },
     "index.html": {
       "title": "心魔在焉（Demons Within）Public 15.0 中文攻略",

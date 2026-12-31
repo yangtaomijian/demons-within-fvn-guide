@@ -35,6 +35,11 @@ Game release dates and guide updates are listed separately.
 
 ## Layout and navigation {#layout-updates .update-group}
 
+### <time datetime="2027-01-01">1 January 2027</time> {#character-profiles}
+
+- [Character Profiles](guide/profiles.html) now includes entries for Resnick and eight other characters. Search by name to find a profile, or open **Side by Side** to compare how different characters see the same event. Later events and branch outcomes stay hidden by default.
+- Russel is now available as a character badge in discussions.
+
 ### <time datetime="2026-12-31">31 December 2026</time> {#search-history}
 
 - **Save search history** is off by default. When it’s on, this browser remembers your last eight searches. A term is saved only when you select a result or press Enter. The English and Chinese guides share one list. Turning off search history clears the list.

@@ -21,6 +21,8 @@ SECTIONS = {'sec-garret-early-bath': ['Garret', 'Garret'],
 def bundles():
     sprite, = DATA.glob('characters.*.svg')
     yield sprite.name, sprite.read_bytes()
+    russel, = DATA.glob('russel.*.svg')
+    yield russel.name, russel.read_bytes()
     css = (DATA / 'badges.css').read_bytes()
     yield 'badges.' + hashlib.sha256(css).hexdigest()[:12] + '.css', css
     for ext in ('css', 'js'):

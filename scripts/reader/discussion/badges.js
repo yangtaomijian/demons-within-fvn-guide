@@ -1,8 +1,9 @@
 // The sprite follows the catalogue order. Only the stable id and colour travel with a post.
 (() => {
   'use strict';
-  const roster = {"resnick": ["Resnick", "sea"], "ludwig": ["Ludwig", "amber"], "edwin": ["Edwin", "orange"], "jayden": ["Jayden", "pine"], "boris": ["Boris", "rose"], "garret": ["Garret", "sea"], "sam": ["Sam", "amber"], "gunther": ["Gunther", "iris"]};
+  const roster = {"resnick": ["Resnick", "sea"], "ludwig": ["Ludwig", "amber"], "edwin": ["Edwin", "orange"], "jayden": ["Jayden", "pine"], "boris": ["Boris", "rose"], "garret": ["Garret", "sea"], "sam": ["Sam", "amber"], "gunther": ["Gunther", "iris"], "russel": ["Russel", "iris"]};
   const ids = Object.keys(roster);
+  const sprite = ids.filter(id => id !== 'russel');
   const english = location.pathname.startsWith('/en/');
   const t = (zh, en) => english ? en : zh;
   const tones = {amber:t('琥珀','Amber'),sea:t('海蓝','Blue'),pine:t('松绿','Green'),
@@ -20,7 +21,8 @@
   }
   function portrait(id) {
     const face = node('span','cb-face');
-    face.style.backgroundPosition = 100 * ids.indexOf(id) / (ids.length - 1) + '% 0';
+    if (id === 'russel') face.classList.add('cb-russel');
+    else face.style.backgroundPosition = 100 * sprite.indexOf(id) / (sprite.length - 1) + '% 0';
     face.setAttribute('aria-hidden','true');
     return face;
   }

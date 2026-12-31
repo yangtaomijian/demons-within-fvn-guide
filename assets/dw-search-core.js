@@ -163,6 +163,7 @@
       let score = scores.reduce((total, value) => total + value, 0);
       const { section, title, text } = item.fields;
       const phrase = parsed.phrase;
+      if (item.record.href.startsWith('guide/profiles.html#') && phrase && phrase === section) score += 300;
       if (phrase && (containsPhrase(section, phrase) || containsPhrase(title, phrase))) score += 45;
       else if (phrase && containsPhrase(text, phrase)) score += 8;
       // Preserve the established broad Gluttony/Gluttony CG entry while richer

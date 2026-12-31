@@ -65,6 +65,8 @@ website:
             text: "CG"
           - href: collectibles/memorium.md
             text: "辞书与立绘"
+      - href: guide/profiles.html
+        text: "人物志"
       - href: updates.md
         text: "更新记录"
   navbar:
@@ -89,6 +91,8 @@ website:
           - href: collectibles/memorium.md
             text: 辞书与立绘
 
+      - href: guide/profiles.html
+        text: "人物志"
       - href: updates.md
         text: "更新记录"
 format:
