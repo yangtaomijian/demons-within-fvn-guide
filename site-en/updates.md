@@ -9,7 +9,66 @@ include-after-body:
 
 Game release dates and guide updates are listed separately.
 
+## Characters {#people-updates .update-group .major-update}
+
+### <time datetime="2027-01-01">1 January 2027</time> {#character-profiles}
+
+- [Character Profiles](guide/profiles.html) covers Resnick and eight other characters. **Side by Side** compares their perspectives on the same events. Later events and branch outcomes stay hidden by default.
+
+## Search and collectibles {#collection-updates .update-group}
+
+### <time datetime="2027-01-01">1 January 2027</time> {#profile-search}
+
+- Search for a character by name in the guide or in [Character Profiles](guide/profiles.html) to see their profile first.
+
+### <time datetime="2026-12-31">31 December 2026</time> {#search-history}
+
+- **Save search history** is off by default. When it’s on, this browser remembers your last eight searches. A term is saved only when you select a result or press Enter. The English and Chinese guides share one list. Turning off search history clears the list.
+
+### <time datetime="2026-12-30">30 December 2026</time> {#collection-checks}
+
+- [Missing unlocks](collectibles/memorium.md) covers 12 questions about the Codex, sprites and CG variants. If you’ve met Sam but his entry is still locked, or an outfit disappears after a restart, you can check which scene to replay.
+
+### <time datetime="2026-12-29">29 December 2026</time> {#search-matches}
+
+- **Guide search** recognises common aliases and Traditional Chinese characters. Filter results by page or expand a page to see more matches. If nothing matches, try one of the suggested terms.
+
+### <time datetime="2026-12-15">15 December 2026</time> {#home-and-codex}
+
+- On wider screens, select a slot on the left of the [Memory Codex](collectibles/memorium.md#memorium) to see its unlock conditions on the right.
+
+## Reading and navigation {#layout-updates .update-group}
+
+### <time datetime="2026-12-30">30 December 2026</time> {#collection-layout}
+
+- Collection tables now adjust to the available width when you switch categories or rotate your screen.
+
+### <time datetime="2026-12-29">29 December 2026</time> {#reader-tools}
+
+- Hover over a link with a small note icon for a **preview** showing when to save before a choice or how to use the Wheel. On a touchscreen, tap once to preview and again to open the link.
+- Search your **Library** by bookmark title or note. On a phone, select a passage to bookmark or share. You can include the title when copying a link or use your device’s share menu if available.
+- Under **On device**, you can review drafts or hide **Continue reading** on the home page without pausing your reading history.
+- To **switch devices**, export your reading history, bookmarks and notes, then open the same guide in the same language to preview and import the file. Drafts stay on the original device. You can undo the import until you close the panel or make another change.
+- **Reading settings** let you adjust text size and line spacing, plus column width on desktop. On a phone, you can switch between light, dark and system themes. After following a link in the mobile contents, use **Back to reading** to return to your place.
+- Use **Give feedback here** to send a private message to the maintainer with or without a link to the passage.
+
+### <time datetime="2026-12-27">27 December 2026</time> {#share-links}
+
+- You can **share a link** to a page, a section or entry with a link icon or a single comment or reply. Links to individual posts take readers straight to them.
+
+### <time datetime="2026-12-15">15 December 2026</time> {#home-links}
+
+- Links under **Find an answer** on the [home page](index.md) now match the purple links in the walkthrough. To use your system cursor in both languages, turn off “Themed cursor” in the footer.
+
+### <time datetime="2026-12-14">14 December 2026</time> {#guide-layout}
+
+- Circled section numbers help you find your place in long walkthroughs. In [A Day Off with Edwin or Ludwig](guide/choices.qmd#day-off), the save advice appears just above the table showing what to do at each invitation.
+
 ## Discussions {#discussion-updates .update-group}
+
+### <time datetime="2027-01-01">1 January 2027</time> {#character-badges}
+
+- Russel is now available as a character badge in discussions.
 
 ### <time datetime="2026-12-30">30 December 2026</time> {#discussion-source}
 
@@ -31,44 +90,8 @@ Game release dates and guide updates are listed separately.
 - **Spoiler warnings** for story events or endings carry over to replies, so readers can choose when to reveal them.
 - In each **thread**, guests who post without a nickname are identified by number. The original poster has a separate label. The list shows the original post’s language, while links to the guide open in your current language.
 - This browser keeps your **draft** for 7 days. You can withdraw a post in the same browser within 15 minutes of posting it. Replies from other readers stay visible.
-- You can **share a link** to a page, a section or entry with a link icon or a single comment or reply. Links to individual posts take readers straight to them.
 
-## Layout and navigation {#layout-updates .update-group}
-
-### <time datetime="2027-01-01">1 January 2027</time> {#character-profiles}
-
-- [Character Profiles](guide/profiles.html) now includes entries for Resnick and eight other characters. Search by name to find a profile, or open **Side by Side** to compare how different characters see the same event. Later events and branch outcomes stay hidden by default.
-- Russel is now available as a character badge in discussions.
-
-### <time datetime="2026-12-31">31 December 2026</time> {#search-history}
-
-- **Save search history** is off by default. When it’s on, this browser remembers your last eight searches. A term is saved only when you select a result or press Enter. The English and Chinese guides share one list. Turning off search history clears the list.
-
-### <time datetime="2026-12-30">30 December 2026</time> {#collection-checks}
-
-- [Missing unlocks](collectibles/memorium.md) covers 12 questions about the Codex, sprites and CG variants. If you’ve met Sam but his entry is still locked, or an outfit disappears after a restart, you can check which scene to replay.
-- Collection tables now adjust to the available width when you switch categories or rotate your screen.
-
-### <time datetime="2026-12-29">29 December 2026</time> {#reader-tools}
-
-- Hover over a link with a small note icon for a **preview** showing when to save before a choice or how to use the Wheel. On a touchscreen, tap once to preview and again to open the link.
-- Search your **Library** by bookmark title or note. On a phone, select a passage to bookmark or share. You can include the title when copying a link or use your device’s share menu if available.
-- Under **On device**, you can review drafts or hide **Continue reading** on the home page without pausing your reading history.
-- To **switch devices**, export your reading history, bookmarks and notes, then open the same guide in the same language to preview and import the file. Drafts stay on the original device. You can undo the import until you close the panel or make another change.
-- **Reading settings** let you adjust text size and line spacing, plus column width on desktop. On a phone, you can switch between light, dark and system themes. After following a link in the mobile contents, use **Back to reading** to return to your place.
-- **Guide search** recognises common aliases and Traditional Chinese characters. Filter results by page or expand a page to see more matches. If nothing matches, try one of the suggested terms.
-- Use **Give feedback here** to send a private message to the maintainer with or without a link to the passage.
-
-### <time datetime="2026-12-15">15 December 2026</time> {#home-and-codex}
-
-- On wider screens, select a slot on the left of the [Memory Codex](collectibles/memorium.md#memorium) to see its unlock conditions on the right.
-- Links under **Find an answer** on the [home page](index.md) now match the purple links in the walkthrough. To use your system cursor in both languages, turn off “Themed cursor” in the footer.
-
-### <time datetime="2026-12-14">14 December 2026</time> {#guide-layout}
-
-- Circled section numbers help you find your place in long walkthroughs. In [A Day Off with Edwin or Ludwig](guide/choices.qmd#day-off), the save advice appears just above the table showing what to do at each invitation.
-
-## Guide releases {#guide-versions .update-group .major-update}
+## Guide content and releases {#guide-versions .update-group}
 
 ### Public 15.0 · Guide update {#public-15}
 
