@@ -13,9 +13,8 @@ Game release dates and guide updates are listed separately.
 
 ### <time datetime="2027-01-01">1 January 2027</time> {#character-profiles}
 
-- [Character Profiles](guide/profiles.html) covers Resnick and eight other characters. **Side by Side** compares their perspectives on the same events. Later events and branch outcomes stay hidden by default.
-- You can share a link to a specific relationship. On phones, choosing a topic in **Side by Side** brings the comparison or its spoiler warning into view.
-- The character index at the bottom of [Character Profiles](guide/profiles.html) includes a short introduction and a link to each profile.
+- [Character Profiles](guide/profiles.html) covers the lives and relationships of Resnick and eight other characters. Accounts previously grouped by topic now appear in the individual profiles. The full text is searchable, including later events and branch outcomes that were previously hidden.
+- You can share a link to a relationship such as [Resnick and Russel](guide/profiles.html#resnick/r30/russel) or switch profiles from **Characters** at the top or bottom of the page.
 
 ## Search and collectibles {#collection-updates .update-group}
 

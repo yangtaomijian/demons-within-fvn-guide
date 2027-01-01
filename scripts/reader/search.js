@@ -612,6 +612,22 @@
   };
 })();
 
+// Autocomplete treats a touch on the backdrop as an immediate dismissal.
+// Leave dismissal to its mouse handler (including the click synthesized by a tap).
+for (const type of ['touchstart', 'touchmove']) {
+  document.addEventListener(type, event => {
+    if (event.target.matches?.('.aa-DetachedOverlay')) event.stopPropagation();
+  }, {passive:true});
+}
+
+// Swiping results can dismiss the keyboard and leave focus on the page.
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !event.isComposing && !event.defaultPrevented &&
+      event.target === document.body && document.body.classList.contains('aa-Detached')) {
+    document.querySelector('.aa-DetachedContainer .aa-DetachedCancelButton')?.click();
+  }
+});
+
 // Search history is opt-in. A missing key means off, an empty array means on.
 // Keep terms separate from the bookshelf, its exports and discussion searches.
 ;(() => {

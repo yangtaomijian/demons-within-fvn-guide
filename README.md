@@ -1,4 +1,4 @@
-# Demons Within 玩家攻略 / Player Guide
+# Demons Within 攻略与资料 / Guide & Reference
 
 [中文站](https://demons-within.carambi.com/) · [English site](https://demons-within.carambi.com/en/)
 
@@ -12,6 +12,7 @@ The guide in this repository covers **Public 15.0**. See [Updates](site-en/updat
 
 ## 收录内容 / Coverage
 
+- [人物志](https://demons-within.carambi.com/guide/profiles.html)收录九位角色的生平和人际关系 / [Character Profiles](https://demons-within.carambi.com/en/guide/profiles.html) covers nine characters and their relationships
 - 关键剧情选择与存档建议 / Key story choices and save strategy
 - 本源之轮全选项索引 / Full Essence Wheel choice index
 - 常见问题 / FAQ
@@ -34,9 +35,9 @@ Bookmark a choice and note the scene and save you’ll need to try another outco
 
 ## 讨论与反馈 / Discussion & feedback
 
-页顶搜索查攻略正文，[全站讨论](https://demons-within.carambi.com/discussions.html)可以查玩家的评论和回复。发言无需账号，涉及后续剧情请标记剧透。发现攻略有误时，可以点对应段落的「反馈此处」，也可以用页脚的「私下反馈」。两种反馈都只发给维护者。
+页顶搜索涵盖攻略和人物志全文，搜索摘要可能涉及后续剧情和分支。[全站讨论](https://demons-within.carambi.com/discussions.html)可以查玩家的评论和回复。发言无需账号，涉及后续剧情请标记剧透。发现攻略有误时，可以点对应段落的「反馈此处」，也可以用页脚的「私下反馈」。两种反馈都只发给维护者。
 
-Use the search at the top for guide content or [search discussions](https://demons-within.carambi.com/en/discussions.html) for player comments and replies. You can post publicly without an account. Please mark spoilers. To report a mistake privately, tap the passage and choose **Give feedback here**, or use **Private feedback** in the footer. Only the maintainer receives these reports.
+Site search covers the guide and the full text of each profile. Profile excerpts may reveal later events and branch outcomes. [Search discussions](https://demons-within.carambi.com/en/discussions.html) for player comments and replies. You can post publicly without an account. Please mark spoilers. To report a mistake privately, tap the passage and choose **Give feedback here**, or use **Private feedback** in the footer. Only the maintainer receives these reports.
 
 如站内反馈无法正常使用，或问题涉及仓库本身，也可以使用 [GitHub Issues](https://github.com/yangtaomijian/demons-within-fvn-guide/issues)。
 
