@@ -375,13 +375,14 @@ def verify_search_v2() -> None:
     for path in expected_content_pages():
         text = path.read_text(encoding="utf-8")
         if path.name == "profiles.html":
-            # The standalone reader lazy-loads the same core without Quarto.
+            # The profile reader searches the full cast plus the safe guide index on demand.
             script, = re.findall(r'src="(/assets/profiles/profiles\.[0-9a-f]{12}\.js)"', text)
             app = (SITE / script.lstrip("/")).read_text()
-            lookup, = re.findall(r"node.src = '(/assets/profiles/lookup\.[0-9a-f]{12}\.js)'", app)
-            bundle = (SITE / lookup.lstrip("/")).read_bytes()
-            if source not in bundle or b"DWSearchCore.search(term,docs,lang)" not in bundle:
-                raise AssertionError(f"{path}: profile search differs from Search v2")
+            for marker in ("async guide()", "../search.json", "FOLIO.guide", "DATA", "NAMES", "HEAD"):
+                if marker not in app:
+                    raise AssertionError(f"{path}: missing reader integration {marker}")
+            if any(x in text + app for x in ('id="privacy"', 'dw.profiles.spoilers', 'data-lock=', 'id="notice"')):
+                raise AssertionError(f"{path}: obsolete spoiler controls")
             continue
         if SEARCH_ADAPTER_MARKER not in text:
             raise AssertionError(f"Search v2 adapter missing from guide page: {path}")
@@ -475,7 +476,7 @@ def verify_discussion_cutover(pages: dict[Path, Page]) -> None:
         if logical.removeprefix("en/") == "guide/profiles.html":
             if any(v in text for v in ("dw-discussion-", "__dwDiscussion", "dw-feedback-slot", "noindex")):
                 raise AssertionError(f"{path}: unexpected discussion configuration or noindex")
-            for marker in ('id="privacy"', 'id="cast-search"', 'id="language"', 'id="notice"', '/assets/profiles/profiles.'):
+            for marker in ('id="actions"', 'id="people"', 'id="app"', 'id="drawer"', '/assets/profiles/portraits.', '/assets/profiles/profiles.'):
                 if marker not in text:
                     raise AssertionError(f"{path}: missing cast control or script {marker}")
             continue

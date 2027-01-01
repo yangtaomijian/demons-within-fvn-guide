@@ -157,7 +157,7 @@
     const term = normalize(query);
     const profiles = 'guide/profiles.html';
     const destination = /^(人物志|人物资料|character profiles|profiles|cast)$/.test(term) ? profiles :
-      /^(人物对读|side by side|compare|compare characters|character comparisons)$/.test(term) ? profiles + '#compare-0' : '';
+      /^(人物对读|side by side|compare|compare characters|character comparisons)$/.test(term) ? profiles : '';
     if (destination) {
       const match = preparedRecords.find(item => item.record.href === destination);
       if (match) return [match.record];
@@ -173,6 +173,9 @@
       const { section, title, text } = item.fields;
       const phrase = parsed.phrase;
       if (item.record.href.startsWith('guide/profiles.html#') && phrase && phrase === section) score += 300;
+      // Prefer a codex entry's headword to incidental matches in biographies.
+      if (item.record.href.startsWith('collectibles/memorium.html#') &&
+          phrase && (section === phrase || section.startsWith(phrase + ' '))) score += 150;
       if (phrase && (containsPhrase(section, phrase) || containsPhrase(title, phrase))) score += 45;
       else if (phrase && containsPhrase(text, phrase)) score += 8;
       // Preserve the established broad Gluttony/Gluttony CG entry while richer

@@ -52,6 +52,7 @@ for (const test of cases) {
   if (!expectations.length) problems.push('case has no expectation');
   if (test.expectNoResults && found.length) problems.push('expected no results');
   if (test.mustIncludeHref && !hrefs.includes(test.mustIncludeHref)) problems.push(`must include href ${test.mustIncludeHref}`);
+  if (test.onlyPage && pages.some(page => page !== test.onlyPage)) problems.push(`unexpected result outside ${test.onlyPage}`);
   if (test.mustIncludePage && !pages.includes(test.mustIncludePage)) problems.push(`must include page ${test.mustIncludePage}`);
   if (test.topHref && hrefs[0] !== test.topHref) problems.push(`top href must be ${test.topHref}`);
   if (test.topPage && pages[0] !== test.topPage) problems.push(`top page must be ${test.topPage}`);

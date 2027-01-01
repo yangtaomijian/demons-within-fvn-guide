@@ -26,14 +26,20 @@ class EnglishCorpusTests(unittest.TestCase):
         cast = [r for r in records if r["href"].split("#")[0] == "guide/profiles.html"]
         self.assertEqual(len(records) - len(cast), 127)
         names = "Resnick Edwin Ludwig Sam Garret Russel Boris Jayden Gunther".split()
-        expected = {"": "Character Profiles", "#compare-0": "Character Comparisons",
-                    **{"#" + name.lower(): name for name in names}}
+        source = json.loads((root / "scripts/profiles/en.json").read_text())
+        expected = {"": "Character Profiles"}
+        for name in names:
+            key = name.lower()
+            expected["#" + key] = source["head"][key][2]
+            for entry in source["data"][key]:
+                peer = "/" + entry["other"] if entry.get("other") else ""
+                expected[f"#{key}/r{entry['id']}{peer}"] = entry["body"]
         self.assertEqual(len(cast), len(expected))
         for row in cast:
             suffix = row["href"].removeprefix("guide/profiles.html")
-            self.assertEqual(row["text"], expected[suffix])
-            self.assertEqual(row["section"], expected[suffix] if suffix else "")
+            self.assertIn(expected.pop(suffix), row["text"])
             self.assertEqual(row["title"], "Character Profiles")
+        self.assertFalse(expected)
         quick_start = [r for r in records if r["href"] == "index.html#quick-start"]
         self.assertEqual(len(quick_start), 1)
         self.assertIn("optional Essence Wheel", quick_start[0]["text"])

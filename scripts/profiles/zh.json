@@ -1,1404 +1,3066 @@
 {
-  "profiles": {
-    "resnick": {
-      "name": "Resnick",
-      "summary": "Resnick 在村里的农场长大，如今是破晓骑士团 57-H 小队的长枪手。",
-      "species": "灰狼",
-      "role": "长枪手",
-      "unit": "57-H 小队",
-      "family": "Russel 的弟弟",
-      "accent": "#9acbdd",
-      "light": "#226583",
-      "intro": [
-        "Resnick 在村里的农场长大，小时候临睡前常和哥哥 Russel 一起听母亲念破晓骑士团的冒险故事。Russel 离家参军后，Resnick 总盼着收到他的来信，读一读哥哥在骑士团又立了什么功。",
-        "Resnick 后来也加入了骑士团，在受训时结识了好友 Edwin。两人申请分到同一支小队，如今同在 57-H 小队服役，住一间宿舍，休假时也常结伴出门。Resnick 希望练好身手，像哥哥一样在团里晋升。"
-      ],
-      "src": "辞书 · Resnick、Russel、Edwin｜Bear Day · 图书馆",
-      "notes": [
-        [
-          "家里的铁匠铺",
-          "Resnick 的父亲是铁匠，偶尔也下地干活。Resnick 小时候除了照看庄稼，还常去铁匠铺帮忙。父亲很少让兄弟俩碰他打的兵器，所以两人玩打仗时用的都是木剑。",
-          "Arrival · 兄弟叙旧｜Day of Reprieve · 河边与营火｜辞书 · 破晓骑士团"
-        ],
-        [
-          "麦秆",
-          "Resnick 和父亲一样爱吃培根，也爱嚼麦秆。他常从集市上的农夫那里拿一大把麦秆回来，在床边的抽屉里留几根备用。有时他嚼着嚼着，自己都忘了嘴里还叼着一根。",
-          "辞书 · Resnick｜Recovery · 床边｜Arrival · 兄弟叙旧｜生日宴 · 与 Jayden 闲聊",
-          "Resnick 起初也嫌麦秆的味道怪，为了学父亲的样子才一直嚼，过了几个星期就喜欢上了。",
-          "Day of Reprieve · 营地游戏轮到 Resnick 时不干预"
-        ],
-        [
-          "枪术与步法",
-          "Resnick 在两年的训练中认识了 Edwin 和 Ludwig，直到小队成立才认识 Sam。起初他不太习惯 Sam 的严厉，私下跟他学爪垫步法时发现他教人很有耐心。几次单独指点下来，Resnick 的步法越练越熟，用起长枪也灵活了许多。",
-          "辞书 · 遇见 Sam"
-        ],
-        [
-          "和父亲去钓鱼",
-          "Resnick 小时候嫌钓鱼无聊，长大后却很喜欢躺在河边嚼着麦秆听水声。父亲每次都把凳子摆在同一个地方，久了连石头上都留下了印子。父子俩有几回在岸边睡着了，空手回家就跟母亲说那天鱼不咬钩。",
-          "辞书 · 与父亲一起钓鱼"
-        ],
-        [
-          "《荣耀与声望》",
-          "Resnick 最喜欢的冒险小说讲的是一头白狼从小偷成长为破晓骑士团军官的故事。每次读到团长亲自授予白狼精英称号，他都会掉眼泪。小时候他常躺在床上看这本书，读到兴奋处，尾巴就不停地拍打床铺，吵得 Russel 只好把书收走才能睡觉。如今每当 Resnick 怀疑自己能不能当好一名士兵，还是会把书找出来重读。",
-          "Bear Day · 图书馆｜辞书 · Resnick 喜欢的书｜中文旁白作《荣耀与声望》，辞书作《声望与荣誉》，英文书名为 Through Prestige and Honor"
-        ]
-      ],
-      "extra": [
-        [
-          "农场的午后",
-          "Day of Reprieve · 营火",
-          "小时候 Resnick 总觉得在农场过一辈子太无聊，如今偶尔也会想念那段日子。那时他在田里和铁匠铺帮忙，得了空就溜到玉米地后面的小山坡上，躺在草地上睡个午觉。"
-        ],
-        [
-          "和哥哥道别",
-          "Allegiances、Fated Encounter · 后续剧情",
-          "得知 Russel 奉命打听自己的近况，Resnick 开始怀疑哥哥先前和自己聊天时也在套话。临别时他几次想问个明白，最后只紧紧抱了抱哥哥。"
-        ]
-      ],
-      "relations": {
-        "edwin": [
-          "挚友、室友",
-          "Edwin 常因说话太直挨队长的训，Resnick 很喜欢他这份直率，跟他相处也觉得自在。Edwin 常说想得太多容易把脑子搅糊涂，这话 Resnick 听得多了，有时好友刚起个头，他就能接上下半句。",
-          "辞书 · Edwin｜Bear Day · 和 Ludwig 聊起 Edwin｜Tiger Day · 酒馆谈心",
-          "Edwin 碰上不顺心的小事往往当场就嚷开了，有心事时话就少了，Resnick 只能从他的笑容里看出他没有平时那么开心。",
-          "The Shard of Gluttony · 生日宴后"
-        ],
-        "ludwig": [
-          "队友、书友",
-          "Resnick 受训时就认识了 Ludwig，对他的医术很有信心。他跟 Ludwig 开玩笑说，队长对手下要求那么严，要是觉得队医学得还不够，早就给他加功课了。",
-          "辞书 · 遇见 Sam、Ludwig｜Bear Day · 谈论医术",
-          "Ludwig 常在 Resnick 有心事时开导他，也会跟他说起自己的顾虑。听 Ludwig 说担心自己看错了伤口愈合的程度，Resnick 告诉他，自己虽然也解释不了伤势的变化，但一直信得过他的判断，愿意把性命交到他手里。",
-          "Bear Day · 伤势"
-        ],
-        "russel": [
-          "哥哥",
-          "Resnick 很想跟哥哥切磋，见识一下进阶训练教了些什么，也让 Russel 看看自己的枪法进步了多少。兄弟俩小时候有一套连尾巴都得配合的握手暗号，Resnick 至今记得清清楚楚，不知道哥哥还记不记得。",
-          "辞书 · Russel｜Arrival · 训练",
-          "Resnick 怀念在家时不用处处顾着军纪的自在。兄弟俩围着营火聊起农场的日子，他才知道 Russel 小时候也爱溜到玉米地后面，在同一片草坡上打盹。",
-          "Day of Reprieve · 营火"
-        ],
-        "boris": [
-          "Edwin 的酒友",
-          "Resnick 跟 Boris 打过几次交道，印象都不太好，看在 Edwin 的面子上才多让着他些。他也承认那几次见面，Boris 大多喝醉了。",
-          "辞书 · Boris",
-          "Resnick 原以为 Boris 会给他包扎或用些草药，没想到 Boris 会给他按摩肩背，一双粗糙的手拿捏力道还很准。他再活动胳膊时，肩膀已经不疼了。",
-          "Tiger Day · Boris 分支"
-        ],
-        "jayden": [
-          "酒馆里的熟人",
-          "Resnick 一直想摸摸 Jayden 的鬃毛，试试手感是不是也那么蓬松，顺便看看鬃毛沿着背脊长到了哪里。",
-          "辞书 · Jayden",
-          "Resnick 想把自己的尾巴也打理得像 Jayden 的鬃毛一样蓬松。听 Jayden 说洗完毛要晒干，他想起小时候在农场下河游泳，尾巴晒干后的确蓬松些。等 Jayden 讲到羊毛脂、麦淀粉和黏土，Resnick 觉得还是找支笔把步骤记下来比较好。",
-          "生日宴 · 休假选 Ludwig，或选 Edwin 但 Jayden 未加入"
-        ],
-        "garret": [
-          "队长",
-          "在 Resnick 看来，Garret 罚起人来虽重，处事却很公道。他尤其佩服队长的嗅觉，巡逻时也会用 Garret 教的办法，静下心来分辨四周的气味。",
-          "辞书 · 队长最严厉的惩罚｜生日宴 · 夜巡",
-          "见 Garret 忙完队里的事还得处理一大堆文书，Resnick 问他平时哪有时间休息。Garret 讲起带兵的乐趣，聊得入了神，Resnick 提醒他还没说自己什么时候休假。",
-          "Bath · 谈起休息日",
-          "队长的休息日"
-        ],
-        "sam": [
-          "队友、步法老师",
-          "刚认识时，Sam 打量人的眼神总让 Resnick 不自在。如今两人靠在酒馆外的墙上，各想各的心事，半天不说一句话，Resnick 也觉得很舒服。",
-          "辞书 · 遇见 Sam｜生日宴 · 酒馆门外",
-          "Resnick 心情不好时，Sam 陪他坐在屋顶上看星星，给了他些时间平复心情，Resnick 很感激他这份体贴。后来 Sam 约他对练，他本想推辞。交上手以后，光是判断下一剑会从哪里来就得全神贯注，他也就暂时忘了烦心事。两人单独相处时，Sam 比他想象中健谈得多，Resnick 想以后多找机会和他聊聊。",
-          "Allegiances · 屋顶与庭院",
-          "屋顶上的星光"
-        ],
-        "gunther": [
-          "佣兵首领",
-          "Gunther 自称佣兵，Resnick 觉得这只是强盗给自己找的体面称呼。从这头公牛握棒的架势来看，Resnick 猜他受过些训练。",
-          "辞书 · Gunther｜What Really Lies Within · 站姿",
-          "和 Gunther 联手对付持斧的黑狼时，Resnick 用长枪专攻下盘，Gunther 则从上方挥棒。平时和队友练熟的招式用不上，Resnick 得看准 Gunther 往哪儿打，随时补位。两人都替对方解过围，事后还为谁救了谁争了起来。",
-          "Unlikely Alliances · 巷战",
-          "长枪与木棒"
-        ]
+  "data": {
+    "resnick": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "家里的铁匠铺",
+        "body": "Resnick 的父亲是铁匠，偶尔也下地干活。Resnick 小时候除了照看庄稼，还常去铁匠铺帮忙。父亲很少让兄弟俩碰他打的兵器，所以两人玩打仗时用的都是木剑。",
+        "src": "Arrival · 兄弟叙旧｜Day of Reprieve · 河边与营火｜辞书 · 破晓骑士团",
+        "opt": ""
       },
-      "extraRelations": {
-        "resnick-ludwig": [
-          [
-            "向 Ludwig 开口的顾虑",
-            "Allegiances · 休假选 Ludwig",
-            "月光下的 Ludwig 让 Resnick 想起了那头熊形的恶魔。他几次想向 Ludwig 问个究竟，却担心自己一说出这段遭遇，朋友就得按军纪上报。"
-          ]
-        ],
-        "resnick-edwin": [
-          [
-            "兄弟间的误会",
-            "Bath · 休假选 Edwin，Boris 与 Jayden 均未加入",
-            "听哥哥提起疲兵酒馆，Resnick 一度怀疑 Edwin 喝醉后说漏了嘴，转念又觉得好友不会把两人的私事告诉别人。"
-          ]
-        ],
-        "resnick-boris": [
-          [
-            "Boris 想再比一次",
-            "Allegiances、生日宴 · Boris 加入后",
-            "Boris 把酒馆后房里发生的事当成一场较量，还想约 Resnick 再比一次。头一回 Resnick 说自己正在当值，到了生日宴上就直接回绝了他。"
-          ]
-        ]
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "农场的午后",
+        "body": "小时候 Resnick 总觉得在农场过一辈子太无聊，如今偶尔也会想念那段日子。那时他在田里和铁匠铺帮忙，得了空就溜到玉米地后面的小山坡上，躺在草地上睡个午觉。",
+        "src": "Day of Reprieve · 营火",
+        "opt": ""
+      },
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "参军的心愿",
+        "body": "小时候临睡前，Resnick 常和 Russel 一起听母亲念破晓骑士团的冒险故事。Russel 离家参军后，Resnick 总盼着收到哥哥的来信。等到自己也当了兵，他又盼着练好身手，像哥哥一样在团里晋升。",
+        "src": "辞书 · Resnick、Russel｜Bear Day · 图书馆",
+        "opt": ""
+      },
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "加入 57-H 小队",
+        "body": "Resnick 在两年的训练中认识了 Edwin 和 Ludwig，直到小队成立才认识 Sam。他原以为自己会讨厌在大城市生活，到了 Heirdall 却很快喜欢上了这里。宿舍的窗户正对着庭院，他还在第三个练习用的木桩底下刻了自己的名字，至今没人发现。",
+        "src": "辞书 · 遇见 Sam、Heirdall、Resnick 的卧室与庭院",
+        "opt": ""
+      },
+      {
+        "id": 4,
+        "sec": "生平",
+        "title": "前线的突袭",
+        "body": "Resnick 第一次上战场便在与红眼怪交战时失去知觉，队友掩护他撤出前线。他昏迷了两个星期，Ludwig 一直在旁照料，却没查出昏迷的原因。这场意外险些让 57-H 整队失去参加破晓竞技赛的资格。",
+        "src": "Recovery · 苏醒｜Bear Day · Ludwig 的检查｜Bath · 指挥官问话",
+        "opt": ""
+      },
+      {
+        "id": 5,
+        "sec": "生平",
+        "title": "仓库遇袭",
+        "body": "Resnick 在 Heirdall 的旧仓库里遭到 Gunther 一伙伏击，落败以后发生的事就说不大清了。他仍能仔细描述佣兵们的相貌，Garret 后来向指挥官汇报追查进展时，特意提到这份口供帮了忙。",
+        "src": "辞书 · Gunther、旧仓库｜Conflicting Feelings · 医务室的口供｜Bath · 通缉令",
+        "opt": ""
+      },
+      {
+        "id": 6,
+        "sec": "生平",
+        "title": "仓库遇袭",
+        "body": "Resnick 记得自己和佣兵交手时挨了不少刀，也记得当时有多痛。休假时若去酒馆问起此事，Jayden 说替他急救时见他身上有些擦伤，毛上也沾着干涸的血迹，却没发现什么重伤。若去图书馆，Ludwig 则说当时那些伤口和瘀青看上去像是已经好了一半。",
+        "src": "Tiger Day · 酒馆窗边｜Bear Day · 图书馆的谈话",
+        "opt": "休假选 Edwin 后与 Jayden 交谈，或休假选 Ludwig"
+      },
+      {
+        "id": 7,
+        "sec": "生平",
+        "title": "床垫下的书",
+        "body": "Resnick 从图书馆误带回一本粉色封面的书，原想找个能独自去图书馆的日子，把它夹在其他书里悄悄还掉。Russel 从床垫下翻出这本书，刚看了几页，Resnick 就伸手去抢，没够着书，整个人扑在了床上。",
+        "src": "Bear Day · 图书馆｜Bath · 宿舍翻书",
+        "opt": "休假选 Ludwig，找书时选择色欲"
+      },
+      {
+        "id": 8,
+        "sec": "生平",
+        "title": "床垫下的书",
+        "body": "Resnick 想把介绍红眼怪的书夹在其他书里还回去。见哥哥从床垫下翻出这本书，他忍着没去抢，怕显得太在意。哥哥猜他还惦记着上次的突袭，他就顺着这话瞒下了借书的缘由。",
+        "src": "Bear Day · 图书馆｜Bath · 宿舍翻书",
+        "opt": "休假选 Ludwig，找书时不干预"
+      },
+      {
+        "id": 9,
+        "sec": "生平",
+        "title": "和哥哥休假",
+        "body": "难得能和哥哥一起休假，Resnick 想把上次没能同行的朋友也约出来。先前和 Ludwig 去了图书馆，他就提议找最会挑麦酒的 Edwin 喝一杯。先前和 Edwin 去了酒馆，他就想请 Ludwig 带哥哥看看图书馆丰富的藏书。兄弟俩最后选了小队从前去过的河边营地。",
+        "src": "Bath · 商量休假去处｜Day of Reprieve · 河边营地",
+        "opt": "两条休假分支"
+      },
+      {
+        "id": 10,
+        "sec": "生平",
+        "title": "和哥哥道别",
+        "body": "得知 Russel 奉命打听自己的近况，Resnick 开始怀疑哥哥先前和自己聊天时也在套话。临别时他几次想问个明白，最后只紧紧抱了抱哥哥。",
+        "src": "Allegiances · 无意听见汇报｜Fated Encounter · 兄弟道别",
+        "opt": ""
+      },
+      {
+        "id": 11,
+        "sec": "生平",
+        "title": "与 Edwin 的约定",
+        "body": "在疲兵酒馆，Resnick 没先问过 Edwin 就邀访客加入了两人的私下聚会。事后 Edwin 告诉他自己一直以为两人都想保守秘密，Resnick 向他道歉，答应下次先问他的意思。",
+        "src": "Tiger Day · 酒馆后房，访客离开后",
+        "opt": "休假选 Edwin，Boris 或 Jayden 加入"
+      },
+      {
+        "id": 12,
+        "sec": "生平",
+        "title": "与 Edwin 的约定",
+        "body": "后来 Edwin 提议两人单独吃顿晚饭，Resnick 选了生日宴后的时间。Edwin 连房间都订好了，两人却因生日宴上的变故没能赴约。次日 Edwin 懊恼地向他道歉，Resnick 便安慰他说往后还有机会。",
+        "src": "Allegiances · 营地夜谈｜The Shard of Gluttony · 生日宴翌日",
+        "opt": "休假选 Edwin"
+      },
+      {
+        "id": 13,
+        "sec": "性格与习惯",
+        "title": "和父亲去钓鱼",
+        "body": "Resnick 小时候嫌钓鱼无聊，长大后却很喜欢躺在河边嚼着麦秆听水声。父亲每次都把凳子摆在同一个地方，久了连石头上都留下了印子。父子俩有几回在岸边睡着了，空手回家就跟母亲说那天鱼不咬钩。",
+        "src": "辞书 · 与父亲一起钓鱼",
+        "opt": ""
+      },
+      {
+        "id": 14,
+        "sec": "性格与习惯",
+        "title": "麦秆",
+        "body": "Resnick 和父亲一样爱吃培根，也爱嚼麦秆。他常从集市上的农夫那里拿一大把麦秆回来，在床边的抽屉里留几根备用，出门也会用手帕包上几根，也常分给朋友。有时他嚼着嚼着，自己都忘了嘴里还叼着一根。",
+        "src": "辞书 · Resnick｜Recovery · 床边｜Arrival · 兄弟叙旧｜生日宴 · 与 Lance、Jayden 闲聊",
+        "opt": ""
+      },
+      {
+        "id": 15,
+        "sec": "性格与习惯",
+        "title": "麦秆",
+        "body": "Resnick 觉得谁肯多嚼几根，谁就会跟他一样喜欢麦秆。见 Sam 嫌味道怪，他才想起自己起初也不喜欢，为了学父亲的样子才一直嚼，过了几个星期就喜欢上了。",
+        "src": "Day of Reprieve · 营地游戏",
+        "opt": "轮到 Resnick 时不干预"
+      },
+      {
+        "id": 16,
+        "sec": "性格与习惯",
+        "title": "《荣耀与声望》",
+        "body": "Resnick 最喜欢的冒险小说讲的是一头白狼从小偷成长为破晓骑士团军官的故事。每次读到团长亲自授予白狼精英称号，他都会掉眼泪。小时候他常躺在床上看这本书，读到兴奋处，尾巴就不停地拍打床铺，吵得 Russel 只好把书收走才能睡觉。如今每当 Resnick 怀疑自己能不能当好一名士兵，还是会把书找出来重读。",
+        "src": "Bear Day · 图书馆｜辞书 · Resnick 喜欢的书｜中文旁白作《荣耀与声望》，辞书作《声望与荣誉》，英文书名为 Through Prestige and Honor",
+        "opt": ""
+      },
+      {
+        "id": 17,
+        "sec": "性格与习惯",
+        "title": "猜故事的下文",
+        "body": "Resnick 小时候最爱读普通人加入骑士团、立下功勋的故事，如今更爱看士兵、指挥官和战士的冒险。他一向觉得自己很会猜故事的下文，和 Ludwig 读完一本冒险小说开头那一小段，两人就讨论起来。听 Ludwig 一一讲出自己的猜想和理由，Resnick 很想读读他自己写的小说。",
+        "src": "Bear Day · 图书馆桌边",
+        "opt": "休假选 Ludwig，回到阅读"
+      },
+      {
+        "id": 18,
+        "sec": "性格与习惯",
+        "title": "恶作剧",
+        "body": "小队刚成立不久，Resnick 从书上学了个捉弄人的法子，请 Ludwig 怂恿 Edwin 把浓薄荷油涂在私处。Edwin 辣得冲进浴室洗冷水澡，惊动了整支小队。事后 Resnick 和 Edwin 都被罚打扫两个星期，Ludwig 也跟着挨了训，Resnick 一连几天买点心给他赔罪。",
+        "src": "辞书 · 捉弄 Edwin｜Bear Day · 图书馆桌边",
+        "opt": "两周的罚期见休假选 Ludwig、回到阅读的分支"
+      },
+      {
+        "id": 19,
+        "sec": "性格与习惯",
+        "title": "破晓竞技赛",
+        "body": "Resnick 小时候只跟家人去看过一次破晓竞技赛，至今还记得坐在看台上有多兴奋。听说 Edwin 从小几乎年年都能去看，他羡慕得尾巴直拍椅背。",
+        "src": "Tiger Day · 酒馆｜Day of Reprieve · 河边",
+        "opt": "休假选 Edwin"
+      },
+      {
+        "id": 20,
+        "sec": "性格与习惯",
+        "title": "破晓竞技赛",
+        "body": "上一届比赛里，Resnick 所在的小队成绩不太理想。他仍然很有信心，盼着今年能在团长和各级军官面前一展身手。",
+        "src": "辞书 · 破晓竞技赛",
+        "opt": "仅 Public 14.6 的辞书收录此条"
+      },
+      {
+        "id": 21,
+        "sec": "能力与特长",
+        "title": "枪术与步法",
+        "body": "Resnick 起初不太习惯 Sam 的严厉，私下跟他学爪垫步法时却发现他教人很有耐心。几次单独指点下来，Resnick 的步法越练越熟，用起长枪也灵活了许多。",
+        "src": "辞书 · 遇见 Sam",
+        "opt": ""
+      },
+      {
+        "id": 22,
+        "sec": "能力与特长",
+        "title": "激将法",
+        "body": "Resnick 向 Sam 请教过怎样对付力气比自己大的对手。后来在街巷中遇到黑狼，他一边用长枪跟对方保持距离，一边使出 Sam 教的激将法，笑黑狼只会使蛮力，还嫌他身上有股沼泽的臭味，惹得黑狼一心只想对付他。",
+        "src": "Allegiances · 长枪对练｜Unlikely Alliances · 街巷交手",
+        "opt": ""
+      },
+      {
+        "id": 23,
+        "sec": "能力与特长",
+        "title": "辨别气味",
+        "body": "Resnick 跟 Garret 学过怎样集中精神分辨四周的气味。生日宴那晚，他循着街道绕酒馆走了一圈，连沿路的小巷也一一闻过，仍没嗅到自己要找的气味。",
+        "src": "生日宴 · 酒馆门外",
+        "opt": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Edwin 挚友、室友",
+        "body": "Edwin 常因说话太直挨队长的训，Resnick 很喜欢他这份直率，跟他相处也觉得自在。Edwin 常说想得太多容易把脑子搅糊涂，这话 Resnick 听得多了，有时好友刚起个头，他就能接上下半句。",
+        "src": "辞书 · Edwin｜Bear Day · 和 Ludwig 聊起 Edwin｜Tiger Day · 酒馆谈心",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Edwin 相处多年的默契",
+        "body": "Edwin 碰上不顺心的小事往往当场就嚷开了，有心事时话就少了，Resnick 只能从他的笑容里看出他没有平时那么开心。",
+        "src": "The Shard of Gluttony · 生日宴后",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Edwin 兄弟间的误会",
+        "body": "听哥哥提起疲兵酒馆，Resnick 一度怀疑 Edwin 喝醉后说漏了嘴，转念又觉得好友不会把两人的私事告诉别人。",
+        "src": "Bath · 休假选 Edwin，Boris 与 Jayden 均未加入",
+        "opt": "休假选 Edwin，Boris 与 Jayden 均未加入",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Ludwig 队友、书友",
+        "body": "Resnick 受训时就认识了 Ludwig，对他的医术很有信心。他跟 Ludwig 开玩笑说，队长对手下要求那么严，要是觉得队医学得还不够，早就给他加功课了。",
+        "src": "辞书 · 遇见 Sam、Ludwig｜Bear Day · 谈论医术",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Ludwig 队医的判断",
+        "body": "Ludwig 常在 Resnick 有心事时开导他，也会跟他说起自己的顾虑。听 Ludwig 说担心自己看错了伤口愈合的程度，Resnick 告诉他，自己虽然也解释不了伤势的变化，但一直信得过他的判断，愿意把性命交到他手里。",
+        "src": "Bear Day · 伤势",
+        "opt": "休假选 Ludwig",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "Ludwig 向 Ludwig 开口的顾虑",
+        "body": "月光下的 Ludwig 让 Resnick 想起了那头熊形的恶魔。他几次想向 Ludwig 问个究竟，却担心自己一说出这段遭遇，朋友就得按军纪上报。",
+        "src": "Allegiances · 休假选 Ludwig",
+        "opt": "休假选 Ludwig",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "Russel 哥哥",
+        "body": "Resnick 很想跟哥哥切磋，见识一下进阶训练教了些什么，也让 Russel 看看自己的枪法进步了多少。兄弟俩小时候有一套连尾巴都得配合的握手暗号，Resnick 至今记得清清楚楚，不知道哥哥还记不记得。",
+        "src": "辞书 · Russel｜Arrival · 训练",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 31,
+        "sec": "人际关系",
+        "title": "Russel 农场的草坡",
+        "body": "Resnick 怀念在家时不用处处顾着军纪的自在。兄弟俩围着营火聊起农场的日子，他才知道 Russel 小时候也爱溜到玉米地后面，在同一片草坡上打盹。",
+        "src": "Day of Reprieve · 营火",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 32,
+        "sec": "人际关系",
+        "title": "Boris Edwin 的酒友",
+        "body": "Resnick 跟 Boris 打过几次交道，印象都不太好，看在 Edwin 的面子上才多让着他些。他也承认那几次见面，Boris 大多喝醉了。",
+        "src": "辞书 · Boris",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 33,
+        "sec": "人际关系",
+        "title": "Boris 肩伤",
+        "body": "Resnick 原以为 Boris 会替他包扎或敷些草药，Boris 却用那双粗糙的手替他按摩肩背，力道拿捏得很准，按完再活动胳膊时肩膀已经不疼了。",
+        "src": "Tiger Day · Boris 分支",
+        "opt": "休假选 Edwin，Boris 治肩",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 34,
+        "sec": "人际关系",
+        "title": "Boris Boris 想再比一次",
+        "body": "Boris 把酒馆后房里发生的事当成一场较量，还想约 Resnick 再比一次。头一回 Resnick 说自己正在当值，到了生日宴上就直接回绝了他。",
+        "src": "Allegiances、生日宴 · Boris 加入后",
+        "opt": "休假选 Edwin，Boris 加入后",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 35,
+        "sec": "人际关系",
+        "title": "Jayden 酒馆里的熟人",
+        "body": "Resnick 一直想摸摸 Jayden 的鬃毛，试试手感是不是也那么蓬松，顺便看看鬃毛沿着背脊长到了哪里。",
+        "src": "辞书 · Jayden",
+        "opt": "",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 36,
+        "sec": "人际关系",
+        "title": "Jayden 毛发护理",
+        "body": "Resnick 想把自己的尾巴也打理得像 Jayden 的鬃毛一样蓬松。听 Jayden 说洗完毛要晒干，他想起小时候在农场下河游泳，尾巴晒干后的确蓬松些。等 Jayden 讲到羊毛脂、麦淀粉和黏土，Resnick 觉得还是找支笔把步骤记下来比较好。",
+        "src": "生日宴 · 休假选 Ludwig，或选 Edwin 但 Jayden 未加入",
+        "opt": "休假选 Ludwig，或选 Edwin 但 Jayden 未加入",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 37,
+        "sec": "人际关系",
+        "title": "Garret 队长",
+        "body": "在 Resnick 看来，Garret 罚起人来虽重，处事却很公道。他尤其佩服队长的嗅觉，巡逻时也会用 Garret 教的办法，静下心来分辨四周的气味。",
+        "src": "辞书 · 队长最严厉的惩罚｜生日宴 · 夜巡",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 38,
+        "sec": "人际关系",
+        "title": "Garret 队长的休息日",
+        "body": "见 Garret 忙完队里的事还得处理一大堆文书，Resnick 问他平时哪有时间休息。Garret 讲起带兵的乐趣，聊得入了神，Resnick 提醒他还没说自己什么时候休假。",
+        "src": "Bath · 谈起休息日",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 39,
+        "sec": "人际关系",
+        "title": "Sam 队友、步法老师",
+        "body": "刚认识时，Sam 打量人的眼神总让 Resnick 不自在。如今两人靠在酒馆外的墙上，各想各的心事，半天不说一句话，Resnick 也觉得很舒服。",
+        "src": "辞书 · 遇见 Sam｜生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 40,
+        "sec": "人际关系",
+        "title": "Sam 屋顶上的星光",
+        "body": "Resnick 心情不好时，Sam 陪他坐在屋顶上看星星，给了他些时间平复心情，Resnick 很感激他这份体贴。后来 Sam 约他对练，他本想推辞。交上手以后，光是判断下一剑会从哪里来就得全神贯注，他也就暂时忘了烦心事。两人单独相处时，Sam 比他想象中健谈得多，Resnick 想以后多找机会和他聊聊。",
+        "src": "Allegiances · 屋顶与庭院",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 41,
+        "sec": "人际关系",
+        "title": "Gunther 佣兵首领",
+        "body": "Gunther 自称佣兵，Resnick 觉得这只是强盗给自己找的体面称呼。从这头公牛握棒的架势来看，Resnick 猜他受过些训练。",
+        "src": "辞书 · Gunther｜What Really Lies Within · 站姿",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 42,
+        "sec": "人际关系",
+        "title": "Gunther 长枪与木棒",
+        "body": "和 Gunther 联手对付持斧的黑狼时，Resnick 用长枪专攻下盘，Gunther 则从上方挥棒。平时和队友练熟的招式用不上，Resnick 得看准 Gunther 往哪儿打，随时补位。两人都替对方解过围，事后还为谁救了谁争了起来。",
+        "src": "Unlikely Alliances · 巷战",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 43,
+        "sec": "人际关系",
+        "title": "父亲",
+        "body": "Resnick 小时候常在铁匠铺帮父亲干活。哥哥离家后，父子俩仍常去河边钓鱼，有时两人一起睡着了，回家便说是鱼不肯上钩。",
+        "src": "Arrival · 铁匠铺｜辞书 · 与父亲一起钓鱼",
+        "opt": "",
+        "other": "resnick-f0",
+        "reverse": ""
+      },
+      {
+        "id": 44,
+        "sec": "人际关系",
+        "title": "母亲",
+        "body": "母亲从前常在睡前给兄弟俩读破晓骑士团的故事。Resnick 入伍后很少寄家书，母亲只好写信向远在首都的 Russel 打听他的近况。",
+        "src": "Bear Day · 图书馆｜Arrival · 家书",
+        "opt": "",
+        "other": "resnick-f1",
+        "reverse": ""
+      },
+      {
+        "id": 45,
+        "sec": "人际关系",
+        "title": "Brigham 指挥官",
+        "body": "Resnick 从前只听人提过 Brigham 的名字，直到这位指挥官带着 Russel 来到哨所才见到本人。他知道哥哥是 Brigham 的随从，却不清楚两人私下的交情。",
+        "src": "辞书 · Brigham｜Arrival · 哨所来客",
+        "opt": "",
+        "other": "resnick-f2",
+        "reverse": ""
+      },
+      {
+        "id": 46,
+        "sec": "人际关系",
+        "title": "Jen 图书馆的熟人",
+        "body": "Resnick 常去公共图书馆，和 Jen 算不上熟识，知道她跟自己一样喜欢读英雄传奇和冒险小说。",
+        "src": "辞书 · Jen",
+        "opt": "",
+        "other": "resnick-f3",
+        "reverse": ""
       }
-    },
-    "edwin": {
-      "name": "Edwin",
-      "summary": "剑士 Edwin 和 Resnick 在受训时成了好友，如今两人在 57-H 小队同住一间宿舍。",
-      "species": "虎",
-      "role": "剑士",
-      "unit": "57-H 小队",
-      "family": "商人家庭",
-      "accent": "#efac79",
-      "light": "#98501e",
-      "intro": [
-        "Edwin 是破晓骑士团 57-H 小队的剑士。受训时他就和 Resnick 成了好友，结业时两人都向教官申请分到同一支小队，后来还成了室友。",
-        "Edwin 对自己的力气颇为得意，去露营时背着大剑、行李和一大包酒，累得直喘气还不忘抬起胳膊秀一秀肌肉。他平日爱开玩笑，常因不够认真挨队长的训。Resnick 知道 Edwin 和自己一样，都为能在破晓骑士团服役而自豪。"
-      ],
-      "src": "辞书 · Edwin｜Day of Reprieve · 出发露营",
-      "notes": [
-        [
-          "行商之家",
-          "Edwin 从小跟着父母四处经商，在一地买进货物，再运到别处去卖。他跟谁都能交上朋友，父亲常说这是商人家的孩子天生就有的本事。",
-          "Tiger Day · 酒馆",
-          "Sam 一直想不通，大家领的军饷都不多，Edwin 怎么还有余钱常去酒馆请朋友喝酒。Edwin 说父母每月都托人给他捎一笔金币，光靠他一个人根本花不完。",
-          "Day of Reprieve · 营地游戏轮到 Sam 时不干预"
-        ],
-        [
-          "破晓竞技赛",
-          "Edwin 一家每年都趁破晓竞技赛去做生意，父亲忙着买卖时就放他去看比赛。Edwin 记得自己入团前几乎一届都没错过。他本来就喜欢跟人比试，后来决定加入骑士团，多少也受了大赛的影响。",
-          "Tiger Day · 酒馆"
-        ],
-        [
-          "疲兵酒馆",
-          "Edwin 爱喝啤酒，常跟好友 Boris 比酒量。疲兵酒馆连喝麦酒不吐的纪录至今由 Boris 保持，Edwin 一直没能打破，Resnick 已经听他为这事抱怨了许多回。",
-          "辞书 · Boris｜Tiger Day · 酒馆"
-        ],
-        [
-          "室友眼里的 Edwin",
-          "Edwin 爱吃肉丸，也爱睡懒觉，早上醒来发现不用训练就会倒头接着睡。Resnick 说他偶尔还会打鼾，Edwin 自己从来不肯承认。两人好几次凑在一起琢磨下个休息日是哪天，一次也没猜中。",
-          "辞书 · Edwin、休息日｜Tiger Day · 清晨"
-        ]
-      ],
-      "extra": [
-        [
-          "儿时的打算",
-          "Tiger Day · 酒馆谈心",
-          "Edwin 喜欢跟着父母去各地见世面，只是每回交了新朋友，刚在当地的酒馆混个脸熟，一家人就又该动身了。他小时候想开间酒馆，好在一个地方安顿下来，天天跟熟人喝酒。如今小队在城里驻扎了好一阵子，他也交了不少朋友，其中最要好的就是 Resnick。"
-        ],
-        [
-          "做东",
-          "生日宴 · 聚会",
-          "Edwin 为自己的生日包下了疲兵酒馆，连来喝酒的老主顾也请进来一起庆祝。他自掏腰包拿出十枚金币当拼酒的彩头，比赛还没开始就已经喝了不少。按他的说法，出钱是为了让大伙尽兴，自己再赢回来也没什么意思。"
-        ]
-      ],
-      "relations": {
-        "resnick": [
-          "挚友、室友",
-          "刚分到一队时，Edwin 和 Resnick 比过谁一天能干更多杂活。Resnick 把哨所的房间挨个打扫了一遍，Edwin 做了饭、擦亮了装备，还爬上去刷洗了屋顶，最后谁赢了两人已经记不清了。",
-          "辞书 · 晕倒在浴室、Edwin",
-          "这几周，Edwin 常看见 Resnick 躺在床上出神，神情有些落寞。平时很健谈的 Edwin 问起朋友在烦恼什么、自己能不能帮上忙时，也有些吞吞吐吐。",
-          "Tiger Day 之后 · Allegiances"
-        ],
-        "ludwig": [
-          "队友、对练搭档",
-          "队长常安排 Edwin 和 Ludwig 对练。Edwin 记得有一次 Ludwig 高高举起剑，还没来得及劈下来，自己就已经用剑在他肚皮上轻点了好几下。他最得意的是躲过这一剑、转身扫倒 Ludwig 以后，自己还来得及伸手接住他。",
-          "Conflicting Feelings · 对练｜Tiger Day · Edwin 自述",
-          "Resnick 昏迷的头几天，Edwin 觉得 Ludwig 看起来几乎没合过眼。后来 Resnick 的身体渐渐好转，人一直没醒，Ludwig 也找不出原因。Edwin 知道 Ludwig 心里有多难受，自己也一样。",
-          "Recovery · 室友谈话"
-        ],
-        "russel": [
-          "室友的哥哥",
-          "在 Edwin 看来，Resnick 再长几岁，神情再严肃些，就跟 Russel 一个模样。去露营时，Edwin 听了 Resnick 的建议背上大剑，一路走得气喘吁吁。他刚抱怨完不该听信一头狼的话，就有些尴尬地看了看身旁的 Russel。",
-          "Arrival · 初见｜Day of Reprieve · 出发"
-        ],
-        "boris": [
-          "好友、酒友",
-          "Edwin 和 Boris 见面爱互相捶捶肩膀，约着比比酒量。两人交情很好，只是 Edwin 听不得 Boris 当众拿 Resnick 的遭遇说笑。",
-          "辞书 · Boris｜Tiger Day · 吧台",
-          "Boris 当众拿 Resnick 昏倒的事开玩笑时，Edwin 一拳捶在他肩上，打得他踉跄了一步。过了好一会儿，Boris 还在揉胳膊。",
-          "Tiger Day · 吧台的争执"
-        ],
-        "jayden": [
-          "酒馆里的熟人",
-          "Edwin 平时管 Jayden 叫 Jay，在酒馆见他和 Resnick 同桌聊天，便俯身跟他用力握了握手，还问他要不要留下来一起吃饭。",
-          "Tiger Day · 窗边",
-          "听 Jayden 夸自己有魅力，Edwin 笑着抬起胳膊秀了秀肌肉。事后他告诉 Resnick，自己原以为只有他们两人，要请别人加入，Resnick 至少该先问问他的意思。",
-          "Tiger Day · 仅限 Jayden 实际加入后"
-        ],
-        "garret": [
-          "队长",
-          "Edwin 爬上旗杆换旗时弄断了杆子，队长罚他站在哨所屋顶上举旗两小时。听 Edwin 说这差事容易，队长便把两小时改成了六小时。那晚 Edwin 的布甲被汗浸透，胳膊都抬不起来了。Resnick 觉得这是队长罚得最狠的一次，另外三人各有各的答案。",
-          "辞书 · 队长最严厉的惩罚",
-          "有一回 Edwin 宿醉未醒，抱怨剑砍在盾上的声音震得他头疼，队长随即让他搬来所有盾牌，改练格挡。经 Resnick 一提醒，他才想到队长临时换训练项目，可能就是为了给他一个教训。",
-          "生日宴 · 选 Ludwig 共度休假日后与 Edwin 闲谈",
-          "临时改练的项目"
-        ],
-        "sam": [
-          "队友、对练搭档",
-          "Edwin 头一回见 Sam 就拿他的个头说笑，挨了 Sam 一脚，正中裆部。后来两人一起练格斗，练上几个钟头，歇下来拌几句嘴，还有力气再摔上一场。",
-          "辞书 · 遇见 Sam｜Arrival · 训练过后",
-          "Sam 把 Edwin 扫倒在地，压得他动弹不得，Edwin 便拍地认输。Edwin 佩服 Sam 的身手，对 Sam 说他经不起激这点很不服气。在他看来，谁见了 Sam 那副得意的样子都会生气。",
-          "Conflicting Feelings · 旁观 Edwin 与 Sam 对练",
-          "练武场上的输赢"
-        ],
-        "gunther": [
-          "间接关联 · 钱袋",
-          "Edwin 从小跟着父母做买卖，当了士兵后总嫌骑士团发的军饷少。",
-          "Tiger Day · 商人家庭｜Conflicting Feelings · 军饷",
-          "听说三名佣兵联手围攻 Resnick，Edwin 骂他们胆小，也想不通他们图什么。要是只想抢钱，找个普通路人下手容易得多，士兵身上又没几个钱。",
-          "Conflicting Feelings · 听取汇报",
-          "为什么挑士兵下手"
-        ]
+    ],
+    "edwin": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "行商之家",
+        "body": "Edwin 小时候常跟着父母四处经商，货物在一地买进，再运去别处卖。父亲常说，Edwin 到哪儿都能交上朋友是商人家孩子天生的本事。Edwin 喜欢沿途见到的新鲜事物，只是每回刚在当地的酒馆混个脸熟，一家人就又该动身了。",
+        "src": "Tiger Day · 酒馆谈心",
+        "opt": ""
       },
-      "extraRelations": {
-        "edwin-resnick": [
-          [
-            "生日宴后的约定",
-            "Allegiances、生日宴、The Shard of Gluttony · 休假选 Edwin",
-            "Edwin 想和 Resnick 去酒馆吃顿晚饭，再找个房间单独待一会儿。Resnick 提议等生日宴散了再见面，Edwin 便提前订下了酒馆里最好的房间。后来没能赴约，他特地向 Resnick 道了歉。"
-          ]
-        ]
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "儿时的志愿",
+        "body": "Edwin 一度想开间酒馆，好在一个地方安顿下来，天天跟熟人喝酒。服役后他随小队在 Heirdall 驻扎了好一阵子，身边也有了这样一群朋友。",
+        "src": "Tiger Day · 酒馆谈心",
+        "opt": ""
+      },
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "破晓竞技赛",
+        "body": "破晓竞技赛期间生意好，Edwin 一家每年都去做买卖，父亲忙起来便放他去看比赛。Edwin 入团前几乎一届也没错过，他本来就好胜，后来决定参军，多少也受了大赛的影响。",
+        "src": "Tiger Day · 酒馆谈起入团的缘由",
+        "opt": ""
+      },
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "生日宴",
+        "body": "Edwin 过生日时包下了疲兵酒馆，连来喝酒的老主顾也一并请进来庆祝。他拿出十枚金币作拼酒的彩头，觉得做东的理应带头喝，没等比赛开始就已经喝了不少，也无意再把奖金赢回来。",
+        "src": "生日宴 · 聚会",
+        "opt": ""
+      },
+      {
+        "id": 4,
+        "sec": "生平",
+        "title": "酒馆的赔款",
+        "body": "生日宴后，Garret 罚 Edwin 用休息时间清扫哨所，从屋顶、地板到浴室和厕所都归他打扫，巡逻也照旧。家里可以先替他垫付酒馆的赔款，往后每一枚金币仍得由他亲自挣回来。",
+        "src": "The Shard of Gluttony · 生日宴翌日，队长办公室",
+        "opt": "主线"
+      },
+      {
+        "id": 5,
+        "sec": "外貌与体格",
+        "title": "身材与力气",
+        "body": "Edwin 个头高，肌肉结实，颇为自己的力气自豪。去露营时他背着大剑、行李和一大包酒，累得直喘气还抬起胳膊来给同伴看自己的肌肉。",
+        "src": "辞书 · Edwin｜Day of Reprieve · 出发露营",
+        "opt": ""
+      },
+      {
+        "id": 6,
+        "sec": "性格与习惯",
+        "title": "起居与饮食",
+        "body": "Edwin 爱吃肉丸，也爱睡懒觉，早上醒来发现不用训练就会倒头接着睡。Resnick 说他偶尔还会打鼾，Edwin 自己从来不肯承认。两人好几次凑在一起琢磨下个休息日是哪天，一次也没猜中。",
+        "src": "辞书 · Edwin、休息日｜Tiger Day · 清晨",
+        "opt": ""
+      },
+      {
+        "id": 7,
+        "sec": "性格与习惯",
+        "title": "疲兵酒馆",
+        "body": "Edwin 爱喝啤酒，常跟好友 Boris 比酒量。疲兵酒馆连喝麦酒不吐的纪录至今由 Boris 保持，Edwin 一直没能打破，Resnick 已经听他为这事抱怨了许多回。",
+        "src": "辞书 · Boris｜Tiger Day · 酒馆",
+        "opt": ""
+      },
+      {
+        "id": 8,
+        "sec": "性格与习惯",
+        "title": "请客的花费",
+        "body": "Sam 一直想不通，大家领的军饷相差不多，Edwin 怎么还有余钱常去酒馆请客。原来父母每月都托信使捎来一笔金币，光靠他自己根本花不完。",
+        "src": "Day of Reprieve · 营地游戏轮到 Sam 时不干预",
+        "opt": "露营游戏 · 轮到 Sam 时不干预"
+      },
+      {
+        "id": 9,
+        "sec": "性格与习惯",
+        "title": "玩笑",
+        "body": "Edwin 平日爱开玩笑，常因不够认真挨队长的训。小队成立不久，Resnick 请 Ludwig 捉弄他，Edwin 照着队医的嘱咐抹上薄荷油，疼得直接跑去浴室冲洗。据 Ludwig 回忆，后来 Edwin 也给 Resnick 抹过同样的药膏。",
+        "src": "辞书 · 捉弄 Edwin｜Bear Day · 回到阅读的分支",
+        "opt": ""
+      },
+      {
+        "id": 10,
+        "sec": "性格与习惯",
+        "title": "战友",
+        "body": "Edwin 把一同上阵的战友看作兄弟。见室友有心事，平日惯于说笑的他反而不知道该如何开口，便跟 Resnick 提起 Sam 也一直惦记着他。",
+        "src": "Allegiances · 与 Edwin 谈心",
+        "opt": "休假选 Edwin"
+      },
+      {
+        "id": 11,
+        "sec": "性格与习惯",
+        "title": "战友",
+        "body": "Edwin 想让 Sam 尝尝苦练过后饱餐一顿的滋味，约他下午训练结束后一起吃饭，还说 Sam 要是不来，他就亲自把人扛到厨房去。",
+        "src": "The Shard of Sloth · 医务室",
+        "opt": ""
+      },
+      {
+        "id": 12,
+        "sec": "性格与习惯",
+        "title": "私下的约定",
+        "body": "Edwin 原本只想和 Resnick 在酒馆后房独处。敲门声响起时，如果 Resnick 隔门谢客，Edwin 就让他别怕来人折返，两人都在休假，尽可以不应门。",
+        "src": "Tiger Day · 酒馆后房",
+        "opt": "敲门时不干预"
+      },
+      {
+        "id": 13,
+        "sec": "性格与习惯",
+        "title": "私下的约定",
+        "body": "若 Resnick 擅自开门邀人进来，Edwin 最担心的是两人的私事传出去。来人谢绝时，门刚关上他便抓着 Resnick 的肩膀发了火。若对方留下，他虽也乐在其中，等两人独处时仍告诉 Resnick 自己有多害怕，希望下次能先征得他的同意。",
+        "src": "Tiger Day · 访客离开后的谈话",
+        "opt": "开门邀请 Boris 或 Jayden"
+      },
+      {
+        "id": 14,
+        "sec": "能力与特长",
+        "title": "剑术",
+        "body": "Edwin 善用臂力使大剑，出手也快。据他自己说，有一次跟 Ludwig 对练，他趁对方还没来得及落下兵器，已经用剑在对方肚子上轻点了五下，随后转身扫倒 Ludwig，还来得及扶住他。",
+        "src": "辞书 · Edwin｜Tiger Day · 与 Ludwig 的对练",
+        "opt": ""
+      },
+      {
+        "id": 15,
+        "sec": "人际关系",
+        "title": "Resnick 挚友、室友",
+        "body": "刚分到一队时，Edwin 和 Resnick 比过谁一天能干更多杂活。Resnick 把哨所的房间挨个打扫了一遍，Edwin 做了饭、擦亮了装备，还爬上去刷洗了屋顶，最后两人都记不清究竟谁赢了。",
+        "src": "辞书 · 晕倒在浴室、Edwin",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 16,
+        "sec": "人际关系",
+        "title": "Resnick 室友的近况",
+        "body": "这几周，Edwin 常看见 Resnick 躺在床上出神，神情有些落寞。平时很健谈的 Edwin 问起朋友在烦恼什么、自己能不能帮上忙时，也有些吞吞吐吐。",
+        "src": "Tiger Day 之后 · Allegiances",
+        "opt": "休假选 Edwin",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 17,
+        "sec": "人际关系",
+        "title": "Resnick 生日宴后的约定",
+        "body": "Edwin 想和 Resnick 去酒馆吃顿晚饭，再找个房间单独待一会儿。Resnick 提议等生日宴散了再见面，Edwin 便提前订下了酒馆里最好的房间。后来没能赴约，他特地向 Resnick 道了歉。",
+        "src": "Allegiances、生日宴、The Shard of Gluttony · 休假选 Edwin",
+        "opt": "休假选 Edwin",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 18,
+        "sec": "人际关系",
+        "title": "Ludwig 队友、对练搭档",
+        "body": "队长常安排 Edwin 和 Ludwig 对练。Edwin 记得有一次 Ludwig 高高举起剑，还没来得及劈下来，自己就已经用剑在他肚皮上轻点了好几下。他最得意的是躲过这一剑、转身扫倒 Ludwig 以后，自己还来得及伸手接住他。",
+        "src": "Conflicting Feelings · 对练｜Tiger Day · Edwin 自述",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 19,
+        "sec": "人际关系",
+        "title": "Ludwig 医务室",
+        "body": "Resnick 昏迷的头几天，Edwin 觉得 Ludwig 看起来几乎没合过眼。后来 Resnick 的身体渐渐好转，人一直没醒，Ludwig 也找不出原因。Edwin 知道 Ludwig 心里有多难受，自己也一样。",
+        "src": "Recovery · 室友谈话",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Russel 室友的哥哥",
+        "body": "在 Edwin 看来，Resnick 再长几岁，神情再严肃些，就跟 Russel 一个模样。去露营时，Edwin 听了 Resnick 的建议背上大剑，一路走得气喘吁吁。他刚抱怨完不该听信一头狼的话，就有些尴尬地看了看身旁的 Russel。",
+        "src": "Arrival · 初见｜Day of Reprieve · 出发",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Boris 好友、酒友",
+        "body": "Edwin 和 Boris 见面爱互相捶捶肩膀，约着比比酒量。两人交情很好，只是 Edwin 听不得 Boris 当众拿 Resnick 的遭遇说笑。",
+        "src": "辞书 · Boris｜Tiger Day · 吧台",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Boris 酒馆里的玩笑",
+        "body": "Boris 当众拿 Resnick 昏倒的事开玩笑时，Edwin 一拳捶在他肩上，打得他踉跄了一步。过了好一会儿，Boris 还在揉胳膊。",
+        "src": "Tiger Day · 吧台的争执",
+        "opt": "休假选 Edwin",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Jayden 酒馆里的熟人",
+        "body": "Edwin 平时管 Jayden 叫 Jay，在酒馆见他和 Resnick 同桌聊天，便俯身跟他用力握了握手，还问他要不要留下来一起吃饭。",
+        "src": "Tiger Day · 窗边",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Jayden 酒馆里的谈话",
+        "body": "听 Jayden 夸自己有魅力，Edwin 笑着抬起胳膊秀了秀肌肉。事后他告诉 Resnick，自己原以为只有他们两人，要请别人加入，Resnick 至少该先问问他的意思。",
+        "src": "Tiger Day · Jayden 加入后",
+        "opt": "休假选 Edwin，Jayden 加入后",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Garret 队长",
+        "body": "Edwin 爬上旗杆换旗时弄断了杆子，队长罚他站在哨所屋顶上举旗两小时。听 Edwin 说这差事容易，队长便把两小时改成了六小时。那晚 Edwin 的布甲被汗浸透，胳膊都抬不起来了。Resnick 觉得这是队长罚得最狠的一次，另外三人各有各的答案。",
+        "src": "辞书 · 队长最严厉的惩罚",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Garret 临时改练的项目",
+        "body": "有一回 Edwin 宿醉未醒，抱怨剑砍在盾上的声音震得他头疼，队长随即让他搬来所有盾牌，改练格挡。经 Resnick 一提醒，他才想到队长临时换训练项目，可能就是为了给他一个教训。",
+        "src": "生日宴 · 选 Ludwig 共度休假日后与 Edwin 闲谈",
+        "opt": "选 Ludwig 共度休假日后与 Edwin 闲谈",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Sam 队友、对练搭档",
+        "body": "Edwin 头一回见 Sam 就拿他的个头说笑，挨了 Sam 一脚，正中裆部。后来两人一起练格斗，练上几个钟头，歇下来拌几句嘴，还有力气再摔上一场。",
+        "src": "辞书 · 遇见 Sam｜Arrival · 训练过后",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Sam 练武场上的输赢",
+        "body": "Sam 把 Edwin 扫倒在地，压得他动弹不得，Edwin 便拍地认输。Edwin 佩服 Sam 的身手，对 Sam 说他经不起激这点很不服气。在他看来，谁见了 Sam 那副得意的样子都会生气。",
+        "src": "Conflicting Feelings · 旁观 Edwin 与 Sam 对练",
+        "opt": "旁观 Edwin 与 Sam 对练",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "Gunther 间接关联 · 钱袋",
+        "body": "Edwin 从小跟着父母做买卖，当了士兵后总嫌骑士团发的军饷少。",
+        "src": "Tiger Day · 商人家庭｜Conflicting Feelings · 军饷",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "Gunther 为什么挑士兵下手",
+        "body": "听说三名佣兵联手围攻 Resnick，Edwin 骂他们胆小，也想不通他们图什么。要是只想抢钱，找个普通路人下手容易得多，士兵身上又没几个钱。",
+        "src": "Conflicting Feelings · 听取汇报",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 31,
+        "sec": "人际关系",
+        "title": "父母",
+        "body": "Edwin 从小随父母四处经商，学会了跟陌生人打交道，父亲说这是商人家传的本事。每逢破晓竞技赛，父亲忙着做生意，便让他自己去看比赛。",
+        "src": "Tiger Day · 酒馆谈心",
+        "opt": "休假选 Edwin",
+        "other": "edwin-f0",
+        "reverse": ""
+      },
+      {
+        "id": 32,
+        "sec": "人际关系",
+        "title": "父母 寄来的金币",
+        "body": "据 Edwin 说，父母每月托人捎来的金币多得花不完。Sam 听了才明白他为什么能常去酒馆，请队友喝酒也从不吝惜。",
+        "src": "Day of Reprieve · 营火游戏",
+        "opt": "轮到 Sam 时不干预",
+        "other": "edwin-f0",
+        "reverse": ""
       }
-    },
-    "ludwig": {
-      "name": "Ludwig",
-      "summary": "Ludwig 是 57-H 小队的队医，平时待人温和，碰上不肯吃药的病人却很严厉。",
-      "species": "棕熊",
-      "role": "队医",
-      "unit": "57-H 小队",
-      "family": "城市",
-      "accent": "#dfbf80",
-      "light": "#845916",
-      "intro": [
-        "Ludwig 是破晓骑士团 57-H 小队的队医，作战时主要负责防守。受训时 Resnick 就觉得 Ludwig 待人温和，得知他要当队医也不意外。Resnick 自己做过他的病人，知道碰上不肯吃药的人，Ludwig 也有很严厉的一面。",
-        "Ludwig 小时候常和母亲一起读冒险小说，如今去公共图书馆借医书，也爱翻翻新到的冒险小说。读完开头几行，他就能和 Resnick 一起猜故事会怎么发展，还能把每种猜法的理由讲得头头是道。"
-      ],
-      "src": "辞书 · Ludwig、遇见 Sam｜Bear Day · 选书与阅读",
-      "notes": [
-        [
-          "城里的邻居",
-          "Ludwig 在城里长大，街坊中有不少熊。他觉得同族住在一块儿很自然，也好奇首都的居民是不是有这样的习惯。",
-          "Day of Reprieve · 河边"
-        ],
-        [
-          "常去的阅览室",
-          "Jen 说，图书馆里很少有人像 Ludwig 那样常来找讲疾病和配药的书，她还记得他最喜欢角落里那间阅览室。Ludwig 能认出哪些小说是 Jen 抄的，翻到故事里最动人的几页，往往就能找到她擦眼泪时留下的印子。",
-          "辞书 · Jen｜Bear Day · 借阅",
-          "Ludwig 小时候想写一本冒险小说。为了加入骑士团，不擅长运动的他花了不少时间锻炼，渐渐把写小说的事搁下了。后来 Resnick 鼓励他动笔，还说愿意读他写的书，让 Ludwig 又想起了这个儿时的心愿。",
-          "Bear Day · 在桌边选择继续读书"
-        ],
-        [
-          "医书里的答案",
-          "对 Ludwig 来说，诊治病人有点像解谜，最让他高兴的就是从书里找到答案。碰上已经无力救治的病人，他也会难过，但至少知道自己该做些什么。",
-          "Bear Day · 谈论医术",
-          "刚入团受训时，Ludwig 一心想冲在前头，只是他不擅长搏斗，见了伤口和血也会难受。他信得过教官，听从建议试着学医，照料的伤员多了也就渐渐不再怕见血。",
-          "Bear Day · 从医的缘由"
-        ],
-        [
-          "阅览室里的点心",
-          "Ludwig 喜欢边看书边吃点心，尤其爱吃蛋糕和抹了蜂蜜的小面包。只要他吃的时候小心些，Jen 就准他把点心带进阅览室。",
-          "Bear Day · 阅览室｜生日宴 · 糕点"
-        ],
-        [
-          "休息日",
-          "Ludwig 爱睡长觉，吃炖菜喜欢多放香料。跟小队去露营时，他背了一包肉干和香肠，还和同样喜欢清静的 Resnick、Russel 兄弟俩一起去河边钓鱼。",
-          "辞书 · Ludwig｜Day of Reprieve · 露营"
-        ]
-      ],
-      "extra": [
-        [
-          "Resnick 的病情",
-          "Bear Day · 医务室与遇袭剧透",
-          "Resnick 昏迷了两个多星期，按检查结果早该醒了。Ludwig 翻书、四处请教，试过的办法都没见效，头一回不知道还能为病人做些什么。Resnick 醒来后，Ludwig 仍想查明原因，既担心朋友再度昏倒，也怕别人出现同样的症状。",
-          "后来 Resnick 遇袭，Ludwig 检查时发现他新添的伤看起来已有几个星期，连较深的伤口都开始结疤了，一度怀疑自己看错了。"
-        ]
-      ],
-      "relations": {
-        "resnick": [
-          "队友、书友",
-          "Ludwig 知道 Resnick 爱嚼麦秆，特地从厨房拿了几根放在医务室，等他醒了就能嚼。Ludwig 自己也试过一根，还是不明白朋友为什么这么喜欢。",
-          "Recovery · 医务室",
-          "两人认识多年，Ludwig 看得出 Resnick 有心事，也愿意等他自己开口。他告诉 Resnick，就算他决定不说，有需要时自己也照样会帮忙。",
-          "Bear Day 之后 · 生日宴"
-        ],
-        "edwin": [
-          "队友、对练搭档",
-          "Ludwig 爱拿镜子捉弄 Edwin，只要装作他的脸出了什么毛病，再拿出一面镜子，Edwin 每回都会上当。Ludwig 也很了解 Edwin 的直脾气，觉得他有时连不该说的话都照说不误。",
-          "Recovery · 镜子｜Bear Day · 继续读书",
-          "Ludwig 曾答应帮 Resnick 捉弄 Edwin，以队医的身份建议他用薄荷油。如今想起来，Ludwig 仍觉得好笑，也后悔拿 Edwin 对队医的信任开玩笑。",
-          "Bear Day · 在桌边选择继续读书"
-        ],
-        "russel": [
-          "队友的哥哥",
-          "一起钓鱼时，Ludwig 跟 Russel 聊起自己小时候住的街区。知道 Russel 在首都住过一段时间，他还向 Russel 打听那里的居民是不是也喜欢跟同族住在一起。",
-          "Day of Reprieve · 河边",
-          "得知指挥官选了 Russel 做随从，Ludwig 很佩服他能得到这份差事。",
-          "Arrival · 来访者"
-        ],
-        "boris": [
-          "另一队的队医",
-          "Ludwig 和 Boris 都是队医，作战时也都要举盾掩护队友。Ludwig 希望自己长得壮实些，又不至于妨碍训练，Boris 最得意的则是自己的一身力气。",
-          "生日宴 · 两位队医谈训练",
-          "Ludwig 听说芦荟短缺跟边境的战事有关，相信供应很快就能恢复。Boris 觉得对伤员得严厉些，他们才肯听话，Ludwig 则觉得让病人安心也有助于康复。",
-          "生日宴 · 选 Edwin 共度休假日且 Boris 未加入两人"
-        ],
-        "jayden": [
-          "57-J 的巡逻兵",
-          "Jayden 和 Ludwig 所在的小队都在城里驻防。Jayden 带着长矛巡街，Ludwig 除了和队友轮班巡街，还要照料送到 57-H 哨所的伤员。",
-          "Arrival · 巡逻｜生日宴 · 佩矛｜辞书 · Ludwig",
-          "Jayden 说自己当时一心想尽快把 Resnick 送到队医那里。Ludwig 检查时发现，Resnick 遇袭没多久，连较深的伤口都已经开始结疤，于是把这个情况报告给了队长。",
-          "Bear Day · Ludwig 谈伤势｜Tiger Day · Jayden 谈急救（两段谈话分属不同路线）"
-        ],
-        "garret": [
-          "队长",
-          "听 Boris 说起自己在沙地上接了多少记重剑，Ludwig 想起 Garret 教他举盾时，特别强调双脚要站对位置。",
-          "生日宴 · 两位队医谈训练",
-          "Ludwig 向 Garret 报告过 Resnick 伤势的异常，后来跟 Resnick 说，这事连自己都觉得难以置信，恐怕队长也没太当真。",
-          "Bear Day · 伤势",
-          "向队长报告的疑点"
-        ],
-        "sam": [
-          "室友、队友",
-          "在 Resnick 看来，队里最了解 Sam 的人是 Ludwig。玩真心话大冒险时，Ludwig 碰上不知该怎么回答的问题，就转头向熟悉规则的室友求助。",
-          "Day of Reprieve · 营火旁",
-          "有阵子 Ludwig 睡得特别沉，几次差点睡过了头，都是 Sam 在天亮时把他摇醒的。那段时间两人都觉得 Resnick 有些反常，Sam 还私下向 Ludwig 打听过好几次。",
-          "Allegiances · 选 Ludwig 共度休假日后",
-          "早起的室友"
-        ],
-        "gunther": [
-          "间接关联 · 护甲",
-          "Ludwig 给队友检查瘀伤时，连头脸也仔细看过。见队友急着向队长汇报，他劝对方一时想不起来的事就别勉强。",
-          "Conflicting Feelings · 医务室",
-          "Ludwig 照看 Resnick 的那两个星期里，仔细检查过他全身，知道他原先没有这些伤。可遇袭后再检查时，新伤看起来已有几个星期，连较深的伤口也开始结疤了。",
-          "Conflicting Feelings、Bear Day · 检查伤势",
-          "伤口的新旧"
-        ]
+    ],
+    "ludwig": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "童年",
+        "body": "Ludwig 在城里长大，街坊中有不少和他一样的熊，因此一直觉得同族聚居很自然。他从小跟母亲一起读冒险故事，儿时还想过自己也写一本。",
+        "src": "Day of Reprieve · 河边｜Bear Day · 回到阅读的分支",
+        "opt": ""
       },
-      "extraRelations": {
-        "ludwig-resnick": [
-          [
-            "夜里的谈话",
-            "Allegiances · 休假选 Ludwig",
-            "Ludwig 记得早在 Russel 来哨所以前，Resnick 就时常走神。近几周 Resnick 又总在意想不到的时候问他身体怎么样。Ludwig 自觉身体很好，近来连觉都睡得更安稳了，想不通朋友在担心什么。"
-          ]
-        ]
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "入团与学医",
+        "body": "为了加入骑士团，不擅长运动的 Ludwig 花了不少时间锻炼，渐渐把写小说的事搁下了。他原想冲在阵前，却不擅长搏斗，又怕见血。当初教官建议他学医时，他自己也觉得难以置信，出于对教官的信任才肯试一试。照料过的伤员多了，他也渐渐不再怕见血。",
+        "src": "Bear Day · 谈论医术与儿时的心愿",
+        "opt": ""
+      },
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "医务室的病人",
+        "body": "Resnick 昏迷了两个多星期，照检查结果本该早已醒来。Ludwig 翻遍医书，四处请教，试过的办法都没见效，头一回不知道还能为病人做些什么。即使 Resnick 已经苏醒，他也担心朋友再度昏倒，或是别人出现同样的症状。",
+        "src": "Bear Day · 谈起 Resnick 昏迷的两周",
+        "opt": ""
+      },
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "医务室的病人",
+        "body": "Resnick 遇袭后由 Jayden 送回哨所。Ludwig 检查时发现他新添的伤口像是几个星期前留下的，连较深的伤口也已开始结疤。Ludwig 把此事报告给队长，私下却一度怀疑自己看错了。",
+        "src": "Conflicting Feelings · 伤情｜Bear Day · 图书馆谈话",
+        "opt": ""
+      },
+      {
+        "id": 4,
+        "sec": "生平",
+        "title": "生日宴后的值勤",
+        "body": "Ludwig 记不清生日宴是怎么散的，次日一早就忙着替人处理瘀伤。他检查过队友的身体，向 Garret 确认自己和 Edwin、Resnick 三人都能照常当值。",
+        "src": "The Shard of Gluttony · 生日宴翌日",
+        "opt": "主线"
+      },
+      {
+        "id": 5,
+        "sec": "性格与习惯",
+        "title": "待人",
+        "body": "受训时 Resnick 就觉得 Ludwig 性情温和。两人相识多年，Ludwig 早已察觉朋友有事瞒着自己，仍愿意等他亲口说明，即使他始终不说也会照样帮忙。生日宴上他借着酒意说两人比亲兄弟还亲，笑着补了一句，照顾队友也是队医的职责。",
+        "src": "辞书 · Ludwig｜生日宴 · 与 Resnick 谈心",
+        "opt": "休假选 Ludwig"
+      },
+      {
+        "id": 6,
+        "sec": "性格与习惯",
+        "title": "常去的阅览室",
+        "body": "Jen 说，图书馆里很少有人像 Ludwig 那样常来找讲疾病和配药的书，她还记得他最喜欢角落里那间阅览室。Ludwig 能认出哪些小说是 Jen 抄的，翻到故事里最动人的几页，往往就能找到她擦眼泪时留下的印子。",
+        "src": "辞书 · Jen｜Bear Day · 借阅",
+        "opt": ""
+      },
+      {
+        "id": 7,
+        "sec": "性格与习惯",
+        "title": "冒险小说",
+        "body": "Ludwig 和 Resnick 一起读小说，光看开头几行就能猜出好几种可能的情节，还能一一说出理由。听 Resnick 鼓励他写一本，Ludwig 起初担心值勤之余抽不出空，谈着谈着才想起自己小时候就有过这个心愿。",
+        "src": "Bear Day · 图书馆桌边",
+        "opt": "休假选 Ludwig · 桌边前三次选择中至少有一次不干预"
+      },
+      {
+        "id": 8,
+        "sec": "性格与习惯",
+        "title": "阅览室里的点心",
+        "body": "Ludwig 喜欢边看书边吃点心，尤其爱吃蛋糕和抹了蜂蜜的小面包。只要他吃的时候小心些，Jen 就准他把点心带进阅览室。",
+        "src": "Bear Day · 阅览室｜生日宴 · 糕点",
+        "opt": ""
+      },
+      {
+        "id": 9,
+        "sec": "性格与习惯",
+        "title": "休息日",
+        "body": "Ludwig 爱睡长觉，吃炖菜喜欢多放香料。跟小队去露营时，他背了一包肉干和香肠，还和同样喜欢清静的 Resnick、Russel 兄弟俩一起去河边钓鱼。",
+        "src": "辞书 · Ludwig｜Day of Reprieve · 露营",
+        "opt": ""
+      },
+      {
+        "id": 10,
+        "sec": "性格与习惯",
+        "title": "麦秆",
+        "body": "Ludwig 从厨房拿了几根麦秆，预备等 Resnick 醒来就给他。趁朋友还在睡，他自己也嚼了一根，始终没尝出什么好来。",
+        "src": "Recovery · 医务室",
+        "opt": ""
+      },
+      {
+        "id": 11,
+        "sec": "性格与习惯",
+        "title": "薄荷油",
+        "body": "小队成立之初，Ludwig 曾应 Resnick 的请求，借开药的机会捉弄 Edwin。三人为此挨了队长一顿训，Resnick 接连几天给他买点心赔罪。多年后 Ludwig 想起这件事仍过意不去，觉得自己身为队医不该拿 Edwin 对他的信任开玩笑。",
+        "src": "辞书 · 捉弄 Edwin｜Bear Day · 阅览室",
+        "opt": ""
+      },
+      {
+        "id": 12,
+        "sec": "能力与特长",
+        "title": "诊治",
+        "body": "对 Ludwig 来说，诊治病人有点像解谜，最让他高兴的就是从书里找到答案。碰上已经无力救治的病人，他也会难过，但至少知道自己该做些什么。",
+        "src": "Bear Day · 谈论医术",
+        "opt": ""
+      },
+      {
+        "id": 13,
+        "sec": "能力与特长",
+        "title": "医嘱",
+        "body": "Ludwig 认为让病人安心也有助于治疗，不过 Resnick 自己做过他的病人，知道到了该吃药的时候再怎么求情也没有用。",
+        "src": "辞书 · Ludwig｜生日宴 · 休假选 Edwin 且 Boris 未加入时两位队医的谈话",
+        "opt": ""
+      },
+      {
+        "id": 14,
+        "sec": "能力与特长",
+        "title": "持盾",
+        "body": "Ludwig 记得 Garret 教过他们，持盾能挡住多重的一击，很大程度上取决于双脚怎么站。听说 Boris 在沙地上挡住了野牛 Darwen 的重剑，他猜那双结实的蹄子也帮了不少忙。",
+        "src": "生日宴 · 两位队医在吧台谈起训练",
+        "opt": "休假选 Edwin 且 Boris 未加入"
+      },
+      {
+        "id": 15,
+        "sec": "人际关系",
+        "title": "Resnick 队友、书友",
+        "body": "Ludwig 知道 Resnick 爱嚼麦秆，特地从厨房拿了几根放在医务室，等他醒了就能嚼。Ludwig 自己也试过一根，还是不明白朋友为什么这么喜欢。",
+        "src": "Recovery · 医务室",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 16,
+        "sec": "人际关系",
+        "title": "Resnick 生日宴",
+        "body": "两人认识多年，Ludwig 看得出 Resnick 有心事，也愿意等他自己开口。他告诉 Resnick，就算他决定不说，有需要时自己也照样会帮忙。",
+        "src": "Bear Day 之后 · 生日宴",
+        "opt": "休假选 Ludwig",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 17,
+        "sec": "人际关系",
+        "title": "Resnick 夜里的谈话",
+        "body": "Ludwig 记得早在 Russel 来哨所以前，Resnick 就时常走神。近几周 Resnick 又总在意想不到的时候问他身体怎么样。Ludwig 自觉身体很好，近来连觉都睡得更安稳了，想不通朋友在担心什么。",
+        "src": "Allegiances · 休假选 Ludwig",
+        "opt": "休假选 Ludwig",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 18,
+        "sec": "人际关系",
+        "title": "Edwin 队友、对练搭档",
+        "body": "Ludwig 爱拿镜子捉弄 Edwin，只要装作他的脸出了什么毛病，再拿出一面镜子，Edwin 每回都会上当。Ludwig 也很了解 Edwin 的直脾气，觉得他有时连不该说的话都照说不误。",
+        "src": "Recovery · 镜子｜Bear Day · 继续读书",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 19,
+        "sec": "人际关系",
+        "title": "Edwin 薄荷油",
+        "body": "Ludwig 曾答应帮 Resnick 捉弄 Edwin，以队医的身份建议他用薄荷油。如今想起来，Ludwig 仍觉得好笑，也后悔拿 Edwin 对队医的信任开玩笑。",
+        "src": "Bear Day · 在桌边选择继续读书",
+        "opt": "休假选 Ludwig，在桌边继续读书",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Russel 队友的哥哥",
+        "body": "一起钓鱼时，Ludwig 跟 Russel 聊起自己小时候住的街区。知道 Russel 在首都住过一段时间，他还向 Russel 打听那里的居民是不是也喜欢跟同族住在一起。",
+        "src": "Day of Reprieve · 河边",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Russel 初次见面",
+        "body": "得知指挥官选了 Russel 做随从，Ludwig 很佩服他能得到这份差事。",
+        "src": "Arrival · 来访者",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Boris 另一队的队医",
+        "body": "Ludwig 和 Boris 都是队医，作战时也都要举盾掩护队友。Ludwig 希望自己长得壮实些，又不至于妨碍训练，Boris 最得意的则是自己的一身力气。",
+        "src": "生日宴 · 两位队医谈训练",
+        "opt": "休假选 Edwin 且 Boris 未加入",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Boris 药材供应",
+        "body": "Ludwig 听说芦荟短缺跟边境的战事有关，相信供应很快就能恢复。Boris 觉得对伤员得严厉些，他们才肯听话，Ludwig 则觉得让病人安心也有助于康复。",
+        "src": "生日宴 · 选 Edwin 共度休假日且 Boris 未加入两人",
+        "opt": "选 Edwin 共度休假日且 Boris 未加入两人",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Jayden 57-J 的巡逻兵",
+        "body": "Jayden 和 Ludwig 所在的小队都在城里驻防。Jayden 带着长矛巡街，Ludwig 除了和队友轮班巡街，还要照料送到 57-H 哨所的伤员。",
+        "src": "Arrival · 巡逻｜生日宴 · 佩矛｜辞书 · Ludwig",
+        "opt": "",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Jayden 回到哨所",
+        "body": "Jayden 说自己当时一心想尽快把 Resnick 送到队医那里。Ludwig 检查时发现，Resnick 遇袭没多久，连较深的伤口都已经开始结疤，于是把这个情况报告给了队长。",
+        "src": "Bear Day · Ludwig 谈伤势｜Tiger Day · Jayden 谈急救（两段谈话分属不同路线）",
+        "opt": "休假选 Ludwig 或 Edwin",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Garret 队长",
+        "body": "听 Boris 说起自己在沙地上接了多少记重剑，Ludwig 想起 Garret 教他举盾时，特别强调双脚要站对位置。",
+        "src": "生日宴 · 两位队医谈训练",
+        "opt": "休假选 Edwin 且 Boris 未加入",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Garret 向队长报告的疑点",
+        "body": "Ludwig 向 Garret 报告过 Resnick 伤势的异常，后来跟 Resnick 说，这事连自己都觉得难以置信，恐怕队长也没太当真。",
+        "src": "Bear Day · 伤势",
+        "opt": "休假选 Ludwig",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Sam 室友、队友",
+        "body": "在 Resnick 看来，队里最了解 Sam 的人是 Ludwig。玩真心话大冒险时，Ludwig 碰上不知该怎么回答的问题，就转头向熟悉规则的室友求助。",
+        "src": "Day of Reprieve · 营火旁",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "Sam 早起的室友",
+        "body": "有阵子 Ludwig 睡得特别沉，几次差点睡过了头，都是 Sam 在天亮时把他摇醒的。那段时间两人都觉得 Resnick 有些反常，Sam 还私下向 Ludwig 打听过好几次。",
+        "src": "Allegiances · 选 Ludwig 共度休假日后",
+        "opt": "选 Ludwig 共度休假日后",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "Gunther 间接关联 · 护甲",
+        "body": "Ludwig 检查 Resnick 身上的瘀伤时连头脸也仔细看过，见他急着向队长汇报，便劝他一时想不起来的事不必勉强。",
+        "src": "Conflicting Feelings · 医务室",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 31,
+        "sec": "人际关系",
+        "title": "Gunther 伤口的新旧",
+        "body": "Ludwig 照看 Resnick 的那两个星期里，仔细检查过他全身，知道他原先没有这些伤。可遇袭后再检查时，新伤看起来已有几个星期，连较深的伤口也开始结疤了。",
+        "src": "Conflicting Feelings、Bear Day · 检查伤势",
+        "opt": "休假选 Ludwig",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 32,
+        "sec": "人际关系",
+        "title": "Jen 图书馆的熟人",
+        "body": "Jen 记得 Ludwig 常借医书，也知道他最喜欢角落里的阅览室。Ludwig 认得 Jen 抄的小说，故事写到动人处，书页上往往还留着她的泪痕。",
+        "src": "辞书 · Jen｜Bear Day · 借阅",
+        "opt": "",
+        "other": "ludwig-f0",
+        "reverse": ""
       }
-    },
-    "sam": {
-      "name": "Sam",
-      "summary": "Sam 是 57-H 小队的郊狼士兵，身材矮小精瘦，初次交手的人常会小看他。",
-      "species": "郊狼",
-      "role": "士兵",
-      "unit": "57-H 小队",
-      "detail": [
-        "室友",
-        "Ludwig"
-      ],
-      "accent": "#d8be89",
-      "light": "#835b1a",
-      "intro": [
-        "Sam 是破晓骑士团 57-H 小队的一名士兵。这头褐毛郊狼个子不高，身形精瘦，初次交手的人常小看他。Resnick 觉得 Sam 最爱看这些对手发觉自己看走了眼时的表情。",
-        "小队里数 Sam 最守纪律。据室友 Ludwig 说，队长给 Sam 放了一整天假，他也打算照常训练。Resnick 佩服他的毅力，偶尔也嫌他太认真，衬得其他几个人都在偷懒。"
-      ],
-      "src": "辞书 · Sam、遇见 Sam｜Conflicting Feelings · 休假安排｜Day of Reprieve · 营火旁",
-      "notes": [
-        [
-          "夜练",
-          "Sam 喜欢在夜里凉快又安静的庭院练武，宁愿在木桩旁点盏灯一直练到睡前，也不大愿意去酒馆凑热闹。临近破晓竞技赛，他除了照常当值，早晚还要各练一场。",
-          "Hunted · 庭院｜生日宴 · 酒馆内外"
-        ],
-        [
-          "弓与长枪",
-          "Resnick 觉得 Sam 射箭已经百发百中，用不着再练准头。Sam 说自己练的是站姿，希望每次拉弓都能自然而然地站对位置。长枪虽不是 Sam 最喜欢的兵器，他用起来也很熟练，连惯用长枪的 Resnick 都很难找到空当。",
-          "Allegiances · 庭院练习｜Day of Reprieve · 河边对练"
-        ],
-        [
-          "骑士团月报",
-          "Sam 常去图书馆读骑士团每月公布的战绩，尤其佩服指挥官 Brigham 有一次调动了几百支小队，直到出击前都没让红眼怪察觉。讲完这一仗，他还想接着讲去年的战事，Edwin 赶紧打断了他。",
-          "Arrival · 谈起指挥官"
-        ],
-        [
-          "搭帐篷",
-          "Sam 没怎么钓过鱼，Resnick 看得出他也想试试。Sam 放心不下 Edwin 一个人搭帐篷，坚持留在营地帮忙。两人争得差点动起手来，最后一起在营火四周搭好了帐篷。",
-          "Day of Reprieve · 河边营地"
-        ],
-        [
-          "营火旁的规矩",
-          "Edwin 提议玩真心话大冒险时，Sam 本想早点回帐篷睡觉，是最后一个答应参加的。坐下后，他把提问和转酒瓶的规矩复述了一遍，请 Edwin 确认自己理解得对不对。",
-          "Day of Reprieve · 游戏开始前",
-          "Sam 一直好奇 Edwin 靠那点军饷怎么能常去酒馆，玩真心话大冒险时便问起他的钱从哪儿来，Resnick 也想起几人一起喝酒常由 Edwin 请客。Sam 没想到 Edwin 家里这么富裕，做生意的父母每月托人捎来的金币多得花不完。",
-          "Day of Reprieve · 轮到 Sam 时不干预"
-        ]
-      ],
-      "extra": [
-        [
-          "一根麦秆",
-          "Day of Reprieve · 营地游戏轮到 Resnick 时不干预",
-          "在营地玩真心话大冒险时，Resnick 要 Sam 嚼一会儿麦秆，递给他的是自己已经嚼了大半天的那根。Sam 一口咬断了一截，Resnick 赶忙教他用牙齿轻轻地蹭。Sam 虽嫌味道古怪，还是照约定嚼了下去，等他把麦秆还给 Resnick，上面已经满是牙印。"
-        ],
-        [
-          "营火旁的提问",
-          "Day of Reprieve · 营地游戏轮到 Sam 时施加色欲影响",
-          "Sam 刚提起 Lance 的名字，Edwin 就主动说起了酒馆里的私事，还提醒 Sam 每人只能问一个问题。Ludwig 也觉得 Sam 连问题都没问出口，照规矩还可以接着问。",
-          "Sam 想知道 Edwin 觉得队长长得怎么样。Edwin 承认 Garret 很英俊，又说自己更喜欢爱玩闹的人。Sam 觉得队长也很会开玩笑，就像上星期 Edwin 夸口说做一百个俯卧撑很容易，队长便让他多做了五十个。"
-        ],
-        [
-          "故乡与童年",
-          "Allegiances · 身世",
-          "Sam 出生在远郊附近的一个小村庄，红眼怪来袭时年纪还小，只依稀记得火光和呛得人喘不过气的灰烬味。失去家人后，他被送往北方靠近 Centerio 的一座小城，在孤儿院里和几十个遭遇相似的孩子一起长大。",
-          "那几年骑士团以 Centerio 为临时据点，抵御北方的红眼怪部落，也出钱资助这所孤儿院。Sam 小时候很喜欢看士兵从附近经过，有他们在就觉得安心。院里的孩子都很仰慕这些士兵，长大些也开始练武。"
-        ],
-        [
-          "入团的心愿",
-          "Allegiances、生日宴 · 身世与志向",
-          "Sam 一到年纪就报名参加了骑士团的训练。据他所知，跟他在孤儿院一起长大的孩子大多也报了名。他希望百姓见到自己时能像他小时候见到士兵那样安心，尤其不愿看到别的村子遭遇和故乡一样的灾祸。",
-          "Sam 很少向队友讲起这些往事。在他看来，既然已经立誓把一生献给骑士团，过去的身世就不再要紧。团里有成千上万和他经历相仿的士兵，他想靠自己的本事脱颖而出，把破晓竞技赛看作最好的晋升机会。"
-        ]
-      ],
-      "relations": {
-        "resnick": [
-          "队友、对练搭档",
-          "Sam 欣赏 Resnick 的坦率，尤其喜欢他一发现问题就动手解决的脾气。两人常一起练近身格斗，Sam 看得出 Resnick 防守时露出的破绽少了，教他练步法时也能指出哪些步子可以省下来。",
-          "Conflicting Feelings · 对练安排｜Hunted · 夜练｜Allegiances · 谈心",
-          "Sam 觉得 Resnick 近来的言行有些异样，虽说还拿不出凭据，他也相信自己的直觉。想到朋友正为哥哥的事烦恼，Sam 没再追问，还向 Resnick 道了歉，说自己不该挑这个时候谈这些。",
-          "Allegiances · 庭院长谈",
-          "队友的疑虑"
-        ],
-        "edwin": [
-          "队友、对练搭档",
-          "Edwin 的力气比 Sam 大得多，Sam 就利用他那副急脾气，对练时故意说几句话激他，让他急着出招，露出破绽。",
-          "Allegiances · 对付大个子的诀窍",
-          "Edwin 笑话 Sam 没胆量参加游戏，Sam 听出他在用激将法，还是答应了。见 Edwin 吃了一惊，Sam 笑他连平时对练都猜不透自己的招数，出了练武场也一样。",
-          "Day of Reprieve · 营火旁",
-          "激将法"
-        ],
-        "ludwig": [
-          "室友、队医",
-          "队友心情不好时，Sam 觉得室友 Ludwig 比自己更懂得怎样开解人。围着营火玩游戏时，Edwin 追着 Ludwig 问个不停，Sam 便提醒 Edwin，照规矩每人只能问一个问题。",
-          "Hunted · 两人的房间｜Allegiances · 屋顶｜Day of Reprieve · 营火旁",
-          "Sam 记得自己倒下前还在练箭，拉弓拉得两臂发酸。Ludwig 检查后同意他照常出勤，推测他只是在练习间隙累得睡着了，Sam 一直不认同这个说法。",
-          "The Shard of Sloth · 医务室",
-          "两种判断"
-        ],
-        "russel": [
-          "队友的哥哥、上级",
-          "Sam 从 Russel 军装上的白色点缀和胸前的指挥绶带认出他已经完成了进阶训练。他很想知道 Russel 受过哪些训练、怎样一路升到现在的职位，又怕当面打听上级的私事有失礼数，就托 Resnick 帮忙问问。",
-          "Arrival · 军装与绶带"
-        ],
-        "boris": [
-          "Edwin 的酒友",
-          "Boris 追问 Sam 常去哪家酒馆，Sam 只说自己喜欢清静，大半时间都花在训练上。对方拿他的个头说笑，他也懒得理会，听到 Boris 说跟 Edwin 聊过他们对练的事才有了兴趣。",
-          "生日宴 · 吧台边",
-          "Boris 说 Sam 对练时从没赢过 Edwin。Sam 连着问了几次 Edwin 的原话，等 Boris 转头叫酒就起身去找 Edwin。",
-          "生日宴 · 吧台边的谈话",
-          "酒桌上的胜负"
-        ],
-        "jayden": [
-          "57-J 的巡逻兵",
-          "Sam 想在生日宴后留点时间练武，喝酒也很节制。值夜的 Jayden 好奇他怎么在最热闹的时候就要走，听了他的打算还夸他尽职，Sam 朝他点了点头才离开。",
-          "生日宴 · 酒馆门外"
-        ],
-        "garret": [
-          "队长",
-          "Sam 看得出 Resnick 训练时心不在焉，觉得要帮朋友解开心结，还是队长比自己在行。他很佩服 Garret 总能察觉部下的心事。",
-          "生日宴 · 门外谈心",
-          "Garret 说 Sam 提前离席的决定是对的，也提醒他，队里任何一个人的举动都会影响整支小队的声誉。",
-          "The Shard of Gluttony · 翌日训话",
-          "离席的时间"
-        ],
-        "gunther": [
-          "间接关联 · 巡逻",
-          "Sam 和 Resnick 同在 57-H 轮值，队长准许 Resnick 恢复巡逻时就把原先排给 Sam 的早班交给了他，另给 Sam 安排了差事。",
-          "What Really Lies Within · 早班",
-          "Edwin 说士兵随身带不了几个钱，抢劫平民容易得多。照 Sam 的推断，埋伏在仓库里的人多半另有所图。",
-          "Conflicting Feelings · 事后分析",
-          "队友的推测"
-        ]
+    ],
+    "sam": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "故乡与童年",
+        "body": "Sam 出生在远郊附近的一个小村庄，红眼怪来袭时年纪还小，只依稀记得火光和呛得人喘不过气的灰烬味。失去家人后，他被送往北方靠近 Centerio 的一座小城，在孤儿院里和几十个遭遇相似的孩子一起长大。",
+        "src": "Allegiances · 身世",
+        "opt": ""
       },
-      "extraRelations": {
-        "sam-resnick": [
-          [
-            "临近竞技赛",
-            "生日宴 · 酒馆门外",
-            "Sam 觉得小队在竞技赛上的成绩要看队里最弱的那个人能发挥得怎么样。Resnick 听出他指的是自己，心里有些不服气。Sam 拍拍他的背，说自己亲眼见过他的本事，相信他能迈过这道坎。"
-          ]
-        ],
-        "sam-ludwig": [
-          [
-            "游戏的规矩",
-            "Day of Reprieve · 休假选 Ludwig，在阅览室触发桌下的情节，营地游戏轮到 Edwin 时选色欲",
-            "Ludwig 说起阅览室里的私事，没提当时和他在一起的是谁。Edwin 还想往下问，Sam 提醒他每人只能问一个问题，Resnick 也立刻表示赞同。"
-          ]
-        ]
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "故乡与童年",
+        "body": "那几年骑士团以 Centerio 为临时据点，抵御北方的红眼怪部落，也出钱资助这所孤儿院。Sam 小时候很喜欢看士兵从附近经过，有他们在就觉得安心。院里的孩子都很仰慕这些士兵，长大些也开始练武。",
+        "src": "Allegiances · 身世",
+        "opt": ""
+      },
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "入团的心愿",
+        "body": "Sam 一到年纪就报名参加了骑士团的训练。据他所知，跟他在孤儿院一起长大的孩子大多也报了名。他希望百姓见到自己时能像他小时候见到士兵那样安心，尤其不愿看到别的村子遭遇和故乡一样的灾祸。",
+        "src": "Allegiances、生日宴 · 身世与志向",
+        "opt": ""
+      },
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "入团的心愿",
+        "body": "Sam 很少向队友讲起这些往事。在他看来，既然已经立誓把一生献给骑士团，过去的身世就不再要紧。团里有成千上万和他经历相仿的士兵，他想靠自己的本事脱颖而出，把破晓竞技赛看作最好的晋升机会。",
+        "src": "Allegiances、生日宴 · 身世与志向",
+        "opt": ""
+      },
+      {
+        "id": 4,
+        "sec": "生平",
+        "title": "加入 57-H 小队",
+        "body": "小队刚成立时，Edwin 一开口就拿 Sam 的个头说笑，挨了他一脚。Resnick 和队长 Garret 起初都担心 Sam 和大家合不来。几周下来，Resnick 渐渐习惯了他直来直去的脾气，私下跟他学步法时，还发现他教起人来颇有耐心。",
+        "src": "辞书 · Sam、遇见 Sam",
+        "opt": ""
+      },
+      {
+        "id": 5,
+        "sec": "生平",
+        "title": "生日宴与夜巡",
+        "body": "临近破晓竞技赛，Sam 每天除了照常当值，早晚还要各练一场。Edwin 过生日那天，他惦记着晚上的训练，尽了兴便提前告辞。在门外巡逻的 Jayden 听说他连这天也照常练武，很佩服他的自律。",
+        "src": "生日宴 · 离席与酒馆门外的谈话",
+        "opt": ""
+      },
+      {
+        "id": 6,
+        "sec": "生平",
+        "title": "生日宴与夜巡",
+        "body": "次日 Garret 肯定了 Sam 提早离席的做法，给全队加排夜巡时却也算上了他。Resnick 看得出 Sam 在生他们几个的气，也知道他更愿意把晚上的空闲留给练武。",
+        "src": "The Shard of Gluttony · 生日宴翌日，分派勤务",
+        "opt": ""
+      },
+      {
+        "id": 7,
+        "sec": "外貌与体格",
+        "title": "身形",
+        "body": "Sam 是一头褐毛郊狼，个子不高，身形精瘦。初次交手的人常常小看他，Resnick 觉得他尤其爱看这些对手发现自己看走了眼时的表情。",
+        "src": "辞书 · Sam",
+        "opt": ""
+      },
+      {
+        "id": 8,
+        "sec": "性格与习惯",
+        "title": "加练",
+        "body": "小队里数 Sam 最守纪律。据室友 Ludwig 说，队长给他放了一整天假，他也打算照常训练。Sam 喜欢夜里凉快又安静的庭院，宁愿在木桩旁点盏灯一直练到睡前，也不大愿意去酒馆凑热闹。Resnick 佩服他的毅力，偶尔也嫌他太认真，衬得其他几个人都在偷懒。",
+        "src": "Conflicting Feelings · 休假安排｜Hunted · 庭院｜Day of Reprieve · 营火旁",
+        "opt": ""
+      },
+      {
+        "id": 9,
+        "sec": "性格与习惯",
+        "title": "加练",
+        "body": "有天早上，Resnick 在庭院里发现 Sam 还睡在木桩旁。Garret 得知后不准他再练到深夜，Sam 难得争辩了几句，坚持说自己知道什么时候该停。队长仍要求他往后加练都得听从安排。",
+        "src": "The Shard of Sloth · 庭院与医务室",
+        "opt": ""
+      },
+      {
+        "id": 10,
+        "sec": "性格与习惯",
+        "title": "骑士团月报",
+        "body": "Sam 常去图书馆读骑士团每月公布的战绩，尤其佩服指挥官 Brigham 有一次调动了几百支小队，直到出击前都没让红眼怪察觉。讲完这一仗，他还想接着讲去年的战事，Edwin 赶紧打断了他。",
+        "src": "Arrival · 谈起指挥官",
+        "opt": ""
+      },
+      {
+        "id": 11,
+        "sec": "性格与习惯",
+        "title": "搭帐篷",
+        "body": "Sam 没怎么钓过鱼，Resnick 看得出他也想试试。Sam 放心不下 Edwin 一个人搭帐篷，坚持留在营地帮忙。两人争得差点动起手来，最后一起在营火四周搭好了帐篷。",
+        "src": "Day of Reprieve · 河边营地",
+        "opt": ""
+      },
+      {
+        "id": 12,
+        "sec": "性格与习惯",
+        "title": "营火旁的规矩",
+        "body": "Edwin 提议玩真心话大冒险时，Sam 本想早点回帐篷睡觉，是最后一个答应参加的。坐下后，他把提问和转酒瓶的规矩复述了一遍，请 Edwin 确认自己理解得对不对。",
+        "src": "Day of Reprieve · 游戏开始前",
+        "opt": ""
+      },
+      {
+        "id": 13,
+        "sec": "性格与习惯",
+        "title": "营火旁的规矩",
+        "body": "在营地玩真心话大冒险时，Resnick 要 Sam 嚼一会儿麦秆，递给他的是自己已经嚼了大半天的那根。Sam 一口咬断了一截，Resnick 赶忙教他用牙齿轻轻地蹭。Sam 虽嫌味道古怪，还是照约定嚼了下去，等他把麦秆还给 Resnick，上面已经满是牙印。",
+        "src": "Day of Reprieve · 营地游戏轮到 Resnick 时不干预",
+        "opt": "轮到 Resnick 时不干预"
+      },
+      {
+        "id": 14,
+        "sec": "性格与习惯",
+        "title": "营火旁的提问",
+        "body": "Sam 一直好奇 Edwin 靠那点军饷怎么能常去酒馆，玩真心话大冒险时便问起他的钱从哪儿来，Resnick 也想起几人一起喝酒常由 Edwin 请客。Sam 没想到 Edwin 家里这么富裕，做生意的父母每月托人捎来的金币多得花不完。",
+        "src": "Day of Reprieve · 轮到 Sam 时不干预",
+        "opt": "轮到 Sam 时不干预"
+      },
+      {
+        "id": 15,
+        "sec": "性格与习惯",
+        "title": "营火旁的提问",
+        "body": "Sam 刚提起 Lance 的名字，Edwin 就主动说起了酒馆里的私事，还提醒他每人只能问一个问题。Ludwig 觉得 Sam 连问题都没问出口，照规矩还可以接着问。Sam 想知道 Edwin 觉得队长长得怎么样。Edwin 承认 Garret 很英俊，又说自己更喜欢爱玩闹的人。",
+        "src": "Day of Reprieve · 营地游戏",
+        "opt": "轮到 Sam 时施加色欲影响"
+      },
+      {
+        "id": 16,
+        "sec": "性格与习惯",
+        "title": "营火旁的提问",
+        "body": "Sam 倒觉得队长也很会开玩笑。就在上星期，Edwin 夸口说一口气做一百个俯卧撑很容易，队长便让他多做了五十个。",
+        "src": "Day of Reprieve · 营地游戏",
+        "opt": "轮到 Sam 时施加色欲影响"
+      },
+      {
+        "id": 17,
+        "sec": "能力与特长",
+        "title": "弓与长枪",
+        "body": "Resnick 觉得 Sam 射箭已经百发百中，用不着再练准头。Sam 说自己练的是站姿，希望每次拉弓都能自然而然地站对位置。长枪虽不是 Sam 最喜欢的兵器，他用起来也很熟练，连惯用长枪的 Resnick 都很难找到空当。",
+        "src": "Allegiances · 庭院练习｜Day of Reprieve · 河边对练",
+        "opt": ""
+      },
+      {
+        "id": 18,
+        "sec": "能力与特长",
+        "title": "近身格斗",
+        "body": "Sam 跟着 Garret 学会了利用自己个子小、动作快的优势。跟高出自己一大截的 Edwin 对练时，他一闪身避开迎面的一拳，趁 Edwin 露出空当，俯身扫他的腿。",
+        "src": "Conflicting Feelings · 庭院对练",
+        "opt": "观看 Edwin 和 Sam 对练"
+      },
+      {
+        "id": 19,
+        "sec": "能力与特长",
+        "title": "以小搏大",
+        "body": "Resnick 向 Sam 请教怎么对付力气比自己大的对手，Sam 便取来两杆练习用的长枪，先陪他复习怎样用枪把对手挡在远处。除了步法和招式，他还教了 Resnick 一招对付 Edwin 时常用的激将法。只要把 Edwin 惹急了，他就会一心抢攻，露出破绽。",
+        "src": "Allegiances · 庭院里的长枪对练",
+        "opt": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Resnick 队友、对练搭档",
+        "body": "Sam 欣赏 Resnick 的坦率，尤其喜欢他一发现问题就动手解决的脾气。两人常一起练近身格斗，Sam 看得出 Resnick 防守时露出的破绽少了，教他练步法时也能指出哪些步子可以省下来。",
+        "src": "Conflicting Feelings · 对练安排｜Hunted · 夜练｜Allegiances · 谈心",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Resnick 队友的疑虑",
+        "body": "Sam 觉得 Resnick 近来的言行有些异样，虽说还拿不出凭据，他也相信自己的直觉。想到朋友正为哥哥的事烦恼，Sam 没再追问，还向 Resnick 道了歉，说自己不该挑这个时候谈这些。",
+        "src": "Allegiances · 庭院长谈",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Resnick 临近竞技赛",
+        "body": "Sam 觉得小队在竞技赛上的成绩要看队里最弱的那个人能发挥得怎么样。Resnick 听出他指的是自己，心里有些不服气。Sam 拍拍他的背，说自己亲眼见过他的本事，相信他能迈过这道坎。",
+        "src": "生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Edwin 队友、对练搭档",
+        "body": "Edwin 的力气比 Sam 大得多，Sam 就利用他那副急脾气，对练时故意说几句话激他，让他急着出招，露出破绽。",
+        "src": "Allegiances · 对付大个子的诀窍",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Edwin 激将法",
+        "body": "Edwin 笑话 Sam 没胆量参加游戏，Sam 听出他在用激将法，还是答应了。见 Edwin 吃了一惊，Sam 笑他连平时对练都猜不透自己的招数，出了练武场也一样。",
+        "src": "Day of Reprieve · 营火旁",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Ludwig 室友、队医",
+        "body": "队友心情不好时，Sam 觉得室友 Ludwig 比自己更懂得怎样开解人。围着营火玩游戏时，Edwin 追着 Ludwig 问个不停，Sam 便提醒 Edwin，照规矩每人只能问一个问题。",
+        "src": "Hunted · 两人的房间｜Allegiances · 屋顶｜Day of Reprieve · 营火旁",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Ludwig 两种判断",
+        "body": "Sam 记得自己倒下前还在练箭，拉弓拉得两臂发酸。Ludwig 检查后同意他照常出勤，推测他只是在练习间隙累得睡着了，Sam 一直不认同这个说法。",
+        "src": "The Shard of Sloth · 医务室",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Ludwig 游戏的规矩",
+        "body": "Ludwig 说起阅览室里的私事，没提当时和他在一起的是谁。Edwin 还想往下问，Sam 提醒他每人只能问一个问题，Resnick 也立刻表示赞同。",
+        "src": "Day of Reprieve · 休假选 Ludwig，在阅览室触发桌下的情节，营地游戏轮到 Edwin 时选色欲",
+        "opt": "休假选 Ludwig，阅览室桌下分支，营地游戏轮到 Edwin 时选色欲",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Russel 队友的哥哥、上级",
+        "body": "Sam 从 Russel 军装上的白色点缀和胸前的指挥绶带认出他已经完成了进阶训练。他很想知道 Russel 受过哪些训练、怎样一路升到现在的职位，又怕当面打听上级的私事有失礼数，就托 Resnick 帮忙问问。",
+        "src": "Arrival · 军装与绶带",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "Boris Edwin 的酒友",
+        "body": "Boris 追问 Sam 常去哪家酒馆，Sam 只说自己喜欢清静，大半时间都花在训练上。对方拿他的个头说笑，他也懒得理会，听到 Boris 说跟 Edwin 聊过他们对练的事才有了兴趣。",
+        "src": "生日宴 · 吧台边",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "Boris 酒桌上的胜负",
+        "body": "Boris 说 Sam 对练时从没赢过 Edwin。Sam 连着问了几次 Edwin 的原话，等 Boris 转头叫酒就起身去找 Edwin。",
+        "src": "生日宴 · 吧台边的谈话",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 31,
+        "sec": "人际关系",
+        "title": "Jayden 57-J 的巡逻兵",
+        "body": "Sam 想在生日宴后留点时间练武，喝酒也很节制。值夜的 Jayden 好奇他怎么在最热闹的时候就要走，听了他的打算还夸他尽职，Sam 朝他点了点头才离开。",
+        "src": "生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 32,
+        "sec": "人际关系",
+        "title": "Garret 队长",
+        "body": "Sam 看得出 Resnick 训练时心不在焉，觉得要帮朋友解开心结，还是队长比自己在行。他很佩服 Garret 总能察觉部下的心事。",
+        "src": "生日宴 · 门外谈心",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 33,
+        "sec": "人际关系",
+        "title": "Garret 离席的时间",
+        "body": "Garret 说 Sam 提前离席的决定是对的，也提醒他，队里任何一个人的举动都会影响整支小队的声誉。",
+        "src": "The Shard of Gluttony · 翌日训话",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 34,
+        "sec": "人际关系",
+        "title": "Gunther 间接关联 · 巡逻",
+        "body": "Sam 和 Resnick 同在 57-H 轮值，队长准许 Resnick 恢复巡逻时就把原先排给 Sam 的早班交给了他，另给 Sam 安排了差事。",
+        "src": "What Really Lies Within · 早班",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 35,
+        "sec": "人际关系",
+        "title": "Gunther 队友的推测",
+        "body": "Edwin 说士兵随身带不了几个钱，抢劫平民容易得多。照 Sam 的推断，埋伏在仓库里的人多半另有所图。",
+        "src": "Conflicting Feelings · 事后分析",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
       }
-    },
-    "garret": {
-      "name": "Garret",
-      "summary": "Garret 在当上 57-H 小队的队长之前，曾在首都的骑士团本部担任教官。",
-      "species": "白狼",
-      "role": "队长",
-      "unit": "57-H 小队",
-      "detail": [
-        "年龄",
-        "年近四十"
-      ],
-      "accent": "#b1cbea",
-      "light": "#375979",
-      "intro": [
-        "Garret 是破晓骑士团 57-H 小队的队长，早年曾在首都的骑士团本部担任教官。他申请带队时一心想把年轻人训练成能上战场的士兵。几年下来，看着部下慢慢成长，他越来越喜欢这份差事，也不像当兵时那样盼着放假了。",
-        "Garret 喜欢把哨所收拾得整整齐齐。队员们吵闹起来，他只要抬一抬手，大家就会安静下来。他记得自己年轻时在上司面前也很拘谨，总觉得当年带他的那位队长比他严厉得多。"
-      ],
-      "src": "辞书 · Garret｜Hunted · 要塞旧事｜Bath · 带队的感受｜Conflicting Feelings · 医务室｜Unlikely Alliances · 敬称",
-      "notes": [
-        [
-          "队长的鼻子",
-          "Resnick 做饭时喜欢换着用厨房里的香料，想试试能不能瞒过队长的鼻子，至今每次都让 Garret 闻了出来。",
-          "辞书 · Garret"
-        ],
-        [
-          "葡萄酒",
-          "Garret 当兵时常喝麦酒，如今更喜欢葡萄酒，尤其偏爱 Heirdall 附近一个村庄出产的酒，在别处很难买到。他觉得品酒的乐趣有一半在闻香，教 Resnick 先慢慢吸气，分辨出几种不同的香味，再趁着香气还在时抿上一口。",
-          "Unlikely Alliances · 品酒"
-        ],
-        [
-          "哨所里的闲暇",
-          "队员轮休时，Garret 常要顶班，还得处理哨所的文书。Resnick 见他每天只有泡澡时能歇上不到一小时，便问他什么时候能放假。Garret 说自己通常跟全队一起休假，偶尔独自外出办事也能清闲几天。",
-          "Bath · 休息日"
-        ],
-        [
-          "冬天的热水澡",
-          "入了秋，天气还热，Garret 披着一身厚毛，喝上几口葡萄酒就更热了。他盼着冬天早点来，觉得天冷时泡个热水澡跟盛夏洗冷水浴一样舒服。",
-          "Conflicting Feelings · 泡澡｜Unlikely Alliances · 秋日的暑气"
-        ],
-        [
-          "士兵的仪态",
-          "Garret 要求士兵即使受了伤也尽量在人前保持镇定，因为要是连士兵都慌了神，指望他们保护的百姓也会跟着害怕。",
-          "Bath · 士兵的仪态",
-          "指挥官问起 Resnick 在前线突然倒下的事，Garret 很自豪地说，队员们照着平时操练的办法掩护 Resnick 撤离，还守住了阵地。",
-          "Bath · 指挥官问起突袭的经过"
-        ]
-      ],
-      "extra": [
-        [
-          "村里的旧相识",
-          "Conflicting Feelings · 浴室往事｜Unlikely Alliances · 饮酒后未对 Garret 施加影响",
-          "Garret 很少谈起入团前的生活，有一次见 Resnick 害羞，想起了村里的一头年轻灰狼。那时 Garret 刚成年，村里的年轻人常去一座旧农场的废谷仓，他和那头灰狼也曾在那里有过一段亲密往来。",
-          "后来 Resnick 又问起那头灰狼，Garret 说两人勉强算得上朋友，平日很少交谈，有好一阵子他连对方的名字都不知道。Garret 渐渐发觉那头灰狼很温柔，只是当时还不懂得珍惜。"
-        ],
-        [
-          "部下的私事",
-          "Unlikely Alliances · 饮酒时对 Garret 选择色欲",
-          "Garret 提起浴室里的事，说到一半便向 Resnick 道了歉。他很疼爱手下这几个年轻人，觉得自己身为队长，有责任教他们当好士兵，但不该过问他们的私事。"
-        ],
-        [
-          "训练时的疲态",
-          "Unlikely Alliances · 饮酒时对 Garret 选择懒惰",
-          "Edwin 为了筹办生日宴接连几天晚归，一再保证不会耽误正事。Garret 看出他训练时没什么精神，私下跟 Resnick 说，再这么忙上几天，自己就得罚得重一些了。"
-        ],
-        [
-          "西北边境",
-          "Hunted · Hillpeak 要塞",
-          "Garret 刚到骑士团本部当教官时，几支红眼怪的队伍在西北边境四处劫掠，连教官也接到了增援的调令。他随军在 Hillpeak 要塞驻守了两个多星期，期间要塞和附近的村庄都没遇袭。多年后他还记得那段日子过得有多无聊。"
-        ]
-      ],
-      "relations": {
-        "resnick": [
-          "部下",
-          "Garret 知道 Resnick 很在意哥哥怎么看自己，愿意以朋友的身份听他谈心，遇上他不想细说的家事也不会追问。",
-          "Bath · 浴室谈话｜Unlikely Alliances · 办公室",
-          "Resnick 昏迷期间，Garret 写了封信，准备向骑士团本部经验更丰富的医生求助。信封上连地址都写好了，还没来得及寄出，Resnick 就醒了。得知信还在抽屉里，Resnick 松了口气，庆幸哥哥还不知道自己出丑的事。Garret 提醒他，自己的健康远比家人怎么看他要紧。",
-          "What Really Lies Within · 醒后的谈话",
-          "抽屉里的信"
-        ],
-        "edwin": [
-          "部下",
-          "Edwin 换旗时爬上屋顶的木杆，把杆子压断了，自己也差点从屋顶摔下来。Garret 又气他险些摔伤，又气哨所没了地方挂旗，罚他站在屋顶举旗两小时。听 Edwin 夸口说这很容易，Garret 当即改成了六小时。",
-          "辞书 · 队长最严厉的惩罚",
-          "为了让 Edwin 和队友们一起过生日，Garret 给全队放了一天一夜的假，打算自己留下来守哨所。事后他认为 Edwin 虽然没有逼谁喝酒，却出钱买了酒又带头劝酒，理应受罚。",
-          "Unlikely Alliances、生日宴、The Shard of Gluttony · 宴会前后",
-          "全队的假期"
-        ],
-        "ludwig": [
-          "小队的队医",
-          "Garret 知道 Ludwig 不擅长近身搏斗，对练时就教他预判对方的动作，挡住进攻再近身擒抱。碰上个头比自己小的对手，Ludwig 还能利用身高出其不意地制住对方。",
-          "Conflicting Feelings · Garret 与 Ludwig 对练",
-          "Ludwig 没抓牢队长，摔下去时把他压在了身下。Garret 笑着说这样也能制住对手，又提醒 Ludwig，要是对方手里有件兵器，趁他摔倒时刺他一刀就很容易。",
-          "Conflicting Feelings · 训练时转入 Garret 与 Ludwig 的对练",
-          "意外的一招"
-        ],
-        "russel": [
-          "部下的哥哥",
-          "早在认识 Resnick 的几年前，Garret 就见过 Russel，当时两人并未攀谈。Resnick 分到 57-H 后，Garret 想起这件事，出于好奇去查了查，才确认当年见过的新兵正是他的哥哥。",
-          "Hunted · 兄弟俩",
-          "Garret 很欣赏 Russel 对骑士团的忠诚，也见过他在要塞里出丑。Resnick 担心在哥哥面前抬不起头时，Garret 特地讲了这件旧事，劝他别把一次失误看得太重。",
-          "Hunted · 旧事的由来",
-          "新兵的失误"
-        ],
-        "boris": [
-          "间接关联 · 竞技赛",
-          "别的小队传出 57-H 可能失去参赛资格的消息后，Garret 一再提醒队员，事情还没定下来。",
-          "Recovery · Edwin 转述队长的话",
-          "Boris 说自己小队拿到了 57-H 的参赛名额，Edwin 当面反驳他，说 Garret 已经确认他们仍能参赛。",
-          "Tiger Day · 吧台",
-          "队长的答复"
-        ],
-        "jayden": [
-          "57-J 的巡逻兵",
-          "Garret 负责向骑士团汇报 57-H 的情况，遇上牵涉其他小队的事也会亲自找当值的巡逻兵了解经过。",
-          "Tiger Day · Jayden 的见闻",
-          "Jayden 把昏迷的 Resnick 送回哨所后，Garret 留下他问了好一阵。按 Jayden 的说法，两队的队长后来各写了一份报告。",
-          "Tiger Day · 窗边谈话",
-          "两份报告"
-        ],
-        "sam": [
-          "部下",
-          "57-H 刚组建时，Garret 曾担心 Sam 跟其他人合不来，后来还当着全队的面夸他尽责。临近竞技赛，Garret 担心 Sam 练得太勤，到了晚上也顾不上休息。",
-          "辞书 · 遇见 Sam｜The Shard of Sloth · 医务室｜The Shard of Gluttony · 训话",
-          "Garret 不许 Sam 再练到深夜，准他白天跟队友练完后加练，练多少得听队长安排。在 Garret 看来，Sam 一向自律，学会把握分寸应该也不难。",
-          "The Shard of Sloth · 医务室",
-          "队长的安排"
-        ],
-        "gunther": [
-          "间接关联 · 佣兵团",
-          "骑士团留有佣兵团的登记资料，Garret 只要知道团名就能申请查阅，弄清对方的来历。",
-          "Conflicting Feelings · 佣兵团名册",
-          "Resnick 报出「雄角」的名号后，Garret 虽然怀疑这群人没登记过，仍打算查一查。他还要写信提醒附近各处哨所加强戒备，答应在信里隐去 Resnick 的名字。",
-          "Conflicting Feelings · 医务室的口供",
-          "给哨所的信"
-        ]
+    ],
+    "garret": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "入团以前",
+        "body": "Garret 很少谈起入团前的生活，有一次见 Resnick 害羞，想起了村里的一头年轻灰狼。那时 Garret 刚成年，村里的年轻人常去一座旧农场的废谷仓，他和那头灰狼也曾在那里有过一段亲密往来。",
+        "src": "Conflicting Feelings · 浴室往事",
+        "opt": ""
       },
-      "extraRelations": {}
-    },
-    "russel": {
-      "name": "Russel",
-      "summary": "Russel 是 Resnick 的哥哥，小时候兄弟俩常拿木剑玩打仗。",
-      "species": "灰狼",
-      "role": "军人",
-      "unit": "破晓骑士团",
-      "family": "Resnick 的哥哥",
-      "accent": "#c1b5e6",
-      "light": "#675098",
-      "intro": [
-        "Russel 比弟弟 Resnick 大几岁，兄弟俩在一个几乎全是狼的小村子里长大。小时候两人常拿木剑玩打仗，一个扮骑士团的士兵，一个扮敌人。他们还约好了一套握手暗号，连尾巴都得跟着动。",
-        "在 Resnick 看来，兄弟俩小时候都贪玩，做事又容易冲动，这点多半随了父亲。Russel 离家加入破晓骑士团时，Resnick 年纪还小，总盼着收到哥哥的来信，读一读他在外立功的故事。后来 Resnick 自己也加入了骑士团。"
-      ],
-      "src": "辞书 · Russel、破晓骑士团｜Day of Reprieve · 河边与营火",
-      "notes": [
-        [
-          "家书",
-          "母亲接连两封信都在向 Russel 打听弟弟的近况，Russel 便催 Resnick 得空给家里写封信。他自己也承认，刚当兵那会儿没怎么往家写信。",
-          "Arrival · 兄弟叙旧",
-          "Resnick 以前常在信里跟哥哥聊起队友，近来却连家信也少了。得知弟弟已经在康复，Russel 就没把他在前线昏倒的事告诉父母，免得他们担心。",
-          "Arrival · 母亲的来信"
-        ],
-        [
-          "父亲的手艺",
-          "订做武器的人多了，父亲把村里的铁匠铺翻修了一遍，铺里有了两座铁砧，还开始雇人帮忙。Russel 离家多年，一压低嗓子，仍能学出父亲当年嫌他们不会打铁的口气。",
-          "Arrival · 铁匠铺"
-        ],
-        [
-          "首都的街市",
-          "Russel 刚入团时，花了些日子才习惯身边有这么多不同族类的人。如今他很喜欢首都街上商人和军人来来往往的热闹，还劝弟弟去参加破晓竞技赛时抽空逛逛。",
-          "Day of Reprieve · 河边"
-        ],
-        [
-          "跟父亲去钓鱼",
-          "父亲从前常带两个儿子去河边钓鱼，Russel 离家后就只剩 Resnick 陪父亲去了。多年后兄弟俩跟小队去露营，Russel 最先提议趁早去河边钓鱼。",
-          "辞书 · 与父亲一起钓鱼｜Day of Reprieve · 露营"
-        ],
-        [
-          "母亲烤的培根",
-          "有一回父亲准备钓鱼时弄掉了一包母亲烤的培根，扑过去想捡，连人带培根一起滚下岩石，掉进了河里。年幼的 Russel 连忙跳下去救他。父亲没受伤，让两个儿子四处找那包培根，兄弟俩一直没找着。",
-          "辞书 · 父亲与培根｜Day of Reprieve · 河边"
-        ]
-      ],
-      "extra": [
-        [
-          "进阶训练之后",
-          "Arrival · 职务与去向",
-          "Russel 对学术研究和战术都没多大兴趣，也拿不准自己能不能当好小队长，完成进阶训练后便选了军事部门。他刚报名参加第一阶段的专项训练，指挥官 Desmond Brigham 就亲自到宿舍来邀他担任随从。Russel 说自己成绩还不错，但能得到这份差事也有几分运气。",
-          "随行期间，Russel 帮指挥官处理文书、传递信件，出席正式场合时还要替他掌旗、携带武器。他很珍惜跟在指挥官身边学习的机会，也相信有了 Brigham 的举荐，今后在骑士团里晋升的机会会更大。"
-        ],
-        [
-          "临行前",
-          "Allegiances、Fated Encounter · 后续剧情",
-          "Russel 奉命搜过弟弟的房间，也向哨所里的人打听过他的表现。他希望指挥官的疑虑是多余的，汇报时也向指挥官打听，万一猜测属实，骑士团会怎样处置 Resnick。"
-        ]
-      ],
-      "relations": {
-        "resnick": [
-          "弟弟",
-          "听 Resnick 说留在农场也不错，Russel 有些意外。弟弟从小见了什么新鲜事都想试试，Russel 觉得他真留在村里，多半很快就会嫌闷。他自己怀念农场的日子，也很珍惜随骑士团四处走走、沿途帮助别人的机会。",
-          "Day of Reprieve · 营火",
-          "Resnick 从小就爱把不该留的东西藏在床垫下，到了哨所还没改掉这个习惯。Russel 从床垫下摸出那本书时，光凭藏书的地方就知道弟弟有事瞒着他。",
-          "Bath · 休假选 Ludwig 后的两种藏书分支"
-        ],
-        "edwin": [
-          "弟弟的室友",
-          "Russel 觉得弟弟这位虎朋友很有意思，看小队训练时尤其留意到 Edwin 的个头和 Sam 干净利落的动作。听说是弟弟让 Edwin 背着大剑来露营，Russel 也觉得出门在外谨慎些好。",
-          "Bath · 谈及 Edwin｜Day of Reprieve · 出发与河边",
-          "听 Russel 说起自己常和 Edwin 去酒馆喝酒，Resnick 以为两人的私事传了出去。哥哥问他是不是爱上了酒馆里做皮肉生意的人，Resnick 有些意外。",
-          "Bath · 休假选 Edwin 后"
-        ],
-        "ludwig": [
-          "弟弟的队医",
-          "露营时，Russel 和同样喜欢清静的 Ludwig 一起陪 Resnick 去河边钓鱼。Russel 劝弟弟趁着去首都参赛多逛逛，Ludwig 提醒他训练和比赛都排得很紧，Russel 也同意要先顾好公务。",
-          "Day of Reprieve · 河边"
-        ],
-        "boris": [
-          "间接关联 · 竞技赛",
-          "看过弟弟和队友的训练，Russel 觉得他们在竞技赛上有机会走得很远。Resnick 上回去首都看比赛还是小时候，Russel 希望弟弟这次去参赛能抽空好好逛逛。",
-          "Day of Reprieve · 谈起首都",
-          "Russel 从酒馆里听说弟弟常和 Edwin 来喝酒，还去过后屋，担心他对店里的人动了真感情。Resnick 起初以为是 Boris 说漏了嘴，转念一想，又觉得以 Boris 的性子不会把那天的事告诉别人。",
-          "Bath · 休假选 Edwin，且 Boris 实际加入后"
-        ],
-        "jayden": [
-          "间接关联 · 家乡",
-          "Russel 老家那个小村子里，住的几乎全是狼。他刚入团时也和弟弟一样，花了些日子才习惯身边有这么多不同族类的人。",
-          "Day of Reprieve · 河边谈家乡",
-          "疲兵酒馆里有位狐姑娘把 Russel 错认成了弟弟，聊起来他才知道 Resnick 和 Edwin 是这里的常客。他向弟弟问起酒馆的事，Resnick 担心 Jayden 把那天的私事说了出去。",
-          "Bath · 休假选 Edwin，且 Jayden 实际加入后"
-        ],
-        "garret": [
-          "弟弟的队长",
-          "Russel 刚入伍时曾随队增援西北边境的 Hillpeak 要塞，当时接到调令的还有 Garret 等总部教官。",
-          "Hunted · 西北边境",
-          "部队准备撤离时，Garret 亲眼见到 Russel 被一根粗绳吊在要塞的过道下，周围站满了看热闹的士兵。Garret 听说 Russel 本想捉弄同伴，结果把自己吊了起来，具体经过他也不清楚。",
-          "Hunted · Garret 的回忆",
-          "要塞里的传闻"
-        ],
-        "sam": [
-          "弟弟的队友",
-          "同伴约 Sam 下河游泳，他还惦记着留在岸上练枪。Russel 觉得难得有机会全队一起玩，便答应等做饭时再陪他练。后来两人拿起长矛切磋，队友们围在一旁，看着 Russel 好几次占了上风。",
-          "Day of Reprieve · 河边"
-        ],
-        "gunther": [
-          "间接关联 · 佣兵的名声",
-          "Resnick 拿哥哥的差事开玩笑时，Russel 提醒他留意自己的言辞，免得旁人听了以为他不尊重长官。",
-          "Arrival · 兄弟谈军职",
-          "Russel 的长官 Brigham 读过遇袭报告，认为正派的佣兵团绝不会对破晓骑士团的士兵动武。他说起那伙人时，刚说出“佣兵”就改口叫他们“强盗”。",
-          "Bath · 指挥官谈及袭击",
-          "长官的用词"
-        ]
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "入团以前",
+        "body": "后来 Resnick 又问起那头灰狼，Garret 说两人勉强算得上朋友，平日很少交谈，有好一阵子他连对方的名字都不知道。Garret 渐渐发觉那头灰狼很温柔，只是当时还不懂得珍惜。",
+        "src": "Unlikely Alliances · 饮酒时谈起故乡",
+        "opt": "饮酒时不对 Garret 施加影响"
       },
-      "extraRelations": {}
-    },
-    "boris": {
-      "name": "Boris",
-      "summary": "Boris 是 57-J 小队的代理队医，作战时负责持盾。",
-      "species": "野猪",
-      "role": "代理队医",
-      "unit": "57-J 小队",
-      "detail": [
-        "作战职责",
-        "持盾手"
-      ],
-      "accent": "#e5a092",
-      "light": "#984238",
-      "intro": [
-        "Boris 是破晓骑士团 57-J 小队的代理队医，作战时负责持盾。疲兵酒馆的常客都熟悉他的大嗓门，喝到兴头上，他的笑声能盖过周围几桌人的谈话。",
-        "Resnick 和 Boris 打过几次交道，印象里的 Boris 多半是醉醺醺的。听别的士兵夸他医术好，Resnick 很难想象这位酒客给人看伤的样子。"
-      ],
-      "src": "辞书 · Boris｜Tiger Day · 吧台与窗边｜生日宴 · 两位队医",
-      "notes": [
-        [
-          "酒量",
-          "Boris 至今保持着疲兵酒馆连喝麦酒不吐的纪录。Edwin 试了好几回都没能打破，Resnick 已经记不清听他抱怨过多少次了。两人约好在 Edwin 的生日宴上再比一场，宴会还没开始，拿来打赌的酒就加了好几回。",
-          "辞书 · Boris｜Allegiances · Edwin 订下酒馆"
-        ],
-        [
-          "休假时的军装",
-          "Alec 队长建议大家休假时也穿军装，Boris 嫌大热天穿厚布甲太闷，难得放一天假，总想穿得凉快些。",
-          "Allegiances · 酒馆外的告示"
-        ],
-        [
-          "训练之余",
-          "Boris 在酒馆里常碰到 Resnick，偶尔也见得到 Ludwig，很少见到 Sam。听说 Sam 把大半时间都花在训练上，Boris 劝他再忙也该抽空喝一杯，还拿他的个头开玩笑，说他想在对练时赢过 Edwin 得靠点运气。",
-          "生日宴 · 吧台边的 Sam"
-        ],
-        [
-          "盾牌与蹄子",
-          "据 Boris 说，骑士团的持盾手大多是熊。他常拿自己举例，说野猪的力气也不比熊小。",
-          "生日宴 · 吧台边的谈话",
-          "Boris 平时跟同队的野牛 Darwen 对练。照他的说法，Darwen 抡起最大的一把剑往盾上连劈，累得直喘气时，Boris 的一双蹄子在沙地上才往后挪了三英寸。",
-          "生日宴 · 选 Edwin 共度休假日且 Boris 未加入两人"
-        ]
-      ],
-      "extra": [
-        [
-          "酒馆外的争执",
-          "Tiger Day · Boris 分支",
-          "在酒馆外跟 Resnick 交手后，Boris 承认自己小看了这位敢还手的长枪手，也为失手推倒他、害他撞伤肩膀道了歉。Resnick 请他别再回酒馆传闲话，他只答应考虑一下。"
-        ],
-        [
-          "两队的名额",
-          "Tiger Day、Allegiances · 竞技赛",
-          "57-J 原本要留下守城，直到 57-H 在突袭中出了意外才接到参赛通知。Boris 以为 57-J 顶替了 57-H，还说得谢谢 Resnick 让出名额。后来听说 57-H 仍能参赛，他才承认自己猜错了。"
-        ]
-      ],
-      "relations": {
-        "jayden": [
-          "队友、巡逻搭档",
-          "Boris 对临时改成两人一组巡街颇有怨言，巴不得能像 57-H 那样放一天假。他和 Jayden 排到同一班时，两人约好在疲兵酒馆外碰头。",
-          "Tiger Day · 吧台、巡逻前的约定",
-          "Edwin 过生日那晚本该由 Boris 巡街。听说寿星请客，酒管够，Boris 扬言要喝到 Edwin 后悔，还特地去找 Alec 队长和 Jayden 商量换班的事。据 Jayden 说，Boris 就差开口求他们了。",
-          "Allegiances、生日宴 · 酒馆门外"
-        ],
-        "edwin": [
-          "好友、酒友",
-          "Boris 夸 Edwin 是个好兵，休假时也懂得尽兴。两人喝酒时，Edwin 常跟他聊起小队里的趣事，Boris 见了 Sam 就拿 Edwin 说的对练结果逗他。",
-          "Allegiances · 订酒｜生日宴 · 和 Sam 闲聊",
-          "Boris 替喝醉酒摔伤了脸的 Edwin 看过一次伤，说他喊起疼来和 Resnick 一样难伺候。",
-          "Tiger Day · Boris 分支"
-        ],
-        "resnick": [
-          "酒馆里的熟人",
-          "Edwin 常在 Boris 面前夸室友，Boris 见了 Resnick，觉得他没有 Edwin 说的那么勇敢，当着 Edwin 的面也照样拿 Resnick 的糗事开玩笑。",
-          "Tiger Day · 吧台",
-          "Boris 发现 Resnick 伤的是平时使剑的那条胳膊，担心肌肉僵硬后连长枪也握不稳。推拿前，他嫌 Resnick 嘴里的麦秆碍事，顺手收进口袋，治完伤又掏出来扔还给他。",
-          "Tiger Day · Boris 分支"
-        ],
-        "ludwig": [
-          "另一队的队医",
-          "Boris 替 57-H 的队员看过伤，觉得 Ludwig 每天跟这群人打交道，得有相当好的耐心。",
-          "Tiger Day · 酒馆外｜生日宴 · 两位队医",
-          "Ludwig 说芦荟很快就能补上，Boris 觉得这位同行太乐观，待人也太和气。Boris 还想打听几件 Edwin 的糗事，好留着取笑这位酒友，一连串问题问下来，Ludwig 几乎插不上话。",
-          "生日宴 · 选 Edwin 共度休假日且 Boris 未加入两人"
-        ],
-        "russel": [
-          "间接关联 · 竞技赛",
-          "Boris 一直盼着 57-J 能在破晓竞技赛上露一手，说起 57-H，最关心的就是他们还在不在参赛名单上。",
-          "Tiger Day · 参赛资格｜Allegiances · 告示前",
-          "听哥哥提起疲兵酒馆，Resnick 一度怀疑是 Boris 说出了那天的私事，想想又觉得 Boris 那么好面子，多半不愿提起。",
-          "Bath · 仅限 Boris 实际加入后"
-        ],
-        "garret": [
-          "间接关联 · 竞技赛",
-          "Edwin 告诉 Boris，Garret 说 57-H 仍有参赛资格。Boris 还是认定自己小队突然拿到名额，跟对方能不能参赛有关系。",
-          "Tiger Day · 吧台",
-          "得知两支小队都能上场，Boris 才当着 Resnick 的面改了口，说 57-J 拿到的应该是别队的名额。",
-          "Allegiances · 酒馆外",
-          "后来的名单"
-        ],
-        "sam": [
-          "酒友的队友",
-          "Boris 很少在疲兵酒馆见到 Sam，听说他把大半时间花在训练上，就劝他再忙也该喝一杯放松放松。Boris 还伸手捏了捏 Sam 的胳膊，猜他平时练的是射箭。",
-          "生日宴 · 吧台边"
-        ],
-        "gunther": [
-          "间接关联 · 交手",
-          "说起自己持盾的本事，Boris 爱拿平时跟同队野牛 Darwen 的对练举例，细数 Darwen 拿重剑连砍了多少下，自己又只退了多远。",
-          "生日宴 · 两位队医谈训练",
-          "Boris 听说 Resnick 被人发现时一丝不挂，身上却几乎没有伤，便拿自己当队医的经验作担保，断言 Resnick 在遇袭这件事上撒了谎。",
-          "Allegiances · 未请 Boris 治肩时",
-          "酒馆里的传闻"
-        ]
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "西北边境",
+        "body": "Garret 刚到骑士团本部当教官时，几支红眼怪的队伍在西北边境四处劫掠，连教官也接到了增援的调令。他随军在 Hillpeak 要塞驻守了两个多星期，期间要塞和附近的村庄都没遇袭。多年后他还记得那段日子过得有多无聊。",
+        "src": "Hunted · Hillpeak 要塞",
+        "opt": ""
       },
-      "extraRelations": {
-        "boris-resnick": [
-          [
-            "再见时的问候",
-            "Allegiances · Boris 替 Resnick 治过肩伤",
-            "再见面时，Boris 得意地问 Resnick，经他这么一治，肩膀是不是好利索了。Resnick 提醒他，当初推伤自己的也是他。"
-          ],
-          [
-            "后房的客人",
-            "Allegiances · Boris 治过肩伤但未加入",
-            "Boris 以为那天和 Resnick 一起待在酒馆后房的是个姑娘。Resnick 本想解释，后来觉得让 Boris 奚落几句也好，就没提 Edwin 的名字。"
-          ]
-        ]
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "出任队长",
+        "body": "完成训练后，Garret 申请带队，一心想把年轻人训练成能上战场的士兵。几年下来，看着部下慢慢成长，他越来越喜欢这份差事，也不像当兵时那样盼着放假了。",
+        "src": "Bath · 带队的感受",
+        "opt": ""
+      },
+      {
+        "id": 4,
+        "sec": "生平",
+        "title": "前线作战",
+        "body": "Resnick 第一次上战场便突然失去知觉，事后的检查也没能查明原因。向指挥官 Brigham 讲起那次突袭时，Garret 很自豪地说，队员们照着平时操练的办法掩护 Resnick 撤离，还守住了阵地。",
+        "src": "Bath · 指挥官问起突袭的经过",
+        "opt": ""
+      },
+      {
+        "id": 5,
+        "sec": "生平",
+        "title": "追查佣兵",
+        "body": "Resnick 在仓库遇袭后，Garret 听取了他的口供，又向他仔细打听了几名佣兵的相貌。向指挥官汇报时，他特地提到这份口供帮了忙。据他估计，即使这群人已经逃出 Heirdall，沿途小村庄的哨所也该贴上他们的画像了。",
+        "src": "Conflicting Feelings · 医务室的口供｜Bath · 通缉令",
+        "opt": ""
+      },
+      {
+        "id": 6,
+        "sec": "生平",
+        "title": "生日宴前的训练",
+        "body": "Edwin 为了筹办生日宴接连几天晚归，一再保证不会耽误正事。Garret 看出他训练时没什么精神，私下跟 Resnick 说，再这么忙上几天，自己就得罚得重一些了。",
+        "src": "Unlikely Alliances · 饮酒时对 Garret 选择懒惰",
+        "opt": "饮酒时对 Garret 选择懒惰"
+      },
+      {
+        "id": 7,
+        "sec": "生平",
+        "title": "生日宴后的处分",
+        "body": "Edwin 生日宴的第二天，Heirdall 有不少士兵连巡逻都无法照常参加。Garret 认为喝过头的人各自有责，带头劝酒的 Edwin 还得在休息时打扫哨所，赔偿酒馆的损失。家里可以先替他垫钱，往后每一枚金币都得由他亲自挣回来。",
+        "src": "The Shard of Gluttony · 生日宴翌日，队长训话",
+        "opt": ""
+      },
+      {
+        "id": 8,
+        "sec": "生平",
+        "title": "生日宴后的处分",
+        "body": "Garret 给全队加排了夜巡，连提早离席的 Sam 也在内。同一天，他宣布小队已获准在下周动身前往首都，提前为破晓竞技赛做准备。",
+        "src": "The Shard of Gluttony · 分派勤务与出发日期",
+        "opt": ""
+      },
+      {
+        "id": 9,
+        "sec": "性格与习惯",
+        "title": "军纪",
+        "body": "Garret 喜欢把哨所收拾得整整齐齐。队员们吵闹起来，他只要抬一抬手，大家就会安静下来。他记得自己年轻时在上司面前也很拘谨，总觉得当年带他的那位队长比他严厉得多。",
+        "src": "辞书 · Garret｜Conflicting Feelings · 医务室｜Unlikely Alliances · 敬称",
+        "opt": ""
+      },
+      {
+        "id": 10,
+        "sec": "性格与习惯",
+        "title": "士兵的仪态",
+        "body": "Garret 要求士兵即使受了伤也尽量在人前保持镇定，因为要是连士兵都慌了神，指望他们保护的百姓也会跟着害怕。",
+        "src": "Bath · 士兵的仪态",
+        "opt": ""
+      },
+      {
+        "id": 11,
+        "sec": "性格与习惯",
+        "title": "部下的私事",
+        "body": "Garret 提起浴室里的事，说到一半便向 Resnick 道了歉。他很疼爱手下这几个年轻人，觉得自己身为队长，有责任教他们当好士兵，但不该过问他们的私事。",
+        "src": "Unlikely Alliances · 饮酒时对 Garret 选择色欲",
+        "opt": "饮酒时对 Garret 选择色欲"
+      },
+      {
+        "id": 12,
+        "sec": "性格与习惯",
+        "title": "哨所里的闲暇",
+        "body": "队员轮休时，Garret 常要顶班，还得处理哨所的文书。Resnick 见他每天只有泡澡时能歇上不到一小时，便问他什么时候能放假。Garret 说自己通常跟全队一起休假，偶尔独自外出办事也能清闲几天。",
+        "src": "Bath · 休息日",
+        "opt": ""
+      },
+      {
+        "id": 13,
+        "sec": "性格与习惯",
+        "title": "冬天的热水澡",
+        "body": "入了秋，天气还热，Garret 披着一身厚毛，喝上几口葡萄酒就更热了。他盼着冬天早点来，觉得天冷时泡个热水澡跟盛夏洗冷水浴一样舒服。",
+        "src": "Conflicting Feelings · 泡澡｜Unlikely Alliances · 秋日的暑气",
+        "opt": ""
+      },
+      {
+        "id": 14,
+        "sec": "性格与习惯",
+        "title": "葡萄酒",
+        "body": "Garret 当兵时常喝麦酒，如今更喜欢葡萄酒，尤其偏爱 Heirdall 附近一个村庄出产的酒，在别处很难买到。他觉得品酒的乐趣有一半在闻香，教 Resnick 先慢慢吸气，分辨出几种不同的香味，再趁着香气还在时抿上一口。",
+        "src": "Unlikely Alliances · 品酒",
+        "opt": ""
+      },
+      {
+        "id": 15,
+        "sec": "能力与特长",
+        "title": "嗅觉",
+        "body": "Garret 的嗅觉很灵，Resnick 也跟他学过怎样集中精神分辨四周的气味。每逢轮到自己做饭，Resnick 就喜欢换着用厨房里的香料，想试试能不能瞒过队长的鼻子，至今每次都让 Garret 闻了出来。",
+        "src": "辞书 · Garret｜生日宴 · 酒馆外循迹",
+        "opt": ""
+      },
+      {
+        "id": 16,
+        "sec": "能力与特长",
+        "title": "近身格斗",
+        "body": "Garret 教近身格斗时先让队员放下兵器。和 Ludwig 对练时，他俯身攻向对方的双腿，趁 Ludwig 还来不及起身就制住了他。遇上队员没防住的招式，Garret 会停下来，把预判、格挡和反击的动作拆开讲清楚，再从头练一遍。",
+        "src": "Conflicting Feelings · 庭院对练",
+        "opt": "观看 Garret 和 Ludwig 对练"
+      },
+      {
+        "id": 17,
+        "sec": "能力与特长",
+        "title": "训练安排",
+        "body": "Garret 欣赏 Sam 的干劲，也把合理分配体力看作训练的基本功。听说 Sam 在庭院的木桩旁睡了一夜，他便禁止 Sam 再练到深夜。只要 Sam 还没学会把握分寸，每次加练就都得听他安排。",
+        "src": "The Shard of Sloth · 医务室",
+        "opt": ""
+      },
+      {
+        "id": 18,
+        "sec": "人际关系",
+        "title": "Resnick 部下",
+        "body": "Garret 知道 Resnick 很在意哥哥怎么看自己，愿意以朋友的身份听他谈心，遇上他不想细说的家事也不会追问。",
+        "src": "Bath · 浴室谈话｜Unlikely Alliances · 办公室",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 19,
+        "sec": "人际关系",
+        "title": "Resnick 抽屉里的信",
+        "body": "Resnick 昏迷期间，Garret 写了封信，准备向骑士团本部经验更丰富的医生求助。信封上连地址都写好了，还没来得及寄出，Resnick 就醒了。得知信还在抽屉里，Resnick 松了口气，庆幸哥哥还不知道自己出丑的事。Garret 提醒他，自己的健康远比家人怎么看他要紧。",
+        "src": "What Really Lies Within · 醒后的谈话",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Edwin 部下",
+        "body": "Edwin 换旗时爬上屋顶的木杆，把杆子压断了，自己也差点从屋顶摔下来。Garret 又气他险些摔伤，又气哨所没了地方挂旗，罚他站在屋顶举旗两小时。听 Edwin 夸口说这很容易，Garret 当即改成了六小时。",
+        "src": "辞书 · 队长最严厉的惩罚",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Edwin 全队的假期",
+        "body": "为了让 Edwin 和队友们一起过生日，Garret 给全队放了一天一夜的假，打算自己留下来守哨所。事后他认为 Edwin 虽然没有逼谁喝酒，却出钱买了酒又带头劝酒，理应受罚。",
+        "src": "Unlikely Alliances、生日宴、The Shard of Gluttony · 宴会前后",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Ludwig 小队的队医",
+        "body": "Garret 知道 Ludwig 不擅长近身搏斗，对练时就教他预判对方的动作，挡住进攻再近身擒抱。碰上个头比自己小的对手，Ludwig 还能利用身高出其不意地制住对方。",
+        "src": "Conflicting Feelings · Garret 与 Ludwig 对练",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Ludwig 意外的一招",
+        "body": "Ludwig 没抓牢队长，摔下去时把他压在了身下。Garret 笑着说这样也能制住对手，又提醒 Ludwig，要是对方手里有件兵器，趁他摔倒时刺他一刀就很容易。",
+        "src": "Conflicting Feelings · 训练时转入 Garret 与 Ludwig 的对练",
+        "opt": "训练时转入 Garret 与 Ludwig 的对练",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Russel 部下的哥哥",
+        "body": "认识 Resnick 的几年前，Garret 曾在要塞见过 Russel，彼此并未攀谈。直到 Resnick 分到 57-H 小队，Garret 才查明当年见过的那名新兵正是他的哥哥。",
+        "src": "Hunted · 兄弟俩",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Russel 新兵的失误",
+        "body": "Garret 很欣赏 Russel 对骑士团的忠诚，也见过他在要塞里出丑。Resnick 担心在哥哥面前抬不起头时，Garret 特地讲了这件旧事，劝他别把一次失误看得太重。",
+        "src": "Hunted · 旧事的由来",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Jayden 57-J 的巡逻兵",
+        "body": "Garret 负责向骑士团汇报 57-H 的情况，遇上牵涉其他小队的事也会亲自找当值的巡逻兵了解经过。",
+        "src": "Tiger Day · Jayden 的见闻",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Jayden 两份报告",
+        "body": "Jayden 把昏迷的 Resnick 送回哨所后，Garret 留下他问了好一阵。按 Jayden 的说法，两队的队长后来各写了一份报告。",
+        "src": "Tiger Day · 窗边谈话",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Sam 部下",
+        "body": "57-H 刚组建时，Garret 曾担心 Sam 跟其他人合不来，后来还当着全队的面夸他尽责。临近竞技赛，Garret 担心 Sam 练得太勤，到了晚上也顾不上休息。",
+        "src": "辞书 · 遇见 Sam｜The Shard of Sloth · 医务室｜The Shard of Gluttony · 训话",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "Sam 队长的安排",
+        "body": "Garret 不许 Sam 再练到深夜，准他白天跟队友练完后加练，练多少得听队长安排。在 Garret 看来，Sam 一向自律，学会把握分寸应该也不难。",
+        "src": "The Shard of Sloth · 医务室",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "Boris 间接关联 · 竞技赛",
+        "body": "别的小队传出 57-H 可能失去参赛资格的消息后，Garret 一再提醒队员，事情还没定下来。",
+        "src": "Recovery · Edwin 转述队长的话",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 31,
+        "sec": "人际关系",
+        "title": "Boris 队长的答复",
+        "body": "Boris 说自己小队拿到了 57-H 的参赛名额，Edwin 当面反驳他，说 Garret 已经确认他们仍能参赛。",
+        "src": "Tiger Day · 吧台",
+        "opt": "休假选 Edwin",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 32,
+        "sec": "人际关系",
+        "title": "Gunther 间接关联 · 佣兵团",
+        "body": "骑士团留有佣兵团的登记资料，Garret 只要知道团名就能申请查阅，弄清对方的来历。",
+        "src": "Conflicting Feelings · 佣兵团名册",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 33,
+        "sec": "人际关系",
+        "title": "Gunther 给哨所的信",
+        "body": "Resnick 报出「雄角」的名号后，Garret 虽然怀疑这群人没登记过，仍打算查一查。他还要写信提醒附近各处哨所加强戒备，答应在信里隐去 Resnick 的名字。",
+        "src": "Conflicting Feelings · 医务室的口供",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 34,
+        "sec": "人际关系",
+        "title": "村里的灰狼",
+        "body": "Garret 刚成年时曾与同村的一头年轻灰狼有过一段亲密往来，两人常去旧农场的谷仓。",
+        "src": "Conflicting Feelings · 浴室往事",
+        "opt": "",
+        "other": "garret-f0",
+        "reverse": ""
+      },
+      {
+        "id": 35,
+        "sec": "人际关系",
+        "title": "村里的灰狼 两人的交情",
+        "body": "据 Garret 回忆，两人平日很少交谈，勉强算得上朋友。他有好一阵子连对方的名字也不知道，后来才发觉那头灰狼性情温和。",
+        "src": "Unlikely Alliances · 饮酒后",
+        "opt": "不干预 Garret",
+        "other": "garret-f0",
+        "reverse": ""
       }
-    },
-    "jayden": {
-      "name": "Jayden",
-      "summary": "Jayden 随 57-J 小队驻守家乡 Heirdall，巡街时背着一杆长矛。",
-      "species": "鬃毛鬣狗",
-      "role": "士兵",
-      "unit": "57-J 小队",
-      "detail": [
-        "家乡",
-        "Heirdall"
-      ],
-      "accent": "#8ecdb1",
-      "light": "#206749",
-      "intro": [
-        "Jayden 在 Heirdall 长大，家里的房子就在老城区附近。加入破晓骑士团后，他随 57-J 小队驻守家乡，巡街时背着一杆长矛。",
-        "起初 Resnick 只在疲兵酒馆见过 Jayden，跟他没说过几句话，就能凭着那头沿背脊垂下的鬃毛从人群里认出他。每次打招呼，Jayden 都笑吟吟的，Resnick 很难想象他发脾气的样子。"
-      ],
-      "src": "辞书 · Jayden｜生日宴 · 酒馆外的夜谈",
-      "notes": [
-        [
-          "随身的骨梳",
-          "Jayden 很爱惜自己那头蓬松的鬃毛，连巡街时口袋里都揣着一把雕工精细的骨梳。",
-          "生日宴 · 酒馆门外谈鬃毛",
-          "Jayden 每天一早洗过鬃毛，就在太阳底下一边晒一边梳。等鬃毛干了，他还要依次抹上从羊毛里提取的蜡质、小麦淀粉、磨细的黏土和几种干草药的混合物，最后再梳一遍。",
-          "生日宴 · 休假选 Ludwig，或选 Edwin 但 Jayden 未加入｜原文 wheat starch 指小麦淀粉，汉化作“小麦粉”"
-        ],
-        [
-          "麦秆的滋味",
-          "Jayden 在城里长大，很少见人像 Resnick 那样整天叼着根麦秆，自己尝过一回，只觉得酸。Resnick 劝他多嚼几次，说起嚼惯了是什么滋味，想了半天也没找出个合适的比方。",
-          "生日宴 · 酒馆门外"
-        ],
-        [
-          "酒馆里的传闻",
-          "同一件事传到疲兵酒馆，往往能听到好几个版本。Jayden 爱听这些故事，讲给别人听时也喜欢拿骑士团的周报作比较。",
-          "Tiger Day · 窗边闲谈",
-          "Farovan 村一名退役老兵在家中遇害，酒馆里有人说凶手拿死者的血做了仪式。Jayden 记得周报上写的是死者背部有斧伤，喉咙被割开，调查人员怀疑与红眼怪有关。",
-          "Tiger Day · Jayden 谈起 Farovan 村的命案"
-        ],
-        [
-          "赛场上的对手",
-          "Jayden 很想看看 57-J 对上 57-H 有几分胜算，听说 Sam 连参加朋友的生日宴都惦记着回去训练，便笑着说抽签时最好还是别碰上他们。",
-          "Tiger Day · 破晓竞技赛｜生日宴 · Sam 离席"
-        ]
-      ],
-      "extra": [
-        [
-          "街边的急救",
-          "Conflicting Feelings、Tiger Day · 遇袭经过",
-          "Jayden 巡街时听人说附近传出了尖叫声，赶去查看，认出倒在街边的是 Resnick，便先替他做了急救。他本想送 Resnick 回自己小队找 Boris 看伤，见 57-H 的哨所更近，就直接把人送到了 Ludwig 那里。",
-          "Jayden 回去后把经过报告给了自己的队长。他赶到时附近已经没人了，后来 Resnick 向他打听袭击者的下落，他也答不上来。"
-        ],
-        [
-          "夜巡途中",
-          "生日宴 · 夜间搜查",
-          "Jayden 没发现什么异样，仍应 Resnick 的要求和他分头绕着酒馆搜了几圈。临别时，Jayden 说自己还有半程夜巡要走，答应沿路多留意，哪怕发现一块石头挪了地方也会写进报告，告诉 Resnick 一声。"
-        ]
-      ],
-      "relations": {
-        "boris": [
-          "队友、巡逻搭档",
-          "听 Resnick 说刚在外头碰见 Boris，Jayden 就猜到这位队友又在拿人寻开心了。在 Jayden 看来，Boris 是个出色的士兵，更是个好队医。他对骑士团忠心耿耿，有时也拿同样的标准苛求别人。",
-          "Tiger Day · 窗边谈话",
-          "Edwin 生日那晚本该由 Boris 巡街。Jayden 笑说 Boris 为了换班，就差求他和队长 Alec 了，还特意嘱咐 Resnick 别把这话传回 Boris 耳朵里，免得自己往后总得听他念叨。",
-          "生日宴 · 换班"
-        ],
-        "resnick": [
-          "酒馆里的熟人",
-          "Jayden 记得 Resnick 爱嚼麦秆，跟他聊天时也能一眼看出他走了神。听 Resnick 郑重道谢，Jayden 笑着说，等他下次休班，Resnick 请他喝一杯就好。",
-          "Tiger Day · 窗边谈话｜生日宴 · 酒馆门外",
-          "Jayden 特意向 Resnick 道了谢，说下次再邀他，他也乐意来。以前他从没想过跟同袍这样亲近，更别说是自己小队的人。Resnick 听得脸上发烫，忍住了摇尾巴的冲动，笑着朝他点点头。",
-          "生日宴 · 仅限 Jayden 实际加入后"
-        ],
-        "edwin": [
-          "酒馆里的熟人",
-          "Edwin 四处替小队澄清传闻，连 57-J 的 Jayden 也听到了。Edwin 过生日那晚，Jayden 在外头巡街，怕一进酒馆就有人劝酒，便向出来透气的 Resnick 打听里面有多热闹。",
-          "Tiger Day · 竞技赛｜生日宴 · 门外闲谈",
-          "Jayden 私下告诉 Resnick，Edwin 正是自己喜欢的类型。以前听说的都是 Edwin 和酒馆里那些姑娘的事，Jayden 一直以为他更喜欢姑娘，从没想过问问他愿不愿意跟自己试试。",
-          "生日宴 · 仅限 Jayden 实际加入后"
-        ],
-        "ludwig": [
-          "57-H 的队医",
-          "Jayden 在 Heirdall 巡街时能替人做些急救，拿不准伤势时会先确认伤员没有大碍，再把人送到哨所交给队医。",
-          "Tiger Day · 巡逻时的见闻",
-          "Jayden 记得自己把 Resnick 送回去时，Ludwig 急得慌了神。Jayden 自己也很担心 Resnick，Garret 又拉着他问了好久，问得他差点以为队长怀疑自己就是凶手。",
-          "Tiger Day · Jayden 回忆当晚"
-        ],
-        "russel": [
-          "间接关联 · 家乡",
-          "Russel 兄弟俩从小看父亲嚼麦秆，也跟着养成了这个习惯。Jayden 在 Heirdall 长大，身边很少有人嚼麦秆。",
-          "生日宴 · 家乡｜Arrival · 父亲的习惯",
-          "Russel 问起酒馆里的事，Resnick 一度怀疑是 Jayden 说出去的，想想又觉得 Jayden 虽然随和，也不会逢人就讲那天的私事。",
-          "Bath · 仅限 Jayden 实际加入后"
-        ],
-        "garret": [
-          "57-H 的队长",
-          "好几支队伍都在猜 57-J 是不是顶了 57-H 的参赛名额。Jayden 听 Edwin 说 Garret 已经向队员保证过名额还在，觉得传闻未必可靠。",
-          "Tiger Day · 竞技赛的名额",
-          "那晚 Garret 盘问得很细，Jayden 差点以为队长连他也怀疑上了。Resnick 听了忍不住笑，觉得这确实像队长的作风。",
-          "Tiger Day · 遇袭当晚",
-          "巡逻兵的印象"
-        ],
-        "sam": [
-          "57-H 的士兵",
-          "Jayden 原本很期待在破晓竞技赛上和 57-H 交手。听说 Sam 每天早晚都要加练，连朋友过生日也不例外，他笑着跟 Resnick 说，抽签时还是避开他们为好。",
-          "Tiger Day · 窗边谈话｜生日宴 · 酒馆门外"
-        ],
-        "gunther": [
-          "间接关联 · 旧城",
-          "Jayden 从小住在老城区附近，如今随队在城里巡街，也会留心骑士团通缉令上那些人的相貌。",
-          "生日宴 · 老家｜Tiger Day · 通缉令",
-          "Jayden 在街边找到 Resnick 时，附近已经看不到袭击者了。后来听 Resnick 描述那几个佣兵的长相，Jayden 才认出是通缉令上的人。至于骑士团里藏着恶魔的传闻，他说只有碰上烂醉的酒客才听得到。",
-          "Tiger Day · 休假选 Edwin，在 Boris 挑衅时不干预，转到窗边谈话",
-          "酒馆里的传闻"
-        ]
+    ],
+    "russel": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "村里的童年",
+        "body": "在 Resnick 看来，兄弟俩小时候都贪玩，做事又容易冲动，这点多半随了父亲。父亲很少让他们碰自己打的兵器，两人便拿木剑玩打仗，一个扮骑士团的士兵，一个扮敌人。他们还约好了一套握手暗号，连尾巴都得跟着动。",
+        "src": "辞书 · Russel、破晓骑士团｜Day of Reprieve · 河边与营火",
+        "opt": ""
       },
-      "extraRelations": {}
-    },
-    "gunther": {
-      "name": "Gunther",
-      "summary": "Gunther 是「雄角」佣兵团的首领，一头长着白角的高大黑公牛。",
-      "species": "公牛",
-      "role": "首领",
-      "unit": "雄角佣兵团",
-      "detail": [
-        "武器",
-        "木棒"
-      ],
-      "accent": "#c6abdf",
-      "light": "#694588",
-      "intro": [
-        "「雄角」佣兵团的首领 Gunther 是头身材高大的黑公牛，厚实的皮上留着不少伤疤，头上一对白角又尖又亮。他手下有一只鬣狗和一只水獭，三人都穿着破旧的衣服，一笑就能看出各自缺了几颗牙。",
-        "Gunther 以自己的行当为荣，报出佣兵团的名字时还会指一指头上的角。他承认佣兵什么样的差事都接，可要是有人把他们当成寻常强盗，他就得争辩几句。"
-      ],
-      "src": "辞书 · Gunther｜What Really Lies Within · 三人的装束与团名｜Fated Encounter · 佣兵的辩解",
-      "notes": [
-        [
-          "两名手下",
-          "团里的事由 Gunther 做主。有一回水獭想替大伙儿答话，刚张嘴就让 Gunther 的大嗓门盖了过去。后来听到 Gunther 说漏了嘴，两名手下都转头看着他。",
-          "What Really Lies Within · 三人的分工",
-          "据 Gunther 说，两名手下吓得打算结伴去村里种田。后来「雄角」只剩他一个人，他打赢了架仍喜欢以「雄角」首领的身份夸耀自己的战绩。",
-          "Fated Encounter、Unlikely Alliances · 旧仓库之后"
-        ],
-        [
-          "握棒的姿势",
-          "Gunther 的木棒比另外两根粗实，棒身满是磕碰的痕迹，至今还用得好好的。三人摆开架势时，鬣狗和水獭只是举起木棒准备挥击，Gunther 则握紧棒柄末端，双脚分开，腰背挺直。",
-          "What Really Lies Within · 兵器与站姿"
-        ],
-        [
-          "近身交手",
-          "Gunther 挥棒之后常紧跟着用肩膀撞人，想借体重把对手撞倒。他也会像握剑一样举起木棒佯攻，等对手抬高兵器格挡，鬣狗就趁机挥棒打对方的腿。",
-          "What Really Lies Within · 肩撞与佯攻",
-          "在巷子里，Gunther 藏在斗篷底下的那截木头像是临时从碎石堆里捡来的。他单手挥棒，趁 Resnick 举枪格挡，一拳打在他的侧腹。",
-          "Fated Encounter · 巷战"
-        ],
-        [
-          "城外的规矩",
-          "在 Gunther 看来，破晓骑士团在大城里很有威望，城外偏远地方的规矩就由他们这些人定。",
-          "What Really Lies Within · Gunther 谈城外｜Bath · 骑士团的辖区",
-          "Gunther 一向引以为傲的那对角很显眼，连兜帽也遮不住。自从告示牌上贴出通缉令，他怕被人认出来，没法过关出城。他在 Heirdall 躲了几个星期，四处撕酒馆里的通缉令，骑士团又把它们贴了回去。",
-          "Fated Encounter · 通缉令"
-        ]
-      ],
-      "extra": [
-        [
-          "雇主的酬金",
-          "Fated Encounter、Unlikely Alliances · 委托人的身份",
-          "红眼怪付给 Gunther 一笔金币，雇他活捉 Resnick。Gunther 向 Resnick 发誓，早知道他能变成恶魔，自己绝不会接这笔生意。狐狸来讨债时，Gunther 怪他事先没说清楚，说要是早知道就会多要些钱，多雇几个人。"
-        ],
-        [
-          "仓库 · 普通结局",
-          "What Really Lies Within · 被俘后未干预",
-          "Gunther 不想再打伤这么值钱的俘虏，便催手下趁骑士团还没发现少了人赶紧动身，自己把 Resnick 扛上了肩。"
-        ],
-        [
-          "仓库 · 色欲结局",
-          "What Really Lies Within · 被俘后干预 Gunther",
-          "Gunther 把 Resnick 留在身边，始终不肯说是谁雇了他们，也不肯说雇主为什么要抓他。两个月后，Resnick 想起自己每次逃跑都要挨罚，仍认定自己是骑士团的士兵。一年后，「雄角」已有几十名佣兵，听见 Resnick 也跟手下一样叫自己「老大」，Gunther 笑得很得意。"
-        ],
-        [
-          "Shelter 联动篇",
-          "Shelter · 独立故事",
-          "在联动篇里，Gunther 遇上了带着匕首的 Alon。Alon 跟雇主描述的模样不大一样，Gunther 觉得只要是狼就行，便让手下从两侧堵住他的退路。"
-        ]
-      ],
-      "relations": {
-        "resnick": [
-          "对手",
-          "Gunther 觉得 Resnick 像个刚受完训的毛头小子。在他看来，活捉一名破晓骑士团的士兵固然冒险，「雄角」也有本事办到。",
-          "What Really Lies Within · 自报家门｜Fated Encounter · Gunther 的回忆",
-          "Gunther 坚称向来都是自己说了算，提起 Resnick 变身后的模样时红着脸移开了视线。他宁可再跟持枪的 Resnick 打一场，也不肯让对方带走自己。",
-          "Fated Encounter · 再次交手",
-          "仓库里的记忆"
-        ],
-        "edwin": [
-          "间接关联 · 钱袋",
-          "Gunther 接生意时看重的是雇主肯出多少金币。手下那只鬣狗手脚很快，连士兵腰带上的钱袋也敢偷。",
-          "What Really Lies Within · 街上的鬣狗",
-          "Gunther 受雇活捉 Resnick，手下的鬣狗当街偷走 Resnick 的钱袋，好让他一路追进旧仓库。",
-          "What Really Lies Within · 仓库里的委托",
-          "钱袋的用处"
-        ],
-        "ludwig": [
-          "间接关联 · 护甲",
-          "Gunther 挥棒的力道很大，隔着厚布甲也能打得人疼出声来。",
-          "What Really Lies Within · 肩头的一击",
-          "水獭一把抓住枪尾，Resnick 没能及时躲开，肩头挨了 Gunther 一棒。布甲虽卸去了大半力道，他还是疼得哼了一声。",
-          "What Really Lies Within · 交手经过",
-          "布甲下的伤"
-        ],
-        "russel": [
-          "间接关联 · 佣兵的名声",
-          "Gunther 很在意「雄角」的名声。有人当面说他是罪犯，他立刻争辩说「雄角」是佣兵团，只是接的差事五花八门。",
-          "Fated Encounter · 团名与名声"
-        ],
-        "boris": [
-          "间接关联 · 交手",
-          "Gunther 挥过一棒，紧接着就用肩膀撞人。对手一侧身躲开，守在旁边的鬣狗就有机会挥棒打向他的肋部。",
-          "What Really Lies Within · 夹击",
-          "据 Gunther 回忆，他们三人已经制住了 Resnick，随后这头灰狼突然变得高大起来，撑破了军装，头上还长出了弯角。",
-          "Fated Encounter · Gunther 的证词",
-          "军装的破损"
-        ],
-        "jayden": [
-          "间接关联 · 旧城",
-          "Heirdall 旧城有座废弃已久的仓库，门上还留着破晓骑士团的标志。Gunther 和手下事先做了准备，鬣狗一进门就能捡起放在门边的木棒。",
-          "辞书 · 旧仓库｜What Really Lies Within · 门边的木棒",
-          "Gunther 起初发誓没跟任何人谈过 Resnick 的秘密，后来承认自己喝醉时可能在几家酒馆里提过，觉得当时没人会信一个醉汉的话。",
-          "Fated Encounter · Gunther 的说法",
-          "酒后的话"
-        ],
-        "garret": [
-          "间接关联 · 佣兵团",
-          "Gunther 介绍自己的佣兵团时会指一指头上的角。他以「雄角」首领的身份为荣，听到有人把佣兵和强盗混为一谈，总要争辩几句。",
-          "What Really Lies Within · 旧仓库｜Fated Encounter · 团名与名声",
-          "Resnick 想把 Gunther 押回哨所，又担心他把仓库里的见闻说给 Garret 听，到时队长就得把这些事写进报告。没能抓住 Gunther，Resnick 心里有些庆幸，也为此感到羞愧。",
-          "Unlikely Alliances · Resnick 的顾虑",
-          "未写成的报告"
-        ],
-        "sam": [
-          "间接关联 · 巡逻",
-          "Gunther 挥起木棒，常能凭身高和力气逼得对手后退。Sam 教 Resnick 对付比自己强壮的对手时，建议他用最顺手的长枪跟对方拉开距离。",
-          "What Really Lies Within · 棍术｜Allegiances · 长枪",
-          "那天早上，Resnick 接替 Sam 巡逻，遇上了埋伏在旧仓库里的 Gunther 一伙。事后 Edwin 说，要是 Resnick 没主动请缨，受伤的兴许就是 Sam。",
-          "What Really Lies Within、Conflicting Feelings · 当天的巡逻",
-          "早班的安排"
-        ]
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "河边钓鱼",
+        "body": "父亲从前常带两个儿子去河边钓鱼。有一回他正准备钓竿，不慎弄掉了一包母亲烤的培根，扑过去想捡，连人带培根一起滚下岩石，掉进河里。年幼的 Russel 连忙跳下去救他。父亲倒没受伤，还让两个儿子四处找那包培根，兄弟俩一直没找着。",
+        "src": "辞书 · 父亲与培根｜Day of Reprieve · 河边",
+        "opt": ""
       },
-      "extraRelations": {
-        "gunther-resnick": [
-          [
-            "短暂的默契",
-            "Unlikely Alliances · 街巷交手",
-            "Gunther 起初以为 Resnick 和黑狼合伙给他设了圈套。两人联手对付黑狼时，Gunther 觉得 Resnick 不太会保护自己，但比他预想的能打，尤其有胆气。雇主来讨债时，Gunther 指着身旁的 Resnick，让对方自己动手抓人。"
-          ]
-        ]
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "离家入伍",
+        "body": "Russel 离家后，就只剩 Resnick 陪父亲去钓鱼了。那时弟弟年纪还小，总盼着收到他的来信，读一读他在外立功的故事。Russel 刚入团时花了些日子才习惯身边有这么多不同族类的人，后来却很喜欢首都街上商人和军人来来往往的热闹。",
+        "src": "辞书 · Russel、与父亲一起钓鱼｜Day of Reprieve · 河边",
+        "opt": ""
+      },
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "担任指挥官随从",
+        "body": "Russel 对学术研究和战术都没多大兴趣，也拿不准自己能不能当好小队长，完成进阶训练后便选了军事部门。他刚报名参加第一阶段的专项训练，指挥官 Desmond Brigham 就亲自到宿舍来邀他担任随从。Russel 说自己成绩还不错，但能得到这份差事也有几分运气。",
+        "src": "Arrival · 职务与去向",
+        "opt": ""
+      },
+      {
+        "id": 4,
+        "sec": "生平",
+        "title": "担任指挥官随从",
+        "body": "随行期间，Russel 帮指挥官处理文书、传递信件，出席正式场合时还要替他掌旗、携带武器。他很珍惜跟在指挥官身边学习的机会，也相信有了 Brigham 的举荐，今后在骑士团里晋升的机会会更大。",
+        "src": "Arrival · 职务与去向",
+        "opt": ""
+      },
+      {
+        "id": 5,
+        "sec": "生平",
+        "title": "探望弟弟",
+        "body": "临近进阶训练的最后几项考核，Russel 才听说弟弟在前线昏倒，险些让整支小队失去破晓竞技赛的参赛资格。那时 Resnick 已经醒了，Russel 便没把这件事告诉父母，免得他们担心。到了 Heirdall，他还想亲口问问弟弟究竟昏迷了多久。",
+        "src": "Arrival · 兄弟叙旧｜Bath · 指挥官问起参赛资格",
+        "opt": ""
+      },
+      {
+        "id": 6,
+        "sec": "生平",
+        "title": "探望弟弟",
+        "body": "以前 Resnick 常在信里跟哥哥聊起队友，近来却连家信也少了。母亲接连两封信都在向 Russel 打听弟弟的近况，Russel 便催 Resnick 得空给家里写封信，自己也承认刚当兵那会儿没怎么往家写信。",
+        "src": "Arrival · 母亲的来信",
+        "opt": ""
+      },
+      {
+        "id": 7,
+        "sec": "生平",
+        "title": "床垫下的书",
+        "body": "Resnick 小时候总把不该留下的东西藏在床垫底下。Russel 在哨所里也从弟弟的床垫下翻出一本粉色封面的书，便像小时候那样把书高高举起，逗得弟弟扑了个空。他拿书里的内容打趣弟弟，也没忘记提醒他留意骑士团的规矩。",
+        "src": "Bath · 兄弟俩在宿舍翻书",
+        "opt": "休假选 Ludwig，找书时选择色欲"
+      },
+      {
+        "id": 8,
+        "sec": "生平",
+        "title": "床垫下的书",
+        "body": "如果弟弟藏的是一本介绍红眼怪的书，Russel 倒能理解他想多了解敌人的心情。书中有好几章介绍红眼怪的风俗，另有短短一章讲到他们的魔法。骑士团明令禁止研究这类魔法，Russel 便劝弟弟换本书读。",
+        "src": "Bath · 兄弟俩在宿舍翻书",
+        "opt": "休假选 Ludwig，找书时不干预"
+      },
+      {
+        "id": 9,
+        "sec": "生平",
+        "title": "河边的休假",
+        "body": "难得和弟弟一起休假，Resnick 若提议去酒馆，Russel 就说自己跟着指挥官去过不少酒馆，平日却很少喝酒。若弟弟邀他去图书馆，Russel 便说自己想找个能好好叙旧的地方。兄弟俩最后选了小队从前去过的河边营地，到了营地，最先提议趁早去钓鱼的就是 Russel。",
+        "src": "Bath · 商量休假去处｜Day of Reprieve · 抵达营地",
+        "opt": "两条休假分支"
+      },
+      {
+        "id": 10,
+        "sec": "生平",
+        "title": "河边的休假",
+        "body": "Russel 看过弟弟所在小队的训练，觉得他们有望在破晓竞技赛中走得很远，还劝弟弟趁比赛间隙多逛逛首都。傍晚他看出弟弟有心事，便陪他在营火旁静静坐了一会儿。他说自己好久没这样歇过一整天了，兄弟俩也聊起了玉米地后面那片小时候都爱去打盹的山坡。",
+        "src": "Day of Reprieve · 河边与营火",
+        "opt": ""
+      },
+      {
+        "id": 11,
+        "sec": "生平",
+        "title": "临行前的汇报",
+        "body": "Russel 奉命搜过弟弟的房间，也向哨所里的人打听过他的表现。他希望指挥官的疑虑是多余的，汇报时也向指挥官打听，万一猜测属实，骑士团会怎样处置 Resnick。临走时他答应给弟弟写信，还想设法赶到首都看他比赛。",
+        "src": "Allegiances · 向指挥官汇报｜Fated Encounter · 兄弟道别",
+        "opt": ""
+      },
+      {
+        "id": 12,
+        "sec": "性格与习惯",
+        "title": "恶作剧",
+        "body": "Resnick 十岁左右，Russel 把父亲的剑插在门上，弄乱了兄弟俩的房间，等弟弟从田里回来，便扮成红眼怪从暗处扑了出来。事后母亲罚 Russel 把整座屋子打扫干净，再把门修好。Resnick 至今也没弄明白哥哥当时是怎么把眼睛弄红的。",
+        "src": "辞书 · Russel 最棒的恶作剧｜Day of Reprieve · 河边",
+        "opt": ""
+      },
+      {
+        "id": 13,
+        "sec": "性格与习惯",
+        "title": "麦秆",
+        "body": "Russel 和弟弟从小都学着父亲嚼麦秆。Russel 觉得叼着麦秆像个农夫，穿着军装不大合适，到了首都就戒掉了这个习惯。",
+        "src": "Arrival · 兄弟叙旧",
+        "opt": ""
+      },
+      {
+        "id": 14,
+        "sec": "性格与习惯",
+        "title": "父亲的手艺",
+        "body": "订做武器的人多了，父亲把村里的铁匠铺翻修了一遍，铺里有了两座铁砧，还开始雇人帮忙。Russel 离家多年，一压低嗓子，仍能学出父亲当年嫌他们不会打铁的口气。",
+        "src": "Arrival · 铁匠铺",
+        "opt": ""
+      },
+      {
+        "id": 15,
+        "sec": "人际关系",
+        "title": "Resnick 弟弟",
+        "body": "听 Resnick 说留在农场也不错，Russel 有些意外。弟弟从小见了什么新鲜事都想试试，Russel 觉得他真留在村里，多半很快就会嫌闷。他自己怀念农场的日子，也很珍惜随骑士团四处走走、沿途帮助别人的机会。",
+        "src": "Day of Reprieve · 营火",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 16,
+        "sec": "人际关系",
+        "title": "Resnick 弟弟的藏书",
+        "body": "Resnick 从小就爱把不该留的东西藏在床垫下，到了哨所还没改掉这个习惯。Russel 从床垫下摸出那本书时，光凭藏书的地方就知道弟弟有事瞒着他。",
+        "src": "Bath · 休假选 Ludwig 后的两种藏书分支",
+        "opt": "休假选 Ludwig 后的两种藏书分支",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 17,
+        "sec": "人际关系",
+        "title": "Edwin 弟弟的室友",
+        "body": "Russel 觉得弟弟这位虎朋友很有意思，看小队训练时尤其留意到 Edwin 的个头和 Sam 干净利落的动作。听说是弟弟让 Edwin 背着大剑来露营，Russel 也觉得出门在外谨慎些好。",
+        "src": "Bath · 谈及 Edwin｜Day of Reprieve · 出发与河边",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 18,
+        "sec": "人际关系",
+        "title": "Edwin 酒馆的常客",
+        "body": "听 Russel 说起自己常和 Edwin 去酒馆喝酒，Resnick 以为两人的私事传了出去。哥哥问他是不是爱上了酒馆里做皮肉生意的人，Resnick 有些意外。",
+        "src": "Bath · 休假选 Edwin 后",
+        "opt": "休假选 Edwin 后",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 19,
+        "sec": "人际关系",
+        "title": "Ludwig 弟弟的队医",
+        "body": "露营时，Russel 和同样喜欢清静的 Ludwig 一起陪 Resnick 去河边钓鱼。Russel 劝弟弟趁着去首都参赛多逛逛，Ludwig 提醒他训练和比赛都排得很紧，Russel 也同意要先顾好公务。",
+        "src": "Day of Reprieve · 河边",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Garret 弟弟的队长",
+        "body": "Russel 刚入伍时曾随队增援西北边境的 Hillpeak 要塞，当时接到调令的还有 Garret 等总部教官。",
+        "src": "Hunted · 西北边境",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Garret 要塞里的传闻",
+        "body": "部队准备撤离时，Garret 亲眼见到 Russel 被一根粗绳吊在要塞的过道下，周围站满了看热闹的士兵。Garret 听说 Russel 本想捉弄同伴，结果把自己吊了起来，具体经过他也不清楚。",
+        "src": "Hunted · Garret 的回忆",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Sam 弟弟的队友",
+        "body": "同伴约 Sam 下河游泳，他还惦记着留在岸上练枪。Russel 觉得难得有机会全队一起玩，便答应等做饭时再陪他练。后来两人拿起长矛切磋，队友们围在一旁，看着 Russel 好几次占了上风。",
+        "src": "Day of Reprieve · 河边",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Boris 间接关联 · 竞技赛",
+        "body": "看过弟弟和队友的训练，Russel 觉得他们在竞技赛上有机会走得很远。Resnick 上回去首都看比赛还是小时候，Russel 希望弟弟这次去参赛能抽空好好逛逛。",
+        "src": "Day of Reprieve · 谈起首都",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Boris 弟弟的猜测",
+        "body": "Russel 从酒馆里听说弟弟常和 Edwin 来喝酒，还去过后屋，担心他对店里的人动了真感情。Resnick 起初以为是 Boris 说漏了嘴，转念一想，又觉得以 Boris 的性子不会把那天的事告诉别人。",
+        "src": "Bath · 休假选 Edwin，且 Boris 实际加入后",
+        "opt": "休假选 Edwin，Boris 加入后",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Jayden 间接关联 · 家乡",
+        "body": "Russel 的家乡几乎全是狼，兄弟俩各自入团时都花了些日子才习惯和这么多不同族类的人一起生活。",
+        "src": "Day of Reprieve · 河边谈家乡",
+        "opt": "",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Jayden 弟弟的猜测",
+        "body": "疲兵酒馆里有位狐姑娘把 Russel 错认成了弟弟，聊起来他才知道 Resnick 和 Edwin 是这里的常客。他向弟弟问起酒馆的事，Resnick 担心 Jayden 把那天的私事说了出去。",
+        "src": "Bath · 休假选 Edwin，且 Jayden 实际加入后",
+        "opt": "休假选 Edwin，Jayden 加入后",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Gunther 间接关联 · 佣兵的名声",
+        "body": "Resnick 拿哥哥的差事开玩笑时，Russel 提醒他留意自己的言辞，免得旁人听了以为他不尊重长官。",
+        "src": "Arrival · 兄弟谈军职",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Gunther 长官的用词",
+        "body": "Russel 的长官 Brigham 读过遇袭报告，认为正派的佣兵团绝不会对破晓骑士团的士兵动武。他说起那伙人时，刚说出“佣兵”就改口叫他们“强盗”。",
+        "src": "Bath · 指挥官谈及袭击",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "父亲",
+        "body": "父亲嫌兄弟俩还不会打铁，很少让他们碰铺里做好的兵器。Russel 离家多年，仍能学出父亲说这话时低沉的嗓音和家乡口音。",
+        "src": "Arrival · 兄弟叙旧",
+        "opt": "",
+        "other": "russel-f0",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "母亲",
+        "body": "母亲接连两封信都提到没收到 Resnick 的家书。Russel 虽然催弟弟回信，自己刚入伍那几年也很少写信回去。",
+        "src": "Arrival · 母亲的来信",
+        "opt": "",
+        "other": "russel-f1",
+        "reverse": ""
+      },
+      {
+        "id": 31,
+        "sec": "人际关系",
+        "title": "Brigham 指挥官",
+        "body": "Russel 是 Brigham 的随从，替他送信，随行时为他拿武器和旗帜，有时也帮他穿脱盔甲。Resnick 很好奇两人私下的交情，所知却有限。",
+        "src": "辞书 · Brigham｜Arrival · 谈起随从的职责",
+        "opt": "",
+        "other": "russel-f2",
+        "reverse": ""
       }
-    }
-  },
-  "topics": [
-    [
-      "麦秆",
-      "嚼麦秆的习惯",
-      "resnick russel ludwig jayden",
-      "Arrival、Recovery · 兄弟俩和队医｜生日宴 · 酒馆门外",
-      false,
-      "Resnick 在床头的抽屉里备着几根麦秆，伸手就能拿到。他也常分给朋友，觉得谁肯多嚼几根，谁就会跟他一样喜欢。",
-      "Russel 和弟弟从小就学着父亲嚼麦秆。Russel 觉得叼着麦秆像个农夫，穿着军装不大合适，到了首都就戒掉了这个习惯。",
-      "Ludwig 从厨房拿了些麦秆，预备等 Resnick 醒来就给他。趁朋友还睡着，他自己也嚼了一根，没尝出什么好来。",
-      "Jayden 在城里长大，很少见人嚼麦秆，自己尝过一次只觉得酸。见 Resnick 伸手往口袋里掏，他笑着谢绝了。"
     ],
-    [
-      "入团以前",
-      "入团以前的心愿",
-      "resnick edwin ludwig sam",
-      "辞书 · Resnick、Russel、Resnick 喜欢的书｜Tiger Day · 酒馆｜Bear Day · 回到阅读的分支｜Allegiances · 院里的谈话",
-      true,
-      "Resnick 从小就爱读普通人加入骑士团立下功勋的故事。哥哥离家参军后，他最盼的就是收到家书，看看哥哥又在骑士团里立了什么功。",
-      "Edwin 小时候跟着父母四处做生意，常常刚交上朋友就得走。他想开间酒馆，在一个地方安顿下来，天天跟熟人喝酒。后来在哨所住久了，身边也有了这么一群朋友。",
-      "Ludwig 小时候想写一本冒险小说。为了加入骑士团，一向不擅长运动的他花了不少功夫锻炼，渐渐把写小说的事忘了。",
-      "Sam 在孤儿院长大，小时候看见骑士团的士兵经过就觉得安心。他一到受训的年纪就报了名，希望往后别人看见他穿着军装走过，也能有同样的感受。"
+    "boris": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "破晓竞技赛",
+        "body": "57-J 原本要留下守城，直到 57-H 在突袭中出了意外才接到参赛通知。Boris 以为 57-J 顶替了 57-H，还说得谢谢 Resnick 让出名额。后来听说 57-H 仍能参赛，他才承认自己猜错了。",
+        "src": "Tiger Day、Allegiances · 竞技赛",
+        "opt": ""
+      },
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "酒馆外的争执",
+        "body": "在酒馆外跟 Resnick 交手后，Boris 承认自己小看了这位敢还手的长枪手，也为失手推倒他、害他撞伤肩膀道了歉。Resnick 请他别再回酒馆传闲话，他只答应考虑一下。",
+        "src": "Tiger Day · Boris 分支",
+        "opt": "休假选 Edwin · Boris 分支"
+      },
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "对伤势的判断",
+        "body": "Boris 听说 Jayden 发现 Resnick 时他衣不蔽体，身上却几乎没伤，便怀疑 Resnick 隐瞒了实情。他没有亲眼见到当时的情形，仍觉得凭自己当队医的经验，有理由再追问几句。",
+        "src": "Allegiances · 酒馆外的谈话",
+        "opt": "Boris 未替 Resnick 治过肩伤"
+      },
+      {
+        "id": 3,
+        "sec": "外貌与体格",
+        "title": "体格",
+        "body": "Boris 是头身材高大的野猪。骑士团的持盾手大多是熊，他常拿自己举例，说野猪的力气也不比熊小。",
+        "src": "辞书 · Boris｜生日宴 · 与 Ludwig 谈持盾",
+        "opt": "休假选 Edwin 且 Boris 未加入"
+      },
+      {
+        "id": 4,
+        "sec": "性格与习惯",
+        "title": "休假时的军装",
+        "body": "Alec 队长建议大家休假时也穿军装，Boris 嫌大热天穿厚布甲太闷，难得放一天假，总想穿得凉快些。",
+        "src": "Allegiances · 酒馆外的告示",
+        "opt": ""
+      },
+      {
+        "id": 5,
+        "sec": "性格与习惯",
+        "title": "酒量",
+        "body": "Boris 喝到兴头上，笑声能盖过周围几桌人的谈话。疲兵酒馆连喝麦酒不吐的纪录至今由他保持，Edwin 试了几次也没能打破。两人约好在 Edwin 的生日宴上再比一场，离宴会还有些日子，拿来打赌的酒就加了好几回。",
+        "src": "辞书 · Boris｜Allegiances · Edwin 订下酒馆",
+        "opt": ""
+      },
+      {
+        "id": 6,
+        "sec": "性格与习惯",
+        "title": "当值前的酒杯",
+        "body": "Edwin 在酒馆约 Boris 拼酒时，Boris 还得跟 Jayden 一起巡逻，只能端起杯子灌了一大口清水，喝得脸都皱了起来。",
+        "src": "Tiger Day · 酒馆吧台",
+        "opt": "休假选 Edwin"
+      },
+      {
+        "id": 7,
+        "sec": "性格与习惯",
+        "title": "训练之余",
+        "body": "Boris 在酒馆里常碰到 Resnick，偶尔也见得到 Ludwig，很少见到 Sam。听说 Sam 把大半时间都花在训练上，Boris 劝他再忙也该抽空喝一杯，还拿他的个头开玩笑，说他想在对练时赢过 Edwin 得靠点运气。",
+        "src": "生日宴 · 吧台边的 Sam",
+        "opt": ""
+      },
+      {
+        "id": 8,
+        "sec": "性格与习惯",
+        "title": "酒馆后房",
+        "body": "Boris 想跟 Resnick 谈谈先前两人之间的事，特地来后房敲门。若 Resnick 隔门谢客，他临走还会嘟囔一句，原本也没多要紧。谢绝 Resnick 当面邀请时，Boris 说自己还有差事在身，也提醒对方休假时得顾及军装的体面。",
+        "src": "Tiger Day · Boris 敲门",
+        "opt": "Boris 来访 · 未开门或谢绝邀请"
+      },
+      {
+        "id": 9,
+        "sec": "性格与习惯",
+        "title": "酒馆后房",
+        "body": "Boris 听 Resnick 为耽误他的时间道歉，才想起还要到门外和 Jayden 碰头巡逻。他匆匆穿好军装，临走还说下回在酒馆遇上两人要找他们算账。",
+        "src": "Tiger Day · 离开酒馆后房",
+        "opt": "Boris 接受邀请"
+      },
+      {
+        "id": 10,
+        "sec": "能力与特长",
+        "title": "医术",
+        "body": "Resnick 见到 Boris 时他多半醉醺醺的，听其他士兵夸他医术好，很难想象他给人看伤的样子。替 Resnick 看肩伤时，Boris 担心他手臂的肌肉僵硬，握不稳长枪，便从上背一直按到肩膀，再缓缓抬起他的手臂检查。",
+        "src": "辞书 · Boris｜Tiger Day · Boris 替 Resnick 治肩伤",
+        "opt": "休假选 Edwin · Boris 分支"
+      },
+      {
+        "id": 11,
+        "sec": "能力与特长",
+        "title": "医嘱",
+        "body": "Boris 觉得有些伤员得挨一顿训才肯听医嘱。他颇为得意地让 Ludwig 去 57-J 问问，看有谁敢在他吩咐卧床休息后下床走一步。",
+        "src": "生日宴 · 两位队医在吧台的谈话",
+        "opt": "休假选 Edwin 且 Boris 未加入"
+      },
+      {
+        "id": 12,
+        "sec": "能力与特长",
+        "title": "持盾",
+        "body": "Boris 平时跟同队的野牛 Darwen 对练。照他的说法，Darwen 抡起最大的一把剑往盾上连劈，累得直喘气时，Boris 的一双蹄子在沙地上才往后挪了三英寸。",
+        "src": "生日宴 · 选 Edwin 共度休假日且 Boris 未加入两人",
+        "opt": "休假选 Edwin 且 Boris 未加入"
+      },
+      {
+        "id": 13,
+        "sec": "人际关系",
+        "title": "Jayden 队友、巡逻搭档",
+        "body": "Boris 对临时改成两人一组巡街颇有怨言，巴不得能像 57-H 那样放一天假。他和 Jayden 排到同一班时，两人约好在疲兵酒馆外碰头。",
+        "src": "Tiger Day · 吧台、巡逻前的约定",
+        "opt": "休假选 Edwin",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 14,
+        "sec": "人际关系",
+        "title": "Jayden 巡夜的安排",
+        "body": "Edwin 过生日那晚本该由 Boris 巡街，听说 Edwin 请客，他扬言要喝到寿星后悔，还特意找 Alec 队长和 Jayden 商量换班。据 Jayden 说，Boris 就差开口求他们了。",
+        "src": "Allegiances、生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 15,
+        "sec": "人际关系",
+        "title": "Edwin 好友、酒友",
+        "body": "Boris 夸 Edwin 是个好兵，休假时也懂得尽兴。两人喝酒时，Edwin 常跟他聊起小队里的趣事，Boris 见了 Sam 就拿 Edwin 说的对练结果逗他。",
+        "src": "Allegiances · 订酒｜生日宴 · 和 Sam 闲聊",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 16,
+        "sec": "人际关系",
+        "title": "Edwin 替朋友看伤",
+        "body": "Boris 替喝醉酒摔伤了脸的 Edwin 看过一次伤，说他喊起疼来和 Resnick 一样难伺候。",
+        "src": "Tiger Day · Boris 分支",
+        "opt": "休假选 Edwin，Boris 治肩",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 17,
+        "sec": "人际关系",
+        "title": "Resnick 酒馆里的熟人",
+        "body": "Edwin 常在 Boris 面前夸室友，Boris 见了 Resnick，觉得他没有 Edwin 说的那么勇敢，当着 Edwin 的面也照样拿 Resnick 的糗事开玩笑。",
+        "src": "Tiger Day · 吧台",
+        "opt": "休假选 Edwin",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 18,
+        "sec": "人际关系",
+        "title": "Resnick 肩伤",
+        "body": "Boris 发现 Resnick 伤的是平时使剑的那条胳膊，担心肌肉僵硬后连长枪也握不稳。推拿前，他嫌 Resnick 嘴里的麦秆碍事，顺手收进口袋，治完伤又掏出来扔还给他。",
+        "src": "Tiger Day · Boris 分支",
+        "opt": "休假选 Edwin，Boris 治肩",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 19,
+        "sec": "人际关系",
+        "title": "Resnick 再见时的问候",
+        "body": "Boris 颇为得意地问起治疗的效果，Resnick 提醒他，当初推伤自己肩膀的也是他。",
+        "src": "Allegiances · Boris 替 Resnick 治过肩伤",
+        "opt": "Boris 替 Resnick 治过肩伤",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Resnick 后房的客人",
+        "body": "Boris 以为那天和 Resnick 一起待在酒馆后房的是个姑娘。Resnick 本想解释，后来觉得让 Boris 奚落几句也好，就没提 Edwin 的名字。",
+        "src": "Allegiances · Boris 治过肩伤但未加入",
+        "opt": "Boris 治过肩伤但未加入",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Ludwig 另一队的队医",
+        "body": "Boris 替 57-H 的队员看过伤，觉得 Ludwig 每天跟这群人打交道，得有相当好的耐心。",
+        "src": "Tiger Day · 酒馆外｜生日宴 · 两位队医",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Ludwig 药材供应",
+        "body": "Ludwig 说芦荟很快就能补上，Boris 觉得这位同行太乐观，待人也太和气。Boris 还想打听几件 Edwin 的糗事，好留着取笑这位酒友，一连串问题问下来，Ludwig 几乎插不上话。",
+        "src": "生日宴 · 选 Edwin 共度休假日且 Boris 未加入两人",
+        "opt": "选 Edwin 共度休假日且 Boris 未加入两人",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Sam 酒友的队友",
+        "body": "Boris 很少在疲兵酒馆见到 Sam，听说他把大半时间花在训练上，就劝他再忙也该喝一杯放松放松。Boris 还伸手捏了捏 Sam 的胳膊，猜他平时练的是射箭。",
+        "src": "生日宴 · 吧台边",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Russel 间接关联 · 竞技赛",
+        "body": "Boris 一直盼着 57-J 能在破晓竞技赛上露一手，说起 57-H，最关心的就是他们还在不在参赛名单上。",
+        "src": "Tiger Day · 参赛资格｜Allegiances · 告示前",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Russel 酒馆里的谈话",
+        "body": "听哥哥提起疲兵酒馆，Resnick 一度怀疑是 Boris 说出了那天的私事，想想又觉得 Boris 那么好面子，多半不愿提起。",
+        "src": "Bath · Boris 加入后",
+        "opt": "休假选 Edwin，Boris 加入后",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Garret 间接关联 · 竞技赛",
+        "body": "Edwin 告诉 Boris，Garret 说 57-H 仍有参赛资格。Boris 还是认定自己小队突然拿到名额，跟对方能不能参赛有关系。",
+        "src": "Tiger Day · 吧台",
+        "opt": "休假选 Edwin",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Garret 后来的名单",
+        "body": "得知两支小队都能上场，Boris 才当着 Resnick 的面改了口，说 57-J 拿到的应该是别队的名额。",
+        "src": "Allegiances · 酒馆外",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Gunther 间接关联 · 交手",
+        "body": "说起自己持盾的本事，Boris 爱拿平时跟同队野牛 Darwen 的对练举例，细数 Darwen 拿重剑连砍了多少下，自己又只退了多远。",
+        "src": "生日宴 · 两位队医谈训练",
+        "opt": "休假选 Edwin 且 Boris 未加入",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "Gunther 酒馆里的传闻",
+        "body": "Boris 听说 Resnick 被人发现时一丝不挂，身上却几乎没有伤，便拿自己当队医的经验作担保，断言 Resnick 在遇袭这件事上撒了谎。",
+        "src": "Allegiances · 未请 Boris 治肩时",
+        "opt": "未请 Boris 治肩",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "Alec 队长",
+        "body": "Boris 原本要在 Edwin 生日当晚巡街，为了赴宴，特地去找 Alec 和 Jayden 商量换班。",
+        "src": "生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "boris-f0",
+        "reverse": ""
+      }
     ],
-    [
-      "读书",
-      "同一本冒险小说",
-      "resnick ludwig",
-      "Bear Day · 在图书馆桌边回到阅读的分支",
-      true,
-      "Resnick 一向觉得自己很会猜故事的下文，读完小说开头那一小段就跟 Ludwig 讨论起来。听朋友分析得那么细，Resnick 很想读读 Ludwig 自己写的小说。",
-      "Ludwig 从小就跟母亲一起读冒险故事，光看开头就能猜出好几种可能的情节，还能一一说出理由。Resnick 劝他也写一本时，Ludwig 先是担心值勤之余抽不出空来，慢慢又想起自己小时候就有过这个心愿。"
+    "jayden": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "街边的急救",
+        "body": "巡街时有人向 Jayden 报信，说附近传出了尖叫声。他赶到时只见 Resnick 倒在街边，毛上沾着干涸的血迹。Jayden 只懂些急救，当时没看出有哪处伤得很重，原想送他回 57-J 找 Boris 看伤，见 57-H 的哨所更近，就直接把人送到了 Ludwig 那里。",
+        "src": "Conflicting Feelings · 遇袭后｜Tiger Day · Jayden 在窗边的回忆",
+        "opt": ""
+      },
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "街边的急救",
+        "body": "Jayden 回到哨所便向自己的队长报告了经过。等 Resnick 再向他打听袭击者的下落，他也无从回答，赶去救人时周围已经没有旁人了。",
+        "src": "Tiger Day · 窗边谈话",
+        "opt": "休假选 Edwin · 与 Jayden 交谈"
+      },
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "夜巡",
+        "body": "Edwin 生日那晚，Jayden 还有夜巡的差事，怕进了酒馆就有人劝酒，只在门外向 Resnick 打听宴会的情形。听说 Edwin 还特地订了很贵的啤酒，他承认自己更想尝一杯了。",
+        "src": "生日宴 · 酒馆门外",
+        "opt": ""
+      },
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "夜巡",
+        "body": "在酒馆门外，Jayden 没发现什么异样，仍应 Resnick 的要求和他分头绕着酒馆搜了几圈。临别时，Jayden 说自己还有半程夜巡要走，答应沿路多留意，哪怕发现一块石头挪了地方也会写进报告，告诉 Resnick 一声。",
+        "src": "生日宴 · 夜间搜查",
+        "opt": ""
+      },
+      {
+        "id": 4,
+        "sec": "外貌与体格",
+        "title": "鬃毛",
+        "body": "Jayden 有一头沿背脊垂下的蓬松鬃毛。Resnick 最早只在疲兵酒馆见过他，彼此还没说过几句话就能凭这头鬃毛从人群中认出他来。",
+        "src": "辞书 · Jayden",
+        "opt": ""
+      },
+      {
+        "id": 5,
+        "sec": "外貌与体格",
+        "title": "骨梳",
+        "body": "Jayden 有一把雕工精细的骨梳，连巡街时也随身带着。清早洗过鬃毛，他会在太阳底下一边晒一边梳，等鬃毛干了再依次抹上羊毛脂、小麦淀粉和磨细的黏土，最后敷上几种干草药的混合物，重新梳理一遍。",
+        "src": "生日宴 · 酒馆门外谈鬃毛｜原文 wheat starch 指小麦淀粉，汉化作「小麦粉」",
+        "opt": "休假选 Ludwig，或选 Edwin 但 Jayden 未加入"
+      },
+      {
+        "id": 6,
+        "sec": "性格与习惯",
+        "title": "与人交往",
+        "body": "Jayden 每次见到 Resnick 总是笑吟吟的，Resnick 很难想象他发脾气的样子。Jayden 在城里很少见人嚼麦秆，自己尝过一次只觉得酸，见 Resnick 伸手往口袋里掏，便笑着谢绝了。",
+        "src": "辞书 · Jayden｜生日宴 · 酒馆门外",
+        "opt": ""
+      },
+      {
+        "id": 7,
+        "sec": "性格与习惯",
+        "title": "酒馆里的传闻",
+        "body": "Jayden 爱听酒馆里流传的故事，也常拿骑士团的周报作比较。Farovan 村一名退役老兵在家中遇害，酒馆里有人说凶手拿死者的血做了仪式。Jayden 记得周报上写的是死者背部有斧伤，喉咙被割开，调查人员怀疑与红眼怪有关。",
+        "src": "Tiger Day · 谈起 Farovan 村的命案",
+        "opt": "休假选 Edwin · 与 Jayden 交谈"
+      },
+      {
+        "id": 8,
+        "sec": "性格与习惯",
+        "title": "破晓竞技赛",
+        "body": "好几支小队都在猜测 57-J 会不会顶替 57-H 参赛，Jayden 却听说 Edwin 逢人就讲 Garret 已经保证了他们的名额。他原想看看两队交手有几分胜算，听说 Sam 连参加朋友的生日宴都惦记着回去训练，又笑称抽签时最好别碰上他们。",
+        "src": "Tiger Day · 破晓竞技赛｜生日宴 · Sam 离席",
+        "opt": ""
+      },
+      {
+        "id": 9,
+        "sec": "性格与习惯",
+        "title": "酒馆后房",
+        "body": "Jayden 想起 Resnick 在窗边向他打听的事，特地来后房补充几个细节。若 Resnick 隔门谢客，他会为打扰了两人道歉，约好改天再聊。谢绝 Resnick 当面邀请时，Jayden 提到同袍之间这样亲近有违军纪，还说换个场合或许会有不同的回答。",
+        "src": "Tiger Day · Jayden 敲门",
+        "opt": "Jayden 来访 · 未开门或谢绝邀请"
+      },
+      {
+        "id": 10,
+        "sec": "性格与习惯",
+        "title": "酒馆后房",
+        "body": "Jayden 当面夸过 Edwin 的长相，Edwin 也乐得给他看自己的肌肉。提到小队时，Jayden 忽然想起约好和 Boris 一起巡逻，赶紧穿上军装，走到门口仍不忘回头道谢。到了生日宴那晚，他还告诉 Resnick 下次可以再约他。",
+        "src": "Tiger Day · 离开酒馆后房｜生日宴 · 夜谈",
+        "opt": "Jayden 接受邀请"
+      },
+      {
+        "id": 11,
+        "sec": "人际关系",
+        "title": "Boris 队友、巡逻搭档",
+        "body": "听 Resnick 说刚在外头碰见 Boris，Jayden 就猜到这位队友又在拿人寻开心了。在 Jayden 看来，Boris 是个出色的士兵，更是个好队医。他对骑士团忠心耿耿，有时也拿同样的标准苛求别人。",
+        "src": "Tiger Day · 窗边谈话",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 12,
+        "sec": "人际关系",
+        "title": "Boris 夜巡",
+        "body": "Edwin 生日那晚本该由 Boris 巡街。Jayden 笑说 Boris 为了换班，就差求他和队长 Alec 了，还特意嘱咐 Resnick 别把这话传回 Boris 耳朵里，免得自己往后总得听他念叨。",
+        "src": "生日宴 · 换班",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 13,
+        "sec": "人际关系",
+        "title": "Resnick 酒馆里的熟人",
+        "body": "Jayden 记得 Resnick 爱嚼麦秆，跟他聊天时也能一眼看出他走了神。听 Resnick 郑重道谢，Jayden 笑着说，等他下次休班，Resnick 请他喝一杯就好。",
+        "src": "Tiger Day · 窗边谈话｜生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 14,
+        "sec": "人际关系",
+        "title": "Resnick 给朋友的答复",
+        "body": "Jayden 特意向 Resnick 道了谢，说下次再邀他，他也乐意来。以前他从没想过跟同袍这样亲近，更别说是自己小队的人。Resnick 听得脸上发烫，忍住了摇尾巴的冲动，笑着朝他点点头。",
+        "src": "生日宴 · Jayden 加入后",
+        "opt": "休假选 Edwin，Jayden 加入后",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 15,
+        "sec": "人际关系",
+        "title": "Edwin 酒馆里的熟人",
+        "body": "Edwin 四处替小队澄清传闻，连 57-J 的 Jayden 也听到了。Edwin 过生日那晚，Jayden 在外头巡街，怕一进酒馆就有人劝酒，便向出来透气的 Resnick 打听里面有多热闹。",
+        "src": "Tiger Day · 竞技赛｜生日宴 · 门外闲谈",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 16,
+        "sec": "人际关系",
+        "title": "Edwin 对 Edwin 的印象",
+        "body": "Jayden 私下告诉 Resnick，Edwin 正是自己喜欢的类型。以前听说的都是 Edwin 和酒馆里那些姑娘的事，Jayden 一直以为他更喜欢姑娘，从没想过问问他愿不愿意跟自己试试。",
+        "src": "生日宴 · Jayden 加入后",
+        "opt": "休假选 Edwin，Jayden 加入后",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 17,
+        "sec": "人际关系",
+        "title": "Ludwig 57-H 的队医",
+        "body": "Jayden 在 Heirdall 巡街时能替人做些急救，拿不准伤势时会先确认伤员没有大碍，再把人送到哨所交给队医。",
+        "src": "Tiger Day · 巡逻时的见闻",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 18,
+        "sec": "人际关系",
+        "title": "Ludwig 回到哨所",
+        "body": "Jayden 记得自己把 Resnick 送回去时，Ludwig 急得慌了神。Jayden 自己也很担心 Resnick，Garret 又拉着他问了好久，问得他差点以为队长怀疑自己就是凶手。",
+        "src": "Tiger Day · Jayden 回忆当晚",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 19,
+        "sec": "人际关系",
+        "title": "Garret 57-H 的队长",
+        "body": "好几支队伍都在猜 57-J 是不是顶了 57-H 的参赛名额。Jayden 听 Edwin 说 Garret 已经向队员保证过名额还在，觉得传闻未必可靠。",
+        "src": "Tiger Day · 竞技赛的名额",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Garret 巡逻兵的印象",
+        "body": "那晚 Garret 盘问得很细，Jayden 差点以为队长连他也怀疑上了。Resnick 听了忍不住笑，觉得这确实像队长的作风。",
+        "src": "Tiger Day · 遇袭当晚",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Sam 57-H 的士兵",
+        "body": "Jayden 原本很期待在破晓竞技赛上和 57-H 交手。听说 Sam 每天早晚都要加练，连朋友过生日也不例外，他笑着跟 Resnick 说，抽签时还是避开他们为好。",
+        "src": "Tiger Day · 窗边谈话｜生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Russel 间接关联 · 家乡",
+        "body": "Russel 兄弟俩从小跟父亲学会了嚼麦秆，Jayden 在 Heirdall 长大，身边很少有人有这个习惯。",
+        "src": "生日宴 · 家乡｜Arrival · 父亲的习惯",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Russel 酒馆里的谈话",
+        "body": "Russel 问起酒馆里的事，Resnick 一度怀疑是 Jayden 说出去的，想想又觉得 Jayden 虽然随和，也不会逢人就讲那天的私事。",
+        "src": "Bath · Jayden 加入后",
+        "opt": "休假选 Edwin，Jayden 加入后",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Gunther 间接关联 · 旧城",
+        "body": "Jayden 从小住在老城区附近，如今随队在城里巡街，也会留心骑士团通缉令上那些人的相貌。",
+        "src": "生日宴 · 老家｜Tiger Day · 通缉令",
+        "opt": "",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Gunther 酒馆里的传闻",
+        "body": "Jayden 在街边找到 Resnick 时，附近已经看不到袭击者了。后来听 Resnick 描述那几个佣兵的长相，Jayden 才认出是通缉令上的人。至于骑士团里藏着恶魔的传闻，他说只有碰上烂醉的酒客才听得到。",
+        "src": "Tiger Day · 休假选 Edwin，在 Boris 挑衅时不干预，转到窗边谈话",
+        "opt": "休假选 Edwin，Boris 挑衅时不干预",
+        "other": "gunther",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Alec 队长",
+        "body": "据 Jayden 说，为了赶上 Edwin 的生日宴，Boris 找他和 Alec 队长换班时几乎是在恳求两人。",
+        "src": "生日宴 · 酒馆门外",
+        "opt": "",
+        "other": "jayden-f0",
+        "reverse": ""
+      }
     ],
-    [
-      "竞技赛",
-      "从看台到赛场",
-      "resnick edwin russel",
-      "辞书 · 破晓竞技赛（仅 Public 14.6）｜Tiger Day · 酒馆｜Day of Reprieve · 河边",
-      false,
-      "Resnick 小时候只跟家人去看过一次破晓竞技赛，至今还记得坐在看台上有多兴奋。上一届小队的成绩不太理想，他对今年的比赛依然很有信心。",
-      "竞技赛期间生意好，Edwin 的父母每年都会带他去，父亲还准他去看比赛。听说 Edwin 入团前几乎一届都没错过，Resnick 羡慕得尾巴直拍椅背。",
-      "Russel 看过弟弟所在小队的训练，觉得他们有望在比赛里走得很远。他在首都住过一段日子，也希望弟弟能在比赛间隙抽空逛逛这座城。"
-    ],
-    [
-      "玩笑",
-      "兄弟和朋友的恶作剧",
-      "resnick edwin ludwig russel",
-      "辞书 · 捉弄 Edwin｜Bear Day · 在桌边回到阅读的分支｜辞书 · Russel 最棒的恶作剧｜Day of Reprieve · 河边",
-      true,
-      "Resnick 从书上学了个捉弄人的法子，请 Ludwig 帮忙用在 Edwin 身上，害得自己和 Edwin 都被罚打扫了两个星期。Ludwig 也跟着挨了训，Resnick 一连几天买点心给他赔罪。",
-      "Edwin 照队医的建议抹上薄荷油，很快就觉得火辣辣地疼。Ludwig 记得后来 Edwin 也给 Resnick 抹过同样的药膏。",
-      "Ludwig 还记得队长为这事训了他一顿。他至今过意不去，觉得自己身为队医，不该拿 Edwin 对他的信任开玩笑。",
-      "Resnick 十岁左右，Russel 把父亲的剑插在门上，躲进屋里扮红眼怪吓他。母亲罚 Russel 把整座屋子打扫干净，再把门修好。Resnick 至今也没弄明白哥哥当时是怎么把眼睛弄红的。"
-    ],
-    [
-      "休假日",
-      "兄弟俩怎么过休假日",
-      "resnick russel",
-      "Bath · 两条休假分支｜Day of Reprieve · 露营",
-      true,
-      "Resnick 想把上次休假没能同行的朋友也约出来。先前和 Ludwig 去了图书馆，他就提议找最会挑麦酒的 Edwin 喝一杯。先前和 Edwin 去了酒馆，他就想请熟悉图书馆的 Ludwig 带哥哥去看看馆里丰富的藏书。",
-      "Russel 跟着指挥官去过不少酒馆，平时很少喝酒。难得和弟弟一起休假，他想找个能好好叙旧的地方，Resnick 便提起小队从前去过的河边营地。"
-    ],
-    [
-      "私下的约定",
-      "朋友之间的分寸",
-      "edwin resnick",
-      "Tiger Day · 酒馆后续，含访客分支｜Allegiances、The Shard of Gluttony",
-      true,
-      "Edwin 只想跟室友单独待一会儿，听见 Resnick 开门邀人进来就担心两人的私事会传出去。如果来人谢绝邀请，门一关上，Edwin 就冲 Resnick 发了火。如果来人留下，他等到两人独处才告诉 Resnick 自己当时有多害怕，希望下次能先征得他的同意。",
-      "如果有人加入，Resnick 事后会向 Edwin 道歉，答应下次先问过他。无论那天有没有第三个人在场，后来 Edwin 都提议两人单独吃顿晚饭，Resnick 选了生日宴后的时间。Edwin 连房间都订好了，没能赴约让他很懊恼。"
-    ],
-    [
-      "兄弟",
-      "兄弟之间",
-      "edwin ludwig russel",
-      "Tiger Day 之后 · Allegiances｜Bear Day 之后 · 生日宴｜Day of Reprieve · 营火旁",
-      true,
-      "Edwin 和 Resnick 同住一间屋，容易看出室友有心事。平日两人说笑惯了，真要问起这件事，Edwin 一时却不知道怎么开口。在他心里，一起上阵的战友就是兄弟，同样惦记着 Resnick 的 Sam 也算在内。",
-      "Ludwig 借着酒意告诉 Resnick，两人比亲兄弟还亲。他愿意等 Resnick 自己开口，即使朋友一直保守秘密也会照样帮忙。说到这里，Ludwig 笑着补了一句，照顾队友也是队医的职责。",
-      "Russel 看得出弟弟有心事，陪他在营火旁静静坐了一会儿。他说自己好久没这样歇过一整天了，兄弟俩也聊起了玉米地后面那片小时候都爱去打盹的山坡。"
-    ],
-    [
-      "酒杯",
-      "值勤和喝酒",
-      "boris jayden edwin sam",
-      "Tiger Day · 酒馆吧台｜Allegiances · 订酒｜生日宴 · 酒馆内外｜生日宴 · Sam 离席",
-      false,
-      "Edwin 约 Boris 拼酒时，Boris 还得跟 Jayden 一起巡逻。他端起杯子灌了一大口清水，喝得脸都皱了起来。",
-      "Jayden 当晚值夜，想进酒馆看看又怕有人劝酒，只在门外打听宴会的情形。听说 Edwin 特地订了很贵的啤酒，他承认自己更想尝一杯了。",
-      "Edwin 把来酒馆喝酒的常客也请进了生日宴。他觉得做东的该带头喝酒，没等拼酒开始就先喝上了。",
-      "Sam 惦记着晚上的训练，玩得尽兴就提前离了席。在门外巡逻的 Jayden 听说 Sam 连朋友过生日也照常训练，很佩服他的自律。"
-    ],
-    [
-      "参赛名额",
-      "两支小队的参赛资格",
-      "boris jayden russel",
-      "Tiger Day · 吧台和窗边｜Arrival、Allegiances · 参赛名单的变动",
-      true,
-      "57-J 原本要留守，突袭过后才接到参赛通知。Boris 一见 Resnick 就拿这事打趣，谢他让出了名额。后来得知两队都能上场，Boris 才承认自己猜错了。",
-      "Jayden 听过好几支小队的猜测，也听说 Edwin 逢人就讲 Garret 已经保证 57-H 能参赛。要是两队都能上场，Jayden 很想跟他们较量一回。",
-      "Russel 快结束进阶训练时才听说弟弟出了事，险些让整支小队失去参赛资格。那时 Resnick 已经醒了，兄弟俩见面时 Russel 还想亲口问问弟弟昏迷了多久。"
-    ],
-    [
-      "医嘱",
-      "两位队医怎么劝人静养",
-      "boris ludwig",
-      "生日宴 · 休假选 Edwin，且 Boris 没有加入两人｜辞书 · Ludwig",
-      true,
-      "Boris 觉得有些伤员得挨一顿训才肯听医嘱。他颇为得意地让 Ludwig 去 57-J 问问，看有谁敢在他吩咐卧床休息后下床走一步。",
-      "Ludwig 觉得让病人安心也有助于治疗。Resnick 熟悉这位老朋友的好脾气，也知道到了该吃药的时候再怎么求情都没用。"
-    ],
-    [
-      "巡逻之约",
-      "约在酒馆门外",
-      "boris jayden",
-      "Tiger Day · Boris 和 Jayden 分别加入两人后的情节",
-      true,
-      "听 Resnick 说抱歉耽搁了他的时间，Boris 想起还得去门外跟 Jayden 碰头巡逻。他匆匆穿好军装，临走还说下次在酒馆碰上要找 Resnick 和 Edwin 算账。",
-      "Jayden 提起自己小队的事，话说到一半想起和 Boris 的约定，赶紧套上军装往外走。到了门口他停下脚步，回头笑着向两人道谢，约他们有机会再聚。"
-    ],
-    [
-      "师承",
-      "从队长那里学来的本事",
-      "garret sam ludwig resnick",
-      "Conflicting Feelings · 在不同分支观看两组对练｜生日宴 · 两位队医在吧台的谈话、夜巡｜辞书 · 遇见 Sam",
-      false,
-      "Garret 教近身格斗时先让队员放下兵器。亲自陪练时，只要对方有一招没防住，他就会停下来把动作拆开讲清楚，再从头练一遍。",
-      "Sam 个子小，动作快，跟高出自己一大截的 Edwin 对练时用上了队长教的身法。他一闪身避开迎面的一拳，趁 Edwin 露出空当扫他的腿。",
-      "Ludwig 记得队长说过，举盾能挡住多重的一击，很大程度上取决于双脚怎么站。听 Boris 说起在沙地上挡住重剑的经历，Ludwig 猜那双结实的蹄子也帮了不少忙。",
-      "Resnick 跟 Garret 学会了集中精神分辨周围的气味，使长枪时的那套步法则是同队的 Sam 教的。"
-    ],
-    [
-      "加练",
-      "训练结束以后",
-      "sam garret edwin",
-      "The Shard of Sloth · 医务室｜生日宴 · 离席",
-      true,
-      "竞技赛临近，Sam 把早晚的空闲都用来训练。队长不准他再练到深夜，他难得争辩了几句，坚持说自己知道什么时候该停。",
-      "Garret 一向欣赏 Sam 的干劲，也把合理分配体力看作训练的基本功。Sam 学会把握分寸以前，每次加练都得听队长安排。",
-      "Edwin 约 Sam 下午训练结束后一起吃饭，想让他尝尝苦练一场再饱餐一顿的滋味。按 Edwin 的说法，Sam 要是不来，他就亲自把人扛到厨房去。"
-    ],
-    [
-      "画像",
-      "通缉令上的那对角",
-      "garret resnick gunther",
-      "Conflicting Feelings · 口供｜Bath · 通缉令｜Fated Encounter · 城里的关卡",
-      true,
-      "Garret 估计，就算这群人已经离开 Heirdall，沿途小村庄的哨所也该贴上他们的画像了。",
-      "Resnick 对仓库里发生的事记得不全，仍能仔细描述那几个人的相貌。Garret 跟指挥官谈起追查进展时，特意提到这份口供帮了忙。",
-      "Gunther 平日很喜欢自己那对漂亮的角。如今到处贴着他的画像，这对角实在太好认了，他想不出怎么才能混过眼前的关卡。"
-    ],
-    [
-      "以小搏大",
-      "Sam 教的激将法",
-      "sam resnick gunther",
-      "Allegiances · 长枪对练｜Unlikely Alliances · 街巷交手",
-      true,
-      "Sam 跟 Edwin 对练时常常故意惹他生气，等他急着抢攻就能找到破绽。Resnick 来请教怎么对付更强的对手时，Sam 把这招也教给了他。",
-      "Resnick 用长枪跟黑狼保持距离时想起了 Sam 教的激将法。他笑黑狼只会使蛮力，还嫌他身上有股沼泽的臭味，惹得黑狼一心只想对付他。",
-      "Resnick 说光靠蛮力挥棍子，身边这头牛也办得到，听得 Gunther 直皱眉。黑狼掐住 Resnick 的脖子时，Gunther 抡起桌腿砸在黑狼头上，连桌腿都打断了。"
-    ],
-    [
-      "藏书",
-      "床垫下的书"
-    ],
-    [
-      "敲门",
-      "酒馆后房的敲门声"
-    ],
-    [
-      "伤势",
-      "伤口的新旧",
-      "resnick jayden ludwig boris",
-      "Tiger Day · 窗边谈话｜Bear Day · 队医的判断｜Allegiances · Boris 没替 Resnick 治肩伤时",
-      true,
-      "Resnick 和佣兵交手时挨了不少刀，至今还记得那阵疼痛，落败之后的事就说不大清了。",
-      "Jayden 认出倒在街上的灰狼是 Resnick，毛上还沾着干涸的血迹。他说自己只懂些急救，当时没看出有哪处伤得很重。",
-      "Ludwig 发现连较深的伤口都已经开始结疤，看起来像是几个星期前受的伤。他把这件事报告给队长，私下又怀疑自己是不是看错了。",
-      "Boris 听说 Resnick 被发现时衣不蔽体，身上却几乎没伤，便认定他隐瞒了实情。他觉得凭自己当队医的经验，当然有理由再追问几句。"
-    ],
-    [
-      "当值",
-      "生日宴后的值勤表",
-      "garret edwin sam ludwig",
-      "The Shard of Gluttony · 生日宴翌日，主线",
-      true,
-      "Garret 认为喝过头的人各自有责，带头劝酒的 Edwin 也得赔偿酒馆的损失。家里可以先替他垫钱，往后每一枚金币都得由他亲自挣回来。",
-      "从屋顶到浴室，哨所里能打扫的地方几乎都归了 Edwin。他担心耽误巡逻，队长告诉他巡逻照旧，打扫占的是他自己的休息时间。",
-      "队长肯定了 Sam 提早离席的做法，给全队加排夜巡时也算上了他。Resnick 看得出 Sam 在生他们几个的气，也知道他更愿意把晚上的空闲留给练武。",
-      "Ludwig 也记不清宴会是怎么散的。第二天一早他就忙着替人处理瘀伤，检查过队友的身体后向队长确认自己和 Edwin、Resnick 三人都能照常当值。"
+    "gunther": [
+      {
+        "id": 0,
+        "sec": "生平",
+        "title": "「雄角」佣兵团",
+        "body": "Gunther 手下有一只鬣狗和一只水獭，接什么生意、如何交涉都由他拿主意。有一回水獭想替大伙儿答话，刚张嘴便让 Gunther 的嗓门盖了过去。",
+        "src": "What Really Lies Within · 三人的分工",
+        "opt": ""
+      },
+      {
+        "id": 1,
+        "sec": "生平",
+        "title": "旧仓库的委托",
+        "body": "红眼怪付给 Gunther 一大笔金币，要他把 Resnick 活着带回来。事后他向 Resnick 发誓，早知道对方能变成恶魔，自己绝不会接这笔生意。等狐狸来讨债时，他又怪雇主事先没说清楚，否则就会多要些钱，多雇几个人。",
+        "src": "Fated Encounter、Unlikely Alliances · 委托人的身份",
+        "opt": "主线"
+      },
+      {
+        "id": 2,
+        "sec": "生平",
+        "title": "通缉令",
+        "body": "仓库一役后，Gunther 的两名手下吓得打算结伴去村里种田，留下他独自在 Heirdall 藏了几个星期。他一向引以为傲的那对角连兜帽也遮不住，很容易让人对照画像认出他来。他怕过不了出城的关卡，四处撕酒馆里的通缉令，骑士团又把它们贴了回去。",
+        "src": "Fated Encounter · 巷中重逢｜Unlikely Alliances · 谈起佣兵团",
+        "opt": "主线"
+      },
+      {
+        "id": 3,
+        "sec": "生平",
+        "title": "仓库的另一种结局",
+        "body": "若 Resnick 在仓库被俘，Gunther 不想再打伤这么值钱的俘虏，便把他扛上肩，催手下趁骑士团还没发现少了人赶快动身。",
+        "src": "What Really Lies Within · 被俘后未干预",
+        "opt": "仓库普通结局 · 被俘后不干预"
+      },
+      {
+        "id": 4,
+        "sec": "生平",
+        "title": "仓库的另一种结局",
+        "body": "Gunther 把 Resnick 留在身边，始终不肯说是谁雇了他们，也不肯说雇主为什么要抓他。两个月后，Resnick 想起自己每次逃跑都要挨罚，仍认定自己是骑士团的士兵。一年后，「雄角」已有几十名佣兵，听见 Resnick 也跟手下一样叫自己「老大」，Gunther 笑得很得意。",
+        "src": "What Really Lies Within · 被俘后干预 Gunther",
+        "opt": "仓库色欲结局 · 被俘后干预 Gunther"
+      },
+      {
+        "id": 5,
+        "sec": "生平",
+        "title": "与 Alon 的遭遇",
+        "body": "在联动篇里，Gunther 遇上了带着匕首的 Alon。Alon 跟雇主描述的模样不大一样，Gunther 觉得只要是狼就行，便让手下从两侧堵住他的退路。",
+        "src": "Shelter · 独立故事",
+        "opt": "Shelter 联动篇 · 独立故事"
+      },
+      {
+        "id": 6,
+        "sec": "外貌与体格",
+        "title": "白角与伤疤",
+        "body": "Gunther 是一头高大的黑公牛，厚实的皮肤上留着不少伤疤，头上一对白角又尖又亮。他和两个手下穿着破旧的衣服，一笑就能看出各自缺了几颗牙。",
+        "src": "辞书 · Gunther｜What Really Lies Within · 仓库初遇",
+        "opt": ""
+      },
+      {
+        "id": 7,
+        "sec": "性格与习惯",
+        "title": "佣兵的名声",
+        "body": "Gunther 以佣兵的身份为荣，报出团名时还会指一指头上的角。他承认佣兵什么样的差事都接，听人把他们当作寻常强盗却总要争辩几句。即便团里只剩他一人，打赢了架他仍喜欢以「雄角」首领的身份夸耀自己的战绩。",
+        "src": "What Really Lies Within · 团名｜Fated Encounter、Unlikely Alliances · 重逢与交手",
+        "opt": "主线"
+      },
+      {
+        "id": 8,
+        "sec": "性格与习惯",
+        "title": "城外的规矩",
+        "body": "在 Gunther 看来，破晓骑士团在大城里很有威望，城外偏远地方的规矩就由他们这些人定。",
+        "src": "What Really Lies Within · Gunther 谈城外｜Bath · 骑士团的辖区",
+        "opt": ""
+      },
+      {
+        "id": 9,
+        "sec": "能力与特长",
+        "title": "握棒的姿势",
+        "body": "Gunther 的木棒比另外两根粗实，棒身满是磕碰的痕迹，至今还用得好好的。三人摆开架势时，鬣狗和水獭只是举起木棒准备挥击，Gunther 则握紧棒柄末端，双脚分开，腰背挺直。",
+        "src": "What Really Lies Within · 兵器与站姿",
+        "opt": ""
+      },
+      {
+        "id": 10,
+        "sec": "能力与特长",
+        "title": "近身交手",
+        "body": "Gunther 挥棒之后常紧跟着用肩膀撞人，想借体重把对手撞倒。他也会像握剑一样举起木棒佯攻，等对手抬高兵器格挡，鬣狗就趁机挥棒打对方的腿。",
+        "src": "What Really Lies Within · 肩撞与佯攻",
+        "opt": ""
+      },
+      {
+        "id": 11,
+        "sec": "能力与特长",
+        "title": "巷战",
+        "body": "在巷子里，Gunther 藏在斗篷底下的那截木头像是临时从碎石堆里捡来的。他单手挥棒，趁 Resnick 举枪格挡，一拳打在他的侧腹。",
+        "src": "Fated Encounter · 巷战",
+        "opt": "主线"
+      },
+      {
+        "id": 12,
+        "sec": "能力与特长",
+        "title": "与 Resnick 联手",
+        "body": "Resnick 曾当着黑狼的面说，光靠蛮力挥棍子，身边这头牛也办得到，听得 Gunther 直皱眉。黑狼掐住 Resnick 的脖子时，Gunther 抡起桌腿砸在黑狼头上，连桌腿也打断了。",
+        "src": "Unlikely Alliances · 街巷交手",
+        "opt": "主线"
+      },
+      {
+        "id": 13,
+        "sec": "人际关系",
+        "title": "Resnick 对手",
+        "body": "在 Gunther 看来，活捉破晓骑士团的士兵固然冒险，「雄角」却有本事对付 Resnick 这样看上去刚受完训的年轻人。",
+        "src": "What Really Lies Within · 自报家门｜Fated Encounter · Gunther 的回忆",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 14,
+        "sec": "人际关系",
+        "title": "Resnick 仓库里的记忆",
+        "body": "Gunther 坚称向来都是自己说了算，提起 Resnick 变身后的模样时红着脸移开了视线。他宁可再跟持枪的 Resnick 打一场，也不肯让对方带走自己。",
+        "src": "Fated Encounter · 再次交手",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 15,
+        "sec": "人际关系",
+        "title": "Resnick 短暂的默契",
+        "body": "Gunther 起初以为 Resnick 和黑狼合伙给他设了圈套。两人联手对付黑狼时，Gunther 觉得 Resnick 不太会保护自己，但比他预想的能打，尤其有胆气。雇主来讨债时，Gunther 指着身旁的 Resnick，让对方自己动手抓人。",
+        "src": "Unlikely Alliances · 街巷交手",
+        "opt": "",
+        "other": "resnick",
+        "reverse": ""
+      },
+      {
+        "id": 16,
+        "sec": "人际关系",
+        "title": "Edwin 间接关联 · 钱袋",
+        "body": "Gunther 接生意时看重的是雇主肯出多少金币。手下那只鬣狗手脚很快，连士兵腰带上的钱袋也敢偷。",
+        "src": "What Really Lies Within · 街上的鬣狗",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 17,
+        "sec": "人际关系",
+        "title": "Edwin 钱袋的用处",
+        "body": "Gunther 受雇活捉 Resnick，手下的鬣狗当街偷走 Resnick 的钱袋，好让他一路追进旧仓库。",
+        "src": "What Really Lies Within · 仓库里的委托",
+        "opt": "",
+        "other": "edwin",
+        "reverse": ""
+      },
+      {
+        "id": 18,
+        "sec": "人际关系",
+        "title": "Ludwig 间接关联 · 护甲",
+        "body": "Gunther 挥棒的力道很大，隔着厚布甲也能打得人疼出声来。",
+        "src": "What Really Lies Within · 肩头的一击",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 19,
+        "sec": "人际关系",
+        "title": "Ludwig 布甲下的伤",
+        "body": "水獭一把抓住枪尾，Resnick 没能及时躲开，肩头挨了 Gunther 一棒。布甲虽卸去了大半力道，他还是疼得哼了一声。",
+        "src": "What Really Lies Within · 交手经过",
+        "opt": "",
+        "other": "ludwig",
+        "reverse": ""
+      },
+      {
+        "id": 20,
+        "sec": "人际关系",
+        "title": "Russel 间接关联 · 佣兵的名声",
+        "body": "Gunther 很在意「雄角」的名声，听到有人当面说他是罪犯便强调自己带的是佣兵团，接的差事五花八门。",
+        "src": "Fated Encounter · 团名与名声",
+        "opt": "",
+        "other": "russel",
+        "reverse": ""
+      },
+      {
+        "id": 21,
+        "sec": "人际关系",
+        "title": "Boris 间接关联 · 交手",
+        "body": "Gunther 挥棒后紧接着用肩膀撞向对手，趁对方侧身躲闪，守在一旁的鬣狗便有机会挥棒击向他的肋部。",
+        "src": "What Really Lies Within · 夹击",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 22,
+        "sec": "人际关系",
+        "title": "Boris 军装的破损",
+        "body": "据 Gunther 回忆，他们三人已经制住了 Resnick，随后这头灰狼突然变得高大起来，撑破了军装，头上还长出了弯角。",
+        "src": "Fated Encounter · Gunther 的证词",
+        "opt": "",
+        "other": "boris",
+        "reverse": ""
+      },
+      {
+        "id": 23,
+        "sec": "人际关系",
+        "title": "Jayden 间接关联 · 旧城",
+        "body": "Heirdall 旧城有座废弃已久的仓库，门上还留着破晓骑士团的标志。Gunther 和手下事先做了准备，鬣狗一进门就能捡起放在门边的木棒。",
+        "src": "辞书 · 旧仓库｜What Really Lies Within · 门边的木棒",
+        "opt": "",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 24,
+        "sec": "人际关系",
+        "title": "Jayden 酒后的话",
+        "body": "Gunther 起初发誓没跟任何人谈过 Resnick 的秘密，后来承认自己喝醉时可能在几家酒馆里提过，觉得当时没人会信一个醉汉的话。",
+        "src": "Fated Encounter · Gunther 的说法",
+        "opt": "",
+        "other": "jayden",
+        "reverse": ""
+      },
+      {
+        "id": 25,
+        "sec": "人际关系",
+        "title": "Garret 间接关联 · 佣兵团",
+        "body": "Gunther 介绍自己的佣兵团时会指一指头上的角。他以「雄角」首领的身份为荣，听到有人把佣兵和强盗混为一谈，总要争辩几句。",
+        "src": "What Really Lies Within · 旧仓库｜Fated Encounter · 团名与名声",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 26,
+        "sec": "人际关系",
+        "title": "Garret 未写成的报告",
+        "body": "Resnick 想把 Gunther 押回哨所，又担心他把仓库里的见闻说给 Garret 听，到时队长就得把这些事写进报告。没能抓住 Gunther，Resnick 心里有些庆幸，也为此感到羞愧。",
+        "src": "Unlikely Alliances · Resnick 的顾虑",
+        "opt": "",
+        "other": "garret",
+        "reverse": ""
+      },
+      {
+        "id": 27,
+        "sec": "人际关系",
+        "title": "Sam 间接关联 · 巡逻",
+        "body": "Gunther 挥起木棒，常能凭身高和力气逼得对手后退。Sam 教 Resnick 对付比自己强壮的对手时，建议他用最顺手的长枪跟对方拉开距离。",
+        "src": "What Really Lies Within · 棍术｜Allegiances · 长枪",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 28,
+        "sec": "人际关系",
+        "title": "Sam 早班的安排",
+        "body": "那天早上，Resnick 接替 Sam 巡逻，遇上了埋伏在旧仓库里的 Gunther 一伙。事后 Edwin 说，要是 Resnick 没主动请缨，受伤的兴许就是 Sam。",
+        "src": "What Really Lies Within、Conflicting Feelings · 当天的巡逻",
+        "opt": "",
+        "other": "sam",
+        "reverse": ""
+      },
+      {
+        "id": 29,
+        "sec": "人际关系",
+        "title": "鬣狗和水獭",
+        "body": "Gunther 带着一只鬣狗和一只水獭接活，三人同用木棒，围攻对手时彼此掩护。据他后来所说，两名手下在仓库一役后受了惊，打算结伴去村里种田。",
+        "src": "What Really Lies Within · 旧仓库｜Fated Encounter · 手下的去向",
+        "opt": "",
+        "other": "gunther-f0",
+        "reverse": ""
+      },
+      {
+        "id": 30,
+        "sec": "人际关系",
+        "title": "红眼狐狸 雇主",
+        "body": "狐狸出钱要 Gunther 活捉 Resnick，却没说这名士兵能变成恶魔。Gunther 事后抱怨，要是早知道对手有这个本领，他就会多要些钱，多雇几个人。",
+        "src": "Fated Encounter、Unlikely Alliances · 委托人的身份",
+        "opt": "",
+        "other": "gunther-f1",
+        "reverse": ""
+      },
+      {
+        "id": 31,
+        "sec": "人际关系",
+        "title": "Kormack 持斧的黑狼",
+        "body": "Kormack 试图杀死 Gunther，迫使他与原先要抓捕的 Resnick 联手自保。Gunther 怪罪雇主事先没交代清楚，害得自己既失去了手下，又遭到追杀。",
+        "src": "Unlikely Alliances · 巷战与雇主现身",
+        "opt": "",
+        "other": "gunther-f2",
+        "reverse": ""
+      }
     ]
-  ],
-  "variants": {
-    "16": [
+  },
+  "names": {
+    "resnick": "Resnick",
+    "edwin": "Edwin",
+    "ludwig": "Ludwig",
+    "sam": "Sam",
+    "garret": "Garret",
+    "russel": "Russel",
+    "boris": "Boris",
+    "jayden": "Jayden",
+    "gunther": "Gunther",
+    "resnick-f0": "父亲",
+    "resnick-f1": "母亲",
+    "resnick-f2": "Brigham",
+    "resnick-f3": "Jen",
+    "edwin-f0": "父母",
+    "ludwig-f0": "Jen",
+    "garret-f0": "村里的灰狼",
+    "russel-f0": "父亲",
+    "russel-f1": "母亲",
+    "russel-f2": "Brigham",
+    "boris-f0": "Alec",
+    "jayden-f0": "Alec",
+    "gunther-f0": "鬣狗和水獭",
+    "gunther-f1": "红眼狐狸",
+    "gunther-f2": "Kormack"
+  },
+  "head": {
+    "resnick": [
+      "人物志",
+      "",
+      "Resnick 是一头在村里农场长大的灰狼，追随哥哥 Russel 加入破晓骑士团，现为驻守 Heirdall 的 57-H 小队长枪手。他和受训时结识的好友 Edwin 一起申请加入同一支小队，如今同住宿舍，休假时也常结伴出门。",
+      "辞书 · Resnick、Edwin、Heirdall 与 Resnick 的卧室",
       [
-        "找书时选择色欲",
-        "Bath · 休假选 Ludwig，在图书馆找书时选色欲",
-        "resnick russel",
-        "Resnick 想找个能独自去图书馆的日子，把误带回来的那本粉色封面的书夹在其他书里悄悄还掉。哥哥刚翻了几页，他就伸手去抢，没够着书，整个人扑在了床上。",
-        "Russel 像小时候那样把书高高举起，让弟弟伸手也够不着。他拿书里的内容打趣弟弟，也没忘记提醒他留意骑士团的规矩。"
+        [
+          "种族",
+          "灰狼"
+        ],
+        [
+          "编制",
+          "57-H 小队"
+        ],
+        [
+          "职务",
+          "长枪手"
+        ],
+        [
+          "家庭",
+          "Russel 的弟弟"
+        ]
       ],
-      [
-        "找书时不干预",
-        "Bath · 休假选 Ludwig，在图书馆找书时不干预",
-        "resnick russel",
-        "Resnick 想把那本介绍红眼怪的书夹在其他书里还回去，见哥哥翻看也忍着没去抢，怕显得太在意。哥哥猜他还惦记着上次的突袭，他就顺着这话瞒下了借书的缘由。",
-        "Russel 能理解弟弟想多了解敌人。他翻到书里介绍红眼怪风俗的好几章，还看见短短一章讲到他们的魔法。骑士团明令禁止研究这类魔法，他便劝弟弟换本书读。"
-      ]
+      "Resnick",
+      ""
     ],
-    "17": [
+    "edwin": [
+      "人物志",
+      "",
+      "Edwin 是破晓骑士团 57-H 小队的剑士，出身行商家庭，受训时结识了好友 Resnick。两人结业前向教官申请分到同一支小队，如今同住在 Heirdall 哨所的一间宿舍里。",
+      "辞书 · Edwin｜Day of Reprieve · 出发露营｜Tiger Day · 酒馆谈心",
       [
-        "没有开门",
-        "Tiger Day · 敲门时不干预 Resnick",
-        "boris jayden edwin",
-        "Boris 想起先前跟 Resnick 之间的事，特地来找他聊几句。听说 Resnick 正忙，他咂了咂嘴，临走还嘟囔着说本来也没多要紧。",
-        "Jayden 想起了 Resnick 先前问过的事，来找他补充几个细节。隔着门听见 Resnick 说抽不开身，他笑着为打扰了两人道歉，约好改天再聊。",
-        "Edwin 和室友一起竖起耳朵听了半晌，脚步声远了，Resnick 还担心对方会折返。依 Edwin 的意思，两人既然都在休假，由着门外的人敲去就是了。"
+        [
+          "种族",
+          "虎"
+        ],
+        [
+          "编制",
+          "57-H 小队"
+        ],
+        [
+          "职务",
+          "剑士"
+        ],
+        [
+          "家庭",
+          "商人家庭"
+        ]
       ],
+      "Edwin",
+      ""
+    ],
+    "ludwig": [
+      "人物志",
+      "",
+      "Ludwig 是破晓骑士团 57-H 小队的队医，作战时主要负责防守。他与 Resnick、Edwin 同期受训，结业后编入同一支小队。",
+      "辞书 · Ludwig、遇见 Sam｜Bear Day · 选书与阅读",
       [
-        "谢绝邀请",
-        "Tiger Day · 开门邀请后对方拒绝，两位访客分属不同路线",
-        "boris jayden edwin",
-        "Boris 记着自己还有差事在身，也提醒 Resnick 休假时得顾及身上那套军装的体面。",
-        "Jayden 觉得和同袍这样亲近有违军纪，临走前提了一句，换个场合他或许会有不同的回答。",
-        "无论门外站的是谁，Edwin 都怕对方看见屋里的自己。门一关上，他便抓住 Resnick 的肩膀，气得直问他怎么敢开门。"
+        [
+          "种族",
+          "棕熊"
+        ],
+        [
+          "编制",
+          "57-H 小队"
+        ],
+        [
+          "职务",
+          "队医"
+        ],
+        [
+          "成长地",
+          "城市"
+        ]
       ],
+      "Ludwig",
+      ""
+    ],
+    "sam": [
+      "人物志",
+      "",
+      "Sam 是破晓骑士团 57-H 小队的士兵，和队医 Ludwig 同住一间宿舍。他幼年时在红眼怪的袭击中失去家人，在北方一座受骑士团资助的孤儿院里长大。Sam 从小就盼着穿上军装，有朝一日也能保护别人的家乡。",
+      "辞书 · Sam｜Conflicting Feelings · 休假安排｜Allegiances · 庭院谈话",
       [
-        "接受邀请",
-        "Tiger Day · 访客加入后，分属两条路线｜生日宴 · Jayden 的夜谈",
-        "boris jayden edwin",
-        "Boris 觉得这场较量还没结束，临走时说下回要找两人算账。Edwin 没想到自己会跟平日一起拼酒的朋友这样亲近。",
-        "Jayden 当面夸过 Edwin 的长相，Edwin 也乐得给他看自己的肌肉。到了生日宴那晚，Jayden 还记得这次相聚，告诉 Resnick 下次可以再约他。",
-        "Edwin 虽然玩得开心，仍介意 Resnick 没有先问过他。他担心来人一声张，私事就会传开，而他一直以为室友跟自己一样想保守这个秘密。"
-      ]
+        [
+          "种族",
+          "郊狼"
+        ],
+        [
+          "编制",
+          "57-H 小队"
+        ],
+        [
+          "职务",
+          "士兵"
+        ],
+        [
+          "室友",
+          "Ludwig"
+        ]
+      ],
+      "Sam",
+      ""
+    ],
+    "garret": [
+      "人物志",
+      "",
+      "Garret 是破晓骑士团 57-H 小队的队长，早年曾在首都的骑士团本部担任教官。他带领四名年轻士兵驻守 Heirdall，平日负责哨所的训练和勤务，也曾率队赴前线与红眼怪交战。",
+      "辞书 · Garret｜Hunted · Hillpeak 要塞｜Arrival · 晨练｜Bath · 前线的突袭",
+      [
+        [
+          "种族",
+          "白狼"
+        ],
+        [
+          "编制",
+          "57-H 小队"
+        ],
+        [
+          "职务",
+          "队长"
+        ],
+        [
+          "年龄",
+          "年近四十"
+        ]
+      ],
+      "Garret",
+      ""
+    ],
+    "russel": [
+      "人物志",
+      "",
+      "Russel 是破晓骑士团指挥官 Desmond Brigham 的随从，也是 57-H 小队长枪手 Resnick 的哥哥。兄弟俩在一个几乎全是狼的小村子里长大，Russel 比弟弟大几岁，先他一步离开家乡，加入骑士团。",
+      "辞书 · Russel｜Arrival · 兄弟叙旧｜Day of Reprieve · 河边",
+      [
+        [
+          "种族",
+          "灰狼"
+        ],
+        [
+          "所属",
+          "破晓骑士团"
+        ],
+        [
+          "身份",
+          "军人"
+        ],
+        [
+          "家庭",
+          "Resnick 的哥哥"
+        ]
+      ],
+      "Russel",
+      ""
+    ],
+    "boris": [
+      "人物志",
+      "",
+      "Boris 是破晓骑士团 57-J 小队的代理队医，驻守 Heirdall，作战时负责持盾。他是疲兵酒馆的常客，也是邻队剑士 Edwin 的好友。",
+      "辞书 · Boris｜Tiger Day · 吧台与窗边｜生日宴 · 两位队医",
+      [
+        [
+          "种族",
+          "野猪"
+        ],
+        [
+          "编制",
+          "57-J 小队"
+        ],
+        [
+          "职务",
+          "代理队医"
+        ],
+        [
+          "作战职责",
+          "持盾手"
+        ]
+      ],
+      "Boris",
+      ""
+    ],
+    "jayden": [
+      "人物志",
+      "",
+      "Jayden 在 Heirdall 长大，家里的房子就在老城区附近。加入破晓骑士团后，他随 57-J 小队驻守家乡，巡街时背着一杆长矛。",
+      "辞书 · Jayden｜生日宴 · 酒馆外的夜谈",
+      [
+        [
+          "种族",
+          "鬃毛鬣狗"
+        ],
+        [
+          "编制",
+          "57-J 小队"
+        ],
+        [
+          "职务",
+          "士兵"
+        ],
+        [
+          "家乡",
+          "Heirdall"
+        ]
+      ],
+      "Jayden",
+      ""
+    ],
+    "gunther": [
+      "人物志",
+      "",
+      "Gunther 是「雄角」佣兵团的首领，曾受雇到 Heirdall 活捉破晓骑士团的士兵 Resnick。",
+      "辞书 · Gunther｜What Really Lies Within · 三人的装束与团名｜Fated Encounter · 佣兵的辩解",
+      [
+        [
+          "种族",
+          "公牛"
+        ],
+        [
+          "所属",
+          "雄角佣兵团"
+        ],
+        [
+          "职务",
+          "首领"
+        ],
+        [
+          "武器",
+          "木棒"
+        ]
+      ],
+      "Gunther",
+      ""
     ]
   }
 }

@@ -1,116 +1,31 @@
-;(() => {
-  'use strict';
-  const open = document.querySelector('#cast-search');
-  const box = document.querySelector('#cast-find');
-  const input = box.querySelector('input');
-  const note = box.querySelector('[role=status]');
-  const list = box.querySelector('nav');
-  const site = open.dataset.site;
-  const en = document.documentElement.lang.startsWith('en');
-  const t = (zh, english) => en ? english : zh;
-  let pending, timer, version = 0;
-
-  function load() {
-    if (window.castLookup) return Promise.resolve();
-    if (!pending) pending = new Promise((resolve, reject) => {
-      const node = document.createElement('script');
-      node.src = 'LOOKUP_URL';
-      node.dataset.guide = site;
-      node.onload = () => window.castLookup ? resolve() : reject();
-      node.onerror = reject;
-      document.head.append(node);
-    }).catch(error => { pending = null; throw error; });
-    return pending;
-  }
-
-  function render(rows) {
-    const pages = new Set();
-    const links = document.createDocumentFragment();
-    for (const {href,title,section} of rows) {
-      const url = new URL(href, new URL('../',location.href));
-      if (url.origin !== location.origin) continue;
-      const local = url.pathname === location.pathname;
-      const key = local ? url.hash || '#resnick' : url.pathname;
-      if (pages.has(key)) continue;
-      pages.add(key);
-      const a = document.createElement('a');
-      a.href = local ? key : url.href;
-      a.textContent = local && section ? section : title;
-      if (local && section) {
-        const label = document.createElement('small');
-        label.textContent = t('人物志','Cast');
-        a.prepend(label);
-      }
-      links.append(a);
+// Keep the guide search lazy. Only the profile corpus is supplied by this page.
+const FOLIO = {
+  site: 'dw',
+  lang: document.documentElement.lang.startsWith('en') ? 'en' : 'zh',
+  home: '../index.html',
+  other: document.documentElement.lang.startsWith('en') ? '../../guide/profiles.html' : '../en/guide/profiles.html',
+  async guide() {
+    const index = new URL('../search.json', location.href);
+    const response = await fetch(index);
+    if (!response.ok) throw new Error('Guide index ' + response.status);
+    return (await response.json()).filter(row => row.href.split('#')[0] !== 'guide/profiles.html')
+      .map(row => ({ ...row, href: new URL(row.href, index).href }));
+  },
+  legacy(hash) {
+    if (!hash || hash.includes('/')) return hash;
+    const [key, part] = hash.split('-');
+    if (key === 'compare') {
+      // Each former comparison opens the corresponding topic in a biography.
+      return ['resnick/r14','resnick/r2','ludwig/r7','resnick/r19','russel/r12',
+        'russel/r9','edwin/r12','russel/r5','boris/r6','boris/r0','ludwig/r13',
+        'boris/r14/jayden','garret/r17','sam/r8','gunther/r2','sam/r19',
+        'resnick/r7','boris/r8','boris/r2','garret/r7'][Number(part)] || 'resnick';
     }
-    list.replaceChildren(links);
-    list.scrollTop = 0;
-    note.textContent = pages.size ? t(pages.size+' 项结果',pages.size+(pages.size===1?' result':' results'))
-      : t('没有找到相关内容','No matches');
+    if (!Object.hasOwn(DATA,key)) return 'resnick';
+    const peer = part || new URLSearchParams(location.search).get('with');
+    const match = DATA[key].find(row => peer === 'links' ? row.other
+      : peer === 'notes' ? ['性格与习惯','Personality and habits','Skills','能力与特长'].includes(row.sec)
+      : peer && row.other === peer);
+    return match ? key + '/r' + match.id + (match.other ? '/' + match.other : '') : key;
   }
-
-  function reset() {
-    ++version;
-    clearTimeout(timer);
-    note.replaceChildren();
-    list.replaceChildren();
-  }
-
-  async function search() {
-    reset();
-    const current = version;
-    const query = input.value.trim();
-    if (!query || !box.open) return;
-    timer = setTimeout(() => { note.textContent = t('正在搜索…','Searching…'); }, 180);
-    try {
-      await load();
-      if (current !== version) return;
-      const rows = await window.castLookup(query);
-      if (current === version) render(rows);
-    } catch {
-      if (current !== version) return;
-      const retry = document.createElement('button');
-      retry.textContent = t('重试','Retry');
-      retry.onclick = search;
-      note.replaceChildren(t('搜索暂时不可用 ','Search unavailable '),retry);
-    } finally {
-      if (current === version) clearTimeout(timer);
-    }
-  }
-
-  open.onclick = () => {
-    box.showModal();
-    input.focus();
-    if (input.value) { input.select(); search(); }
-  };
-  input.oninput = event => {
-    reset();
-    if (!event.isComposing) timer = setTimeout(search,100);
-  };
-  input.oncompositionend = () => { reset(); timer = setTimeout(search,100); };
-  input.onkeydown = event => {
-    if (event.isComposing || event.keyCode === 229) return;
-    const first = list.querySelector('a');
-    if (event.key === 'Enter') {
-      event.preventDefault();
-      if (first) first.click(); else search();
-    } else if (event.key === 'ArrowDown' && first) {
-      event.preventDefault();
-      first.focus();
-    }
-  };
-  list.onkeydown = event => {
-    if (!['ArrowUp','ArrowDown'].includes(event.key)) return;
-    event.preventDefault();
-    const next = event.key === 'ArrowUp' ? event.target.previousElementSibling || input : event.target.nextElementSibling;
-    next?.focus();
-  };
-  list.onclick = event => {
-    const link = event.target.closest('a');
-    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    box.close();
-    if (link.getAttribute('href') === location.hash) window.scrollTo(0,0);
-  };
-  box.addEventListener('close', reset);
-  open.disabled = false;
-})();
+};

@@ -9,7 +9,6 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SITE = ROOT / '_site'
 ASSETS = SITE / 'assets/profiles'
-READER = HERE.parent / 'reader'
 PAGE = 'guide/profiles.html'
 BASE = 'https://demons-within.carambi.com/'
 sys.path.insert(0, str(HERE.parent))
@@ -24,46 +23,49 @@ def asset(name, text):
     return '/' + file.relative_to(SITE).as_posix()
 
 
-def shape(value):
-    if isinstance(value, dict):
-        return {k: shape(v) for k, v in value.items()}
-    if isinstance(value, list):
-        return [shape(v) for v in value]
-    if isinstance(value, str):
-        if '<' in value or '>' in value or not value.strip():
-            raise ValueError('Profile content must be nonempty plain text')
-        return str
-    return value
+def validate(book, art):
+    # The reader interpolates hand-edited source strings as plain text.
+    if any(token in json.dumps(book) for token in ('<', '>')):
+        raise ValueError('Profile entries must be plain text')
+    data, names, head = book['data'], book['names'], book['head']
+    assert len(data) == 9 and data.keys() == art.keys() == head.keys()
+    schema = {}
+    for key, rows in data.items():
+        assert len(head[key]) == 7 and head[key][2] and head[key][3]
+        assert len(head[key][4]) == 4 and names[key] == head[key][5]
+        assert art[key].startswith('data:image/svg+xml;base64,')
+        assert {r.get('other') for r in rows} & data.keys() == data.keys() - {key}
+        assert all(r['id'] == i for i, r in enumerate(rows))
+        for r in rows:
+            assert all(r[k].strip() for k in ('sec', 'title', 'body', 'src'))
+            if 'other' in r:
+                assert r['other'] in names and r['sec'] in ('Relationships', '人际关系')
+        schema[key] = [(r['id'], r.get('other')) for r in rows]
+    return schema
 
 
-def validate(data):
-    people = data['profiles']
-    assert len(people) == 9 and len(data['topics']) == 20
-    for k, person in people.items():
-        assert set(person['relations']) == set(people) - {k}
-        assert all(len(rel) in (3, 5, 6) for rel in person['relations'].values())
-        assert all(key.startswith(k + '-') for key in person.get('extraRelations', {}))
-    for i, row in enumerate(data['topics']):
-        if str(i) in data['variants']:
-            assert len(row) == 2
-            for group in data['variants'][str(i)]:
-                assert len(group[2].split()) == len(group) - 3
-                assert set(group[2].split()) <= set(people)
-        else:
-            assert row[4] is (i not in (0, 3, 8, 12))
-            assert len(row[2].split()) == len(row) - 5 and set(row[2].split()) <= set(people)
+def anchor(key, row):
+    suffix = '/' + row['other'] if row.get('other') else ''
+    return f"{key}/r{row['id']}{suffix}"
 
 
-def index(folder, en, profiles):
-    # No biographies, references, branch titles or choices in search snippets.
+def index(folder, en, book):
     path = folder / 'search.json'
     rows = [r for r in json.loads(path.read_text()) if r['href'].split('#')[0] != PAGE]
     label = 'Character Profiles' if en else '人物志'
-    comparison = 'Character Comparisons' if en else '人物对读'
-    links = {'': label, 'compare-0': comparison, **{k: v['name'] for k, v in profiles.items()}}
-    for key, name in links.items():
-        href = PAGE + ('#' + key if key else '')
-        rows.append(dict(href=href, objectID=href, title=label, section=name if key else '', text=name))
+
+    def append(target, section, *content):
+        href = PAGE + ('#' + target if target else '')
+        rows.append(dict(href=href, objectID=href, title=label, section=section,
+                         text=' '.join(filter(None, content))))
+
+    append('', '', label)
+    for key, entries in book['data'].items():
+        _, _, lead, source, facts, name, _ = book['head'][key]
+        append(key, name, lead, *(' '.join(pair) for pair in facts), source)
+        for row in entries:
+            section = ' · '.join((name, row['sec'], row['title']))
+            append(anchor(key, row), section, row['body'], row['opt'], row['src'])
     path.write_text(json.dumps(rows, ensure_ascii=False, separators=(',', ':')))
     sitemap = folder / 'sitemap.xml'
     xml = sitemap.read_text()
@@ -72,56 +74,50 @@ def index(folder, en, profiles):
         sitemap.write_text(xml.replace('</urlset>', f'  <url><loc>{url}</loc></url>\n</urlset>'))
 
 
-def directory(template, profiles):
+def directory(template, book):
+    """Serve the same deep links and plain text when JavaScript is disabled."""
     links, entries = [], []
-    for key, person in profiles.items():
-        anchor = escape(key)
-        name = escape(person['name'])
-        summary = escape(person['summary'])
-        links.append(f'<a href="#{anchor}">{name}</a>')
-        entries.append(f'<section id="{anchor}"><h2>{name}</h2><p>{summary}</p></section>')
-    return (template.replace('PROFILE_LINKS', ''.join(links))
-                    .replace('PROFILE_SUMMARIES', '\n'.join(entries)))
+    for key, rows in book['data'].items():
+        _, _, lead, source, facts, name, _ = book['head'][key]
+        key, name = escape(key), escape(name)
+        links.append(f'<a href="#{key}">{name}</a>')
+        entries.append(f'<section id="{key}"><h2>{name}</h2><p>{escape(lead)}</p><small>{escape(source)}</small>')
+        entries.append('<dl>' + ''.join(f'<dt>{escape(k)}</dt><dd>{escape(v)}</dd>' for k, v in facts) + '</dl>')
+        for row in rows:
+            title = escape(row['sec'] + ' · ' + row['title'])
+            entries.append(f'<h3 id="{escape(anchor(key, row))}">{title}</h3>')
+            if row['opt']:
+                entries.append(f"<small>{escape(row['opt'])}</small>")
+            entries.extend(f'<p>{escape(p)}</p>' for p in row['body'].splitlines())
+            entries.append(f"<small>{escape(row['src'])}</small>")
+        entries.append('</section>')
+    return template.replace('PROFILE_LINKS', ' · '.join(links)).replace('PROFILE_SUMMARIES', '\n'.join(entries))
+
+
+def js(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
 
 
 def build():
     ASSETS.mkdir(exist_ok=True, parents=True)
-    css = (HERE / 'profiles.css').read_text()
-    for tag in ('SPRITE', 'RUSSEL'):
-        stem = 'characters' if tag == 'SPRITE' else 'russel'
-        svg, = (READER / 'discussion').glob(stem + '.*.svg')
-        assert (SITE / 'assets/reader' / svg.name).read_bytes() == svg.read_bytes()
-        css = css.replace(tag, '../reader/' + svg.name)
-    style = asset('profiles.css', css)
-    lookup = asset('lookup.js', (READER / 'search.js').read_text() + '\n;' +
-                   (ROOT / 'assets/dw-search-core.js').read_text() + """
-;(() => {
-  const lang = document.documentElement.lang.startsWith('en') ? 'en' : 'zh';
-  const url = new URL('../search.json',location.href);
-  let pending;
-  window.castLookup = async raw => {
-    pending ??= window.guide7.json(url).then(rows => DWSearchCore.prepare(rows,lang))
-      .catch(error => { pending = null; throw error; });
-    const [docs,term] = await Promise.all([pending,window.guide7.resolveTerm(raw)]);
-    return DWSearchCore.search(term,docs,lang);
-  };
-})();
-""")
-    script = asset('profiles.js', (HERE / 'profiles.js').read_text() + '\n' +
-                   (HERE / 'profile-search.js').read_text().replace('LOOKUP_URL', lookup))
+    font = "@font-face{font-family:Reader;src:url('../fonts/newsreader-latin-standard-normal.woff2') format('woff2');font-weight:200 800;font-display:swap}\n"
+    style = asset('profiles.css', font + (HERE / 'profiles.css').read_text())
+    script = asset('profiles.js', (HERE / 'profile-search.js').read_text() + '\n;\n' + (HERE / 'profiles.js').read_text())
+    art = json.loads((HERE / 'portraits.json').read_text())
+    portraits = asset('portraits.js', 'const [SITE,VERSION,ART]=' + js(['Demons Within', 'Public 15.0', art]) + ';')
     previews = json.loads((HERE.parent / 'share-previews.json').read_text())['pages']
     schema = None
     for lang, prefix in [('zh', ''), ('en', 'en/')]:
         en = lang == 'en'
         rel = prefix + PAGE
-        data = json.loads((HERE / (lang + '.json')).read_text())
-        validate(data)
-        layout = shape(data)
-        assert schema is None or schema == layout
+        book = json.loads((HERE / (lang + '.json')).read_text())
+        layout = validate(book, art)
+        assert schema is None or layout == schema
         schema = layout
-        content = asset(lang + '.js', 'window.dwCast=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';')
-        index(SITE / prefix, en, data['profiles'])
-        body = directory((HERE / (lang + '.html')).read_text(), data['profiles'])
+        data = [book['data'], book['names'], book['head']]
+        content = asset(lang + '.js', 'const [DATA,NAMES,HEAD]=' + js(data) + ';')
+        index(SITE / prefix, en, book)
+        body = (HERE / 'layout.html').read_text() + directory((HERE / (lang + '.html')).read_text(), book)
         title = escape(previews[rel]['title'])
         desc = escape(previews[rel]['description'])
         name = title.split(' – ')[-1]
@@ -142,6 +138,7 @@ def build():
 <link rel="icon" href="../assets/favicon.svg">
 <link rel="stylesheet" href="{style}">
 <script defer src="{content}"></script>
+<script defer src="{portraits}"></script>
 <script defer src="{script}"></script>
 </head><body>
 {body}
