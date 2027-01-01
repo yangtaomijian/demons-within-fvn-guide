@@ -13,7 +13,7 @@
       name.textContent = english ? 'Demons Within' : '心魔在焉';
       const edition = document.createElement('span');
       edition.className = 'dw-masthead-edition';
-      edition.textContent = english ? 'PLAYER GUIDE · PUBLIC 15.0' : '玩家攻略 · PUBLIC 15.0';
+      edition.textContent = 'Public 15.0';
       edition.setAttribute('aria-hidden', 'true');
       title.append(name, edition);
     }
@@ -24,15 +24,13 @@
     if (heading && !heading.querySelector('.dw-title-phrase')) {
       const eyebrow = document.createElement('p');
       eyebrow.className = 'dw-publication-eyebrow';
-      eyebrow.textContent = english
-        ? 'UNOFFICIAL PLAYER GUIDE · PUBLIC 15.0'
-        : '非官方中文玩家攻略 · PUBLIC 15.0';
+      eyebrow.textContent = english ? 'Guide & Reference' : '攻略与资料';
       heading.before(eyebrow);
       const phrase = document.createElement('span');
       phrase.className = 'dw-title-phrase';
       phrase.textContent = 'Demons Within';
       heading.replaceChildren();
-      if (english) heading.append(phrase, document.createTextNode(' Player Guide'));
+      if (english) heading.append(phrase);
       else heading.append(document.createTextNode('心魔在焉 ('), phrase, document.createTextNode(')'));
     }
     if (document.querySelector('.dw-home-fast-path')) return;

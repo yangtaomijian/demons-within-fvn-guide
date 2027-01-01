@@ -33,14 +33,14 @@ website:
   site-url: "https://demons-within.carambi.com/"
   open-graph:
     locale: zh_CN
-    site-name: "Demons Within 玩家攻略"
+    site-name: "Demons Within"
   twitter-card:
     card-style: summary
   page-footer:
     center: |
-      <div class="dw-publication-footer"><p>非官方玩家攻略，适用于 Demons Within Public 15.0；后续版本可能不同。</p><div class="dw-publication-footer-links"><span>由 <a class="dw-carambi-link" href="https://carambi.com/zh/">Carambi</a> 维护</span><button class="dw-feedback-slot" type="button" disabled title="私下反馈需要启用 JavaScript 并加载反馈表单">私下反馈</button><button id="cursor-style" type="button" role="switch" aria-checked="true" hidden>作品风格指针<span aria-hidden="true"></span></button><a class="dw-back-to-top" href="#">↑ 返回顶部</a></div></div>
-  title: "Demons Within 玩家攻略"
-  description: "《心魔在焉（Demons Within）》Public 15.0 非官方中文玩家攻略，涵盖主线选择、结局、CG 与辞书收集。"
+      <div class="dw-publication-footer"><p>非官方站点</p><div class="dw-publication-footer-links"><span>由 <a class="dw-carambi-link" href="https://carambi.com/zh/">Carambi</a> 维护</span><button class="dw-feedback-slot" type="button" disabled title="私下反馈需要启用 JavaScript 并加载反馈表单">私下反馈</button><button id="cursor-style" type="button" role="switch" aria-checked="true" hidden>作品风格指针<span aria-hidden="true"></span></button><a class="dw-back-to-top" href="#">↑ 返回顶部</a></div></div>
+  title: "Demons Within"
+  description: "《心魔在焉》（Demons Within）Public 15.0 的人物志、本源之轮选择、分支与结局、CG、辞书和立绘解锁条件。"
   search:
     location: navbar
     type: overlay

@@ -25,14 +25,14 @@ website:
   site-url: "https://demons-within.carambi.com/en/"
   open-graph:
     locale: en_US
-    site-name: "Demons Within Player Guide"
+    site-name: "Demons Within"
   twitter-card:
     card-style: summary
   page-footer:
     center: |
-      <div class="dw-publication-footer"><p>Unofficial fan-made guide for Demons Within Public 15.0; later releases may differ.</p><div class="dw-publication-footer-links"><span>Maintained by <a class="dw-carambi-link" href="https://carambi.com/">Carambi</a></span><button class="dw-feedback-slot" type="button" disabled title="Private feedback requires JavaScript and the feedback form to load">Private feedback</button><button id="cursor-style" type="button" role="switch" aria-checked="true" hidden>Themed cursor<span aria-hidden="true"></span></button><a class="dw-back-to-top" href="#">↑ Back to top</a></div></div>
-  title: "Demons Within Player Guide"
-  description: "An unofficial Public 15.0 player guide for Demons Within, covering story choices, endings, CGs, and Memory Codex unlocks."
+      <div class="dw-publication-footer"><p>Unofficial site</p><div class="dw-publication-footer-links"><span>Maintained by <a class="dw-carambi-link" href="https://carambi.com/">Carambi</a></span><button class="dw-feedback-slot" type="button" disabled title="Private feedback requires JavaScript and the feedback form to load">Private feedback</button><button id="cursor-style" type="button" role="switch" aria-checked="true" hidden>Themed cursor<span aria-hidden="true"></span></button><a class="dw-back-to-top" href="#">↑ Back to top</a></div></div>
+  title: "Demons Within"
+  description: "Character profiles, Essence Wheel choices, endings, CGs, Memory Codex entries and Sprite Viewer unlocks for Demons Within Public 15.0."
   search:
     location: navbar
     type: overlay
@@ -83,7 +83,7 @@ website:
           - href: collectibles/memorium.md
             text: Memory Codex & Sprite Viewer
       - href: guide/profiles.html
-        text: "Character Profiles"
+        text: "Cast"
       - href: updates.md
         text: "Updates"
 format:

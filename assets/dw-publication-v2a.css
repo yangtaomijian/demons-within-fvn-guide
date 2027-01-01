@@ -206,7 +206,6 @@ footer.footer .dw-publication-footer > p { margin: 0; }
   body.dw-layout-ready #dw-page-toc-panel { border-left: 0; border-right-color: var(--dw-border); }
 }
 @media (max-width: 767.98px) {
-  .dw-masthead-edition { display: none; }
   .dw-masthead-name { font-size: 1.12rem; }
   html[lang^='zh'] .dw-masthead-name { font-size: 1.05rem; }
   .dw-tools-ready .quarto-navbar-tools { gap: 0; }
@@ -270,7 +269,7 @@ footer.footer .dw-publication-footer > p { margin: 0; }
     font-size: clamp(1.08rem, 3.3vw, 1.22rem);
     line-height: 1.15;
   }
-  #quarto-header .dw-masthead-edition { display: none; }
+  #quarto-header .dw-masthead-edition { font-size: .625rem; letter-spacing: .025em; }
   #quarto-header .quarto-navbar-tools { gap: 4px !important; margin: 0 !important; }
   #quarto-header .quarto-navbar-tools :is(.quarto-color-scheme-toggle, .dw-theme-auto, .dw-search-launcher) {
     box-sizing: border-box;

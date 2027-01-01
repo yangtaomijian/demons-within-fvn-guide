@@ -34,8 +34,8 @@ PAGES = {
 GOOGLE_VERIFICATION_FILE = "googlef0776754787f4a8e.html"
 CLOUDFLARE_ANALYTICS_SRC = "https://static.cloudflareinsights.com/beacon.min.js"
 CLOUDFLARE_ANALYTICS_TOKEN = "b77469ef6c8b4b17af4a9f17ffdd8a65"
-ZH_SITE_NAME = "Demons Within 玩家攻略"
-EN_SITE_NAME = "Demons Within Player Guide"
+ZH_SITE_NAME = "Demons Within"
+EN_SITE_NAME = "Demons Within"
 SOCIAL_IMAGES = {
     "zh-CN": "assets/social/demons-within-zh-d28493379097.png",
     "en": "assets/social/demons-within-en-6fc420d4203f.png",
@@ -45,12 +45,12 @@ SOCIAL_IMAGE_ALIASES = {
     "assets/social/demons-within-public-14.6-zh.png": "assets/social/demons-within-zh.png",
     "en/assets/social/demons-within-public-14.6-en.png": "en/assets/social/demons-within-en.png",
 }
-ZH_HOME_TITLE = "心魔在焉（Demons Within）Public 15.0 中文攻略"
-EN_HOME_TITLE = "Demons Within Public 15.0 Player Guide"
-ZH_HOME_DESCRIPTION = "《心魔在焉（Demons Within）》Public 15.0 FVN 中文攻略，涵盖本源之轮选择、分支与结局、CG、辞书和 Sprite Viewer 解锁条件。"
-EN_HOME_DESCRIPTION = "Unofficial Demons Within Public 15.0 guide to Essence Wheel choices, branches, endings, CG scenes, Memory Codex entries and Sprite Viewer unlocks."
-ZH_SITE_DESCRIPTION = "《心魔在焉（Demons Within）》Public 15.0 非官方中文玩家攻略，涵盖主线选择、结局、CG 与辞书收集。"
-EN_SITE_DESCRIPTION = "An unofficial Public 15.0 player guide for Demons Within, covering story choices, endings, CGs, and Memory Codex unlocks."
+ZH_HOME_TITLE = "心魔在焉（Demons Within）Public 15.0 攻略与资料"
+EN_HOME_TITLE = "Demons Within Public 15.0 · Guide & Reference"
+ZH_HOME_DESCRIPTION = "《心魔在焉》（Demons Within）Public 15.0 的人物志、本源之轮选择、分支与结局、CG、辞书和立绘解锁条件。"
+EN_HOME_DESCRIPTION = "Character profiles, Essence Wheel choices, endings, CGs, Memory Codex entries and Sprite Viewer unlocks for Demons Within Public 15.0."
+ZH_SITE_DESCRIPTION = "《心魔在焉》（Demons Within）Public 15.0 的人物志、本源之轮选择、分支与结局、CG、辞书和立绘解锁条件。"
+EN_SITE_DESCRIPTION = "Character profiles, Essence Wheel choices, endings, CGs, Memory Codex entries and Sprite Viewer unlocks for Demons Within Public 15.0."
 ISSUES_URL = "https://github.com/yangtaomijian/demons-within-fvn-guide/issues"
 FORBIDDEN_URL_PARTS = ("localhost", "file://", "/dw-guide", "/demons-within-fvn-guide/", "\\Users\\", "/Users/")
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}

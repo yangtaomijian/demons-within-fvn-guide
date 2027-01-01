@@ -5,94 +5,94 @@
   },
   "pages": {
     "collectibles/cg.html": {
-      "title": "CG 场景索引 – Demons Within 玩家攻略",
+      "title": "CG 场景索引 – Demons Within",
       "description": "心魔在焉 Public 15.0 主线 CG 与特殊插画的观看条件。",
       "share_title": "CG 场景索引 – Demons Within Public 15.0"
     },
     "collectibles/memorium.html": {
-      "title": "辞书与 Sprite Viewer 查漏 – Demons Within 玩家攻略",
+      "title": "辞书与 Sprite Viewer 查漏 – Demons Within",
       "description": "心魔在焉 Public 15.0 的辞书条目与 Sprite Viewer 状态查漏条件。",
       "share_title": "辞书与 Sprite Viewer 查漏 – Demons Within Public 15.0"
     },
     "discussions.html": {
-      "title": "全站讨论 – Demons Within 玩家攻略",
+      "title": "全站讨论 – Demons Within",
       "description": "这里汇集了中英文攻略页的公开留言，完整对话和回复都在原页。",
       "share_title": "全站讨论 – Demons Within Public 15.0",
       "share_description": "浏览玩家讨论，回到对应攻略页阅读和回复。留言可能涉及后续剧情。"
     },
     "en/collectibles/cg.html": {
-      "title": "CG Scene Index – Demons Within Player Guide",
+      "title": "CG Scene Index – Demons Within",
       "description": "Viewing requirements for CGs and special illustrations in Demons Within Public 15.0.",
       "share_title": "CG Scene Index – Demons Within Public 15.0"
     },
     "en/collectibles/memorium.html": {
-      "title": "Memory Codex & Sprite Viewer Checklist – Demons Within Player Guide",
+      "title": "Memory Codex & Sprite Viewer Checklist – Demons Within",
       "description": "Memory Codex entries and Sprite Viewer unlocks in Demons Within Public 15.0.",
       "share_title": "Memory Codex & Sprite Viewer Checklist – Demons Within Public 15.0"
     },
     "en/discussions.html": {
-      "title": "All guide discussions – Demons Within Player Guide",
+      "title": "All guide discussions – Demons Within",
       "description": "Public comments from both language editions link back to the original guide page for the full thread and replies.",
       "share_title": "All guide discussions – Demons Within Public 15.0",
       "share_description": "Browse player discussions and reply on the original guide page. Comments may contain spoilers."
     },
     "en/guide/choices.html": {
-      "title": "Key Choices & Save Strategy – Demons Within Player Guide",
+      "title": "Key Choices & Save Strategy – Demons Within",
       "description": "Key decisions and advice on where to save in the Public 15.0 main story of Demons Within.",
       "share_title": "Key Choices & Save Strategy – Demons Within Public 15.0",
       "share_description": "Find key decisions in the main story and see where to save before trying another branch."
     },
     "en/guide/faq.html": {
-      "title": "FAQ – Demons Within Player Guide",
+      "title": "FAQ – Demons Within",
       "description": "Essence Wheel, save and Memory Codex questions for Demons Within Public 15.0.",
       "share_title": "FAQ – Demons Within Public 15.0"
     },
     "en/guide/profiles.html": {
-      "title": "Character Profiles – Demons Within Player Guide",
+      "title": "Character Profiles – Demons Within",
       "description": "Biographies, personalities and relationships of nine characters from Demons Within Public 15.0, with story branches and sources from the game.",
       "share_title": "Character Profiles – Demons Within Public 15.0"
     },
     "en/index.html": {
-      "title": "Demons Within Public 15.0 Player Guide",
-      "description": "Unofficial Demons Within Public 15.0 guide to Essence Wheel choices, branches, endings, CG scenes, Memory Codex entries and Sprite Viewer unlocks."
+      "title": "Demons Within Public 15.0 · Guide & Reference",
+      "description": "Character profiles, Essence Wheel choices, endings, CGs, Memory Codex entries and Sprite Viewer unlocks for Demons Within Public 15.0."
     },
     "en/reference/interventions.html": {
-      "title": "Full Essence Wheel Choice Index – Demons Within Player Guide",
+      "title": "Full Essence Wheel Choice Index – Demons Within",
       "description": "When each Essence Wheel appears, what you can choose and what changes in Demons Within Public 15.0.",
       "share_title": "Full Essence Wheel Choice Index – Demons Within Public 15.0"
     },
     "en/updates.html": {
-      "title": "Updates – Demons Within Player Guide",
+      "title": "Updates – Demons Within",
       "description": "Major changes to the unofficial Demons Within guide and official notes for the corresponding Public game versions.",
       "share_title": "Updates – Demons Within Public 15.0"
     },
     "guide/choices.html": {
-      "title": "关键选择与存档 – Demons Within 玩家攻略",
+      "title": "关键选择与存档 – Demons Within",
       "description": "心魔在焉 Public 15.0 主线中关键场景的操作与存档说明。",
       "share_title": "关键选择与存档 – Demons Within Public 15.0",
       "share_description": "按主线进度查找关键选择，确认在哪里存档，方便回头尝试不同分支。"
     },
     "guide/faq.html": {
-      "title": "常见问题 – Demons Within 玩家攻略",
+      "title": "常见问题 – Demons Within",
       "description": "心魔在焉 Public 15.0 的本源之轮、存档与辞书常见问题。",
       "share_title": "常见问题 – Demons Within Public 15.0"
     },
     "guide/profiles.html": {
-      "title": "人物志 – Demons Within 玩家攻略",
+      "title": "人物志 – Demons Within",
       "description": "《心魔在焉》Public 15.0 九位人物的生平、性格与人际关系，附各故事分支和原作出处。",
       "share_title": "人物志 – Demons Within Public 15.0"
     },
     "index.html": {
-      "title": "心魔在焉（Demons Within）Public 15.0 中文攻略",
-      "description": "《心魔在焉（Demons Within）》Public 15.0 FVN 中文攻略，涵盖本源之轮选择、分支与结局、CG、辞书和 Sprite Viewer 解锁条件。"
+      "title": "心魔在焉（Demons Within）Public 15.0 攻略与资料",
+      "description": "《心魔在焉》（Demons Within）Public 15.0 的人物志、本源之轮选择、分支与结局、CG、辞书和立绘解锁条件。"
     },
     "reference/interventions.html": {
-      "title": "全选项与干预差分 – Demons Within 玩家攻略",
+      "title": "全选项与干预差分 – Demons Within",
       "description": "心魔在焉 Public 15.0 主线中本源之轮窗口的到达条件、可用操作与主要差分。",
       "share_title": "全选项与干预差分 – Demons Within Public 15.0"
     },
     "updates.html": {
-      "title": "更新记录 – Demons Within 玩家攻略",
+      "title": "更新记录 – Demons Within",
       "description": "心魔在焉非官方攻略的主要更新，以及对应游戏 Public 版本的官方说明。",
       "share_title": "更新记录 – Demons Within Public 15.0"
     }

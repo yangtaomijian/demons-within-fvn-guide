@@ -1,7 +1,7 @@
 ---
-title: "Demons Within Public 15.0 Player Guide"
-title-prefix: "Demons Within Public 15.0 Player Guide"
-description: "Unofficial Demons Within Public 15.0 guide to Essence Wheel choices, branches, endings, CG scenes, Memory Codex entries and Sprite Viewer unlocks."
+title: "Demons Within Public 15.0 · Guide & Reference"
+title-prefix: "Demons Within Public 15.0 · Guide & Reference"
+description: "Character profiles, Essence Wheel choices, endings, CGs, Memory Codex entries and Sprite Viewer unlocks for Demons Within Public 15.0."
 image: assets/social/demons-within-en-6fc420d4203f.png
 twitter-card:
   card-style: summary_large_image
@@ -13,7 +13,7 @@ include-after-body:
   - text: '<script src="assets/dw-home-scene.js"></script>'
 ---
 
-*Demons Within* is a furry visual novel (FVN) by Sleth. This unofficial **Public 15.0** guide covers Essence Wheel choices, branch outcomes and endings, CG scenes, Memory Codex entries, and Sprite Viewer unlocks.
+*Demons Within* is a furry visual novel (FVN) by Sleth. The **Public 15.0** edition covers character profiles, Essence Wheel choices, branch outcomes and endings, CG scenes, Memory Codex entries, and Sprite Viewer unlocks.
 
 This guide follows Public releases, so updates may appear a little later than the game itself. It excludes the *Shelter* crossover and early access versions for Patreon and other supporters.
 

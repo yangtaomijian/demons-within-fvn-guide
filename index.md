@@ -1,8 +1,8 @@
 ---
-title: "心魔在焉（Demons Within）Public 15.0 中文攻略"
-pagetitle: "心魔在焉（Demons Within）Public 15.0 中文攻略"
-title-prefix: "心魔在焉（Demons Within）Public 15.0 中文攻略"
-description: "《心魔在焉（Demons Within）》Public 15.0 FVN 中文攻略，涵盖本源之轮选择、分支与结局、CG、辞书和 Sprite Viewer 解锁条件。"
+title: "心魔在焉（Demons Within）Public 15.0 攻略与资料"
+pagetitle: "心魔在焉（Demons Within）Public 15.0 攻略与资料"
+title-prefix: "心魔在焉（Demons Within）Public 15.0 攻略与资料"
+description: "《心魔在焉》（Demons Within）Public 15.0 的人物志、本源之轮选择、分支与结局、CG、辞书和立绘解锁条件。"
 image: assets/social/demons-within-zh-d28493379097.png
 twitter-card:
   card-style: summary_large_image
@@ -14,7 +14,7 @@ include-after-body:
   - text: '<script src="assets/dw-home-scene.js"></script>'
 ---
 
-《心魔在焉（Demons Within）》是 Sleth 创作的 FVN（Furry Visual Novel，兽人视觉小说）。这份非官方中文攻略涵盖 **Public 15.0** 主线的本源之轮选择、分支与结局，以及 CG、辞书和 Sprite Viewer 的解锁条件。
+《心魔在焉（Demons Within）》是 Sleth 创作的 FVN（Furry Visual Novel，兽人视觉小说）。本站收录 **Public 15.0** 的人物志、本源之轮选择、分支与结局，以及 CG、辞书和立绘的解锁条件。
 
 本站只跟进公开发布（Public）的版本，更新可能稍晚于官方。攻略暂不涵盖与 *庇护所* 的联动内容，也不收录 Patreon 等平台的支持者抢先体验版内容。
 
