@@ -91,7 +91,10 @@ function quick(){
  const label=pair?t('人物对读','Compare'):P[cur].name
  if($('#picker').textContent!==label)$('#picker').innerHTML=label+icon('down')
 }
-function updateLanguage(){
+const pageTitle=document.title
+function syncLocation(){
+ document.title=!location.hash?pageTitle:
+  (pair?t('人物对读','Side by Side'):P[cur].name)+t(' · 心魔在焉人物志',' · Demons Within Character Profiles')
  const lang=$('#language')
  lang.hash=!pair&&selected&&location.hash==='#'+cur?profileHash():location.hash
  lang.search=!pair&&reverse?'?with='+other+'&both=1':''
@@ -113,9 +116,8 @@ function replaceContent(container,html,focus,preserve){
 }
 function render(focus,preserve=true){
  root.style.setProperty('--tint',pair?'var(--gold)':tint(cur))
- document.title=(pair?t('人物对读','Side by Side'):P[cur].name)+t(' · 心魔在焉人物志',' · Demons Within Character Profiles')
  syncPrivacy()
- updateLanguage()
+ syncLocation()
  $('#privacy').setAttribute('aria-checked',all)
  $('.tabs').innerHTML=a(profileHash(),icon('book')+t('人物资料','Profiles'),!pair)+a('compare-'+topic,icon('pair')+t('人物对读','Side by Side'),pair)
  replaceContent(main,pair?compare():profile(),focus,preserve)
@@ -163,7 +165,7 @@ function route(){
  }
  const next=pair?'compare':cur
  if(last!==next||pair||previous!==profileHash())render(null,false)
- else updateLanguage()
+ else syncLocation()
  if(pair&&last===next)revealTopic()
  else if(!pair&&['notes','links','history'].includes(section))document.getElementById(cur+'-'+section).scrollIntoView()
  else scrollTo(0,0)
@@ -186,7 +188,7 @@ main.onclick=e=>{
   history.replaceState(history.state,'','#'+profileHash())
   $('.tabs a').hash=profileHash()
   for(const link of document.querySelectorAll('.shortcuts a'))link.hash=profileHash()+'-'+link.hash.split('-').pop()
-  updateLanguage()
+  syncLocation()
   replaceContent($('#links'),contact(),b.id?'#reverse':'[data-to="'+other+'"]',b.id==='reverse')
   progress();quick()
  }
@@ -330,5 +332,13 @@ window.addEventListener('pageshow',e=>{
 })
 restorePrivacy()
 placeTabs();appearance();route()
+// The reader now handles fragments. Native targets would reopen the index on navigation.
+const castIndex=$('#cast-index')
+for(const entry of castIndex.querySelectorAll('section[id]'))entry.removeAttribute('id')
+castIndex.open=false
+castIndex.addEventListener('click',e=>{
+ const link=e.target.closest('a')
+ if(link && link.hash===location.hash){e.preventDefault();scrollTo(0,0)}
+})
 
 })()

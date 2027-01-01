@@ -2,6 +2,7 @@
   "profiles": {
     "resnick": {
       "name": "Resnick",
+      "summary": "Resnick grew up on a farm and now serves as a spearman in Unit 57-H of the Dawnbreak Order.",
       "species": "Gray wolf",
       "role": "Spearman",
       "unit": "Unit 57-H",
@@ -141,6 +142,7 @@
     },
     "edwin": {
       "name": "Edwin",
+      "summary": "Edwin, a swordsman in Unit 57-H, met Resnick in training and now shares a room with him.",
       "species": "Tiger",
       "role": "Swordsman",
       "unit": "Unit 57-H",
@@ -259,6 +261,7 @@
     },
     "ludwig": {
       "name": "Ludwig",
+      "summary": "Ludwig, the medic in Unit 57-H, is gentle until a patient refuses to take their medicine.",
       "species": "Brown bear",
       "role": "Medic",
       "unit": "Unit 57-H",
@@ -382,6 +385,7 @@
     },
     "sam": {
       "name": "Sam",
+      "summary": "Sam is a short, lean coyote in Unit 57-H whose opponents often underestimate him at first.",
       "species": "Coyote",
       "role": "Soldier",
       "unit": "Unit 57-H",
@@ -529,6 +533,7 @@
     },
     "garret": {
       "name": "Garret",
+      "summary": "Before taking command of Unit 57-H, Garret was an instructor at the Order’s headquarters in the Capital.",
       "species": "White wolf",
       "role": "Captain",
       "unit": "Unit 57-H",
@@ -665,6 +670,7 @@
     },
     "russel": {
       "name": "Russel",
+      "summary": "Russel is Resnick’s older brother, and the two often played with wooden swords as pups.",
       "species": "Gray wolf",
       "role": "Soldier",
       "unit": "Dawnbreak Order",
@@ -778,6 +784,7 @@
     },
     "boris": {
       "name": "Boris",
+      "summary": "Boris serves as acting medic for Unit 57-J and carries a shield in battle.",
       "species": "Boar",
       "role": "Acting medic",
       "unit": "Unit 57-J",
@@ -903,6 +910,7 @@
     },
     "jayden": {
       "name": "Jayden",
+      "summary": "Jayden serves in Unit 57-J and patrols the streets of his hometown, Heirdall, with a spear across his back.",
       "species": "Maned hyena",
       "role": "Soldier",
       "unit": "Unit 57-J",
@@ -1018,6 +1026,7 @@
     },
     "gunther": {
       "name": "Gunther",
+      "summary": "Gunther, a towering black bull with white horns, leads a mercenary company called the Majestic Horns.",
       "species": "Bull",
       "role": "Leader",
       "unit": "The Majestic Horns",

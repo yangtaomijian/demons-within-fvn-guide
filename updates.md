@@ -15,6 +15,7 @@ include-after-body:
 
 - [人物志](guide/profiles.html)收录了 Resnick 等九位角色的资料。「人物对读」按话题整理了几个人对同一件事的看法，涉及后续剧情和分支的内容默认收起。
 - 选中一段人物关系后可以复制网址分享，手机上点选「人物对读」的话题也能直接看到对应的内容或剧透提示。
+- [人物志](guide/profiles.html)页尾新增「人物索引」，点选姓名即可从简介转到对应的人物资料。
 
 ## 搜索与补收 {#collection-updates .update-group}
 

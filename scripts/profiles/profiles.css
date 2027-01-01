@@ -325,3 +325,15 @@ html:lang(en) .shortcuts a{font-size:13px}
 @media(max-width:410px){
  .tools #settings,.tools #cast-search,.tools #language,.guide-home{min-width:40px}
 }
+
+/* Keep only working controls until the interactive reader renders. */
+body:has(main > h1) .top{display:flex;justify-content:space-between}
+body:has(main > h1) :is(header button,.tabs,#reset){display:none}
+#cast-index>summary{min-height:48px;display:flex;align-items:center;gap:10px;color:var(--tint);font-weight:600}
+#cast-index>summary::before{content:'+'}
+#cast-index[open]>summary::before{content:'−'}
+.cast-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;margin:24px 0}
+.cast-list section{padding:18px;background:var(--panel);border-radius:12px}
+.cast-list h2{color:var(--tint);font-size:22px;margin-bottom:6px}
+.cast-list section:target{outline:2px solid var(--tint)}
+#compare-0{margin-bottom:24px;color:var(--sub)}

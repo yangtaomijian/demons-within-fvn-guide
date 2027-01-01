@@ -70,7 +70,18 @@ def index(folder, en, profiles):
     url = BASE + ('en/' if en else '') + PAGE
     if url not in xml:
         sitemap.write_text(xml.replace('</urlset>', f'  <url><loc>{url}</loc></url>\n</urlset>'))
-    return ''.join(f'<span id="{k}" hidden></span>' for k in links if k)
+
+
+def directory(template, profiles):
+    links, entries = [], []
+    for key, person in profiles.items():
+        anchor = escape(key)
+        name = escape(person['name'])
+        summary = escape(person['summary'])
+        links.append(f'<a href="#{anchor}">{name}</a>')
+        entries.append(f'<section id="{anchor}"><h2>{name}</h2><p>{summary}</p></section>')
+    return (template.replace('PROFILE_LINKS', ''.join(links))
+                    .replace('PROFILE_SUMMARIES', '\n'.join(entries)))
 
 
 def build():
@@ -109,8 +120,8 @@ def build():
         assert schema is None or schema == layout
         schema = layout
         content = asset(lang + '.js', 'window.dwCast=' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';')
-        anchors = index(SITE / prefix, en, data['profiles'])
-        body = (HERE / (lang + '.html')).read_text().replace('ANCHORS', anchors)
+        index(SITE / prefix, en, data['profiles'])
+        body = directory((HERE / (lang + '.html')).read_text(), data['profiles'])
         title = escape(previews[rel]['title'])
         desc = escape(previews[rel]['description'])
         name = title.split(' – ')[-1]

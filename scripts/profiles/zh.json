@@ -2,6 +2,7 @@
   "profiles": {
     "resnick": {
       "name": "Resnick",
+      "summary": "Resnick 在村里的农场长大，如今是破晓骑士团 57-H 小队的长枪手。",
       "species": "灰狼",
       "role": "长枪手",
       "unit": "57-H 小队",
@@ -141,6 +142,7 @@
     },
     "edwin": {
       "name": "Edwin",
+      "summary": "剑士 Edwin 和 Resnick 在受训时成了好友，如今两人在 57-H 小队同住一间宿舍。",
       "species": "虎",
       "role": "剑士",
       "unit": "57-H 小队",
@@ -259,6 +261,7 @@
     },
     "ludwig": {
       "name": "Ludwig",
+      "summary": "Ludwig 是 57-H 小队的队医，平时待人温和，碰上不肯吃药的病人却很严厉。",
       "species": "棕熊",
       "role": "队医",
       "unit": "57-H 小队",
@@ -382,6 +385,7 @@
     },
     "sam": {
       "name": "Sam",
+      "summary": "Sam 是 57-H 小队的郊狼士兵，身材矮小精瘦，初次交手的人常会小看他。",
       "species": "郊狼",
       "role": "士兵",
       "unit": "57-H 小队",
@@ -529,6 +533,7 @@
     },
     "garret": {
       "name": "Garret",
+      "summary": "Garret 在当上 57-H 小队的队长之前，曾在首都的骑士团本部担任教官。",
       "species": "白狼",
       "role": "队长",
       "unit": "57-H 小队",
@@ -665,6 +670,7 @@
     },
     "russel": {
       "name": "Russel",
+      "summary": "Russel 是 Resnick 的哥哥，小时候兄弟俩常拿木剑玩打仗。",
       "species": "灰狼",
       "role": "军人",
       "unit": "破晓骑士团",
@@ -778,6 +784,7 @@
     },
     "boris": {
       "name": "Boris",
+      "summary": "Boris 是 57-J 小队的代理队医，作战时负责持盾。",
       "species": "野猪",
       "role": "代理队医",
       "unit": "57-J 小队",
@@ -903,6 +910,7 @@
     },
     "jayden": {
       "name": "Jayden",
+      "summary": "Jayden 随 57-J 小队驻守家乡 Heirdall，巡街时背着一杆长矛。",
       "species": "鬃毛鬣狗",
       "role": "士兵",
       "unit": "57-J 小队",
@@ -1018,6 +1026,7 @@
     },
     "gunther": {
       "name": "Gunther",
+      "summary": "Gunther 是「雄角」佣兵团的首领，一头长着白角的高大黑公牛。",
       "species": "公牛",
       "role": "首领",
       "unit": "雄角佣兵团",
