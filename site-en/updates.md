@@ -14,6 +14,7 @@ Game release dates and guide updates are listed separately.
 ### <time datetime="2027-01-01">1 January 2027</time> {#character-profiles}
 
 - [Character Profiles](guide/profiles.html) covers Resnick and eight other characters. **Side by Side** compares their perspectives on the same events. Later events and branch outcomes stay hidden by default.
+- You can share a link to a specific relationship. On phones, choosing a topic in **Side by Side** brings the comparison or its spoiler warning into view.
 
 ## Search and collectibles {#collection-updates .update-group}
 

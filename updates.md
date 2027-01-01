@@ -14,6 +14,7 @@ include-after-body:
 ### <time datetime="2027-01-01">2027 年 1 月 1 日</time> {#character-profiles}
 
 - [人物志](guide/profiles.html)收录了 Resnick 等九位角色的资料。「人物对读」按话题整理了几个人对同一件事的看法，涉及后续剧情和分支的内容默认收起。
+- 选中一段人物关系后可以复制网址分享，手机上点选「人物对读」的话题也能直接看到对应的内容或剧透提示。
 
 ## 搜索与补收 {#collection-updates .update-group}
 

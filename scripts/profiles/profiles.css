@@ -151,7 +151,7 @@ dialog [aria-pressed=true],#entries a.on{background:var(--gold);color:var(--ink)
 @media (max-width: 439px) {
   .switch-label span { display: none; }
 }
-@media (max-width: 430px) {
+@media (max-width: 450px) {
   :lang(en) #privacy { flex-direction: column; gap: 1px; line-height: 1.15; }
 }
 @media (max-width: 350px) {
@@ -303,15 +303,25 @@ html:lang(en) .shortcuts a{font-size:13px}
 @media(max-width:354px){.back-home svg{display:none}.guide-nav #picker{font-size:12px}#privacy{font-size:11px}.tools #cast-search{width:32px}.tabs a{font-size:14px}.acts button{font-size:11px}}
 
 .brand span{margin-left:1px;padding-left:11px}
-@media(max-width:445px){
+@media(max-width:540px){
  .guide-home .brand{display:flex;gap:6px;font-size:15px}
  .down .guide-home .brand{display:none}
  .guide-home .brand::before{display:block}
  .back-home svg{display:none}
  .guide-home .brand span{display:none}
 }
-@media(max-width:374px){.guide-home .brand{display:none}}
+@media(max-width:389px){.guide-home .brand{display:none}}
 @media(max-width:350px){.guide-nav #picker{padding:0;gap:1px}.guide-nav #picker svg{width:12px}}
 @media(min-width:741px) and (max-width:1000px){
  .layout{grid-template-columns:minmax(215px,30%) minmax(0,1fr)}
+}
+
+@media(max-width:740px){
+ .topics + *{scroll-margin-top:76px}
+ .tools #settings,.tools #cast-search,.tools #language,.guide-home{min-width:44px;min-height:44px}
+ .source[open] summary,.person,.big,#options label{min-height:44px}
+ .big{display:flex;align-items:center}
+}
+@media(max-width:410px){
+ .tools #settings,.tools #cast-search,.tools #language,.guide-home{min-width:40px}
 }

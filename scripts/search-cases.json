@@ -1,5 +1,13 @@
 {
   "cases": [
+    {"lang": "zh", "query": "人物志", "topHref": "guide/profiles.html"},
+    {"lang": "zh", "query": "人物资料", "topHref": "guide/profiles.html"},
+    {"lang": "zh", "query": "人物对读", "topHref": "guide/profiles.html#compare-0"},
+    {"lang": "en", "query": "Character Profiles", "topHref": "guide/profiles.html"},
+    {"lang": "en", "query": "Profiles", "topHref": "guide/profiles.html"},
+    {"lang": "en", "query": "Side by Side", "topHref": "guide/profiles.html#compare-0"},
+    {"lang": "en", "query": "Compare", "topHref": "guide/profiles.html#compare-0"},
+    {"lang": "en", "query": "Character Comparisons", "topHref": "guide/profiles.html#compare-0"},
     {"lang": "zh", "query": "圆盘", "mustIncludePage": "reference/interventions.html"},
     {"lang": "zh", "query": "黑狼", "mustIncludeHref": "guide/choices.html#black-wolf"},
     {"lang": "zh", "query": "红眼狼", "mustIncludeHref": "collectibles/memorium.html#mem-red-eyes-wolf"},

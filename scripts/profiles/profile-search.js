@@ -30,11 +30,11 @@
       const url = new URL(href, new URL('../',location.href));
       if (url.origin !== location.origin) continue;
       const local = url.pathname === location.pathname;
-      const key = local ? url.hash : url.pathname;
+      const key = local ? url.hash || '#resnick' : url.pathname;
       if (pages.has(key)) continue;
       pages.add(key);
       const a = document.createElement('a');
-      a.href = local ? url.hash || '#resnick' : url.href;
+      a.href = local ? key : url.href;
       a.textContent = local && section ? section : title;
       if (local && section) {
         const label = document.createElement('small');

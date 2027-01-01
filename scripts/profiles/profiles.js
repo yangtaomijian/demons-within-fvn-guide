@@ -54,7 +54,7 @@ const heading=s=>'<h2 class="sect">'+s+'</h2>'
 function profile(){
  const k=cur,d=P[k],reading={edwin:3,russel:0,ludwig:2,resnick:0,boris:8,jayden:8,garret:12,sam:13,gunther:14}[k],notesLabel=k==='gunther'?t('行事与身手','Skills'):t('日常与爱好','Interests'),items=[[t('种族','Species'),d.species],[['russel','gunther'].includes(k)?t('所属','Affiliation'):t('编制','Unit'),d.unit],[k==='russel'?t('身份','Role'):t('职务','Position'),d.role],d.detail||[k==='ludwig'?t('成长地','Grew up in'):t('家庭','Family'),d.family]]
  const notes=d.notes.map(([h,p,s,v,b],i)=>'<div class="unit"><div class="row"><h3>'+h+'</h3>'+ref(s)+'</div><p>'+p+'</p>'+(v?gate(k+'note'+i,t('相关经历','Background'),b,[v]):'')+'</div>').join('')
- return '<nav class="team" aria-label="'+t('人物','Characters')+'" >'+ids.map(x=>a(x,face(x)+P[x].name,k===x)).join('')+'</nav><div class="layout"><aside><div class="card"><div class="portrait">'+art+face(k)+'</div><dl>'+items.map(([t,v])=>'<div><dt>'+t+'</dt><dd>'+v+'</dd></div>').join('')+'</dl></div><nav class="shortcuts">'+[t('人物关系','Relationships'),notesLabel,t('个人经历','Background')].map((s,i)=>'<a href="#'+k+'-'+['links','notes','history'][i]+'">'+s+'</a>').join('')+'</nav></aside><article><div class="row">'+eyebrow+ref(d.src)+'</div><h1>'+d.name+'</h1>'+d.intro.map(p=>'<p>'+p+'</p>').join('')+'<section id="'+k+'-links">'+heading(t('人物关系','Relationships'))+'<div id="links">'+contact()+'</div></section><section id="'+k+'-notes">'+heading(notesLabel)+notes+'</section><section id="'+k+'-history">'+heading(t('个人经历','Background'))+d.extra.map(([h,b,...ps],i)=>gate(k+'extra'+i,h,b,ps)).join('')+'</section><a class="link" href="#compare-'+reading+'">'+icon('pair')+t(' 人物对读 · ',' Compare · ')+topics[reading][0]+icon('right')+'</a></article></div>'
+ return '<nav class="team" aria-label="'+t('人物','Characters')+'" >'+ids.map(x=>a(x,face(x)+P[x].name,k===x)).join('')+'</nav><div class="layout"><aside><div class="card"><div class="portrait">'+art+face(k)+'</div><dl>'+items.map(([t,v])=>'<div><dt>'+t+'</dt><dd>'+v+'</dd></div>').join('')+'</dl></div><nav class="shortcuts">'+[t('人物关系','Relationships'),notesLabel,t('个人经历','Background')].map((s,i)=>'<a href="#'+profileHash()+'-'+['links','notes','history'][i]+'">'+s+'</a>').join('')+'</nav></aside><article><div class="row">'+eyebrow+ref(d.src)+'</div><h1>'+d.name+'</h1>'+d.intro.map(p=>'<p>'+p+'</p>').join('')+'<section id="'+k+'-links">'+heading(t('人物关系','Relationships'))+'<div id="links">'+contact()+'</div></section><section id="'+k+'-notes">'+heading(notesLabel)+notes+'</section><section id="'+k+'-history">'+heading(t('个人经历','Background'))+d.extra.map(([h,b,...ps],i)=>gate(k+'extra'+i,h,b,ps)).join('')+'</section><a class="link" href="#compare-'+reading+'">'+icon('pair')+t(' 人物对读 · ',' Compare · ')+topics[reading][0]+icon('right')+'</a></article></div>'
 }
 const perspective=en?{
  7:{edwin:'Day off with Edwin · Camping',ludwig:'Day off with Ludwig · Birthday party',russel:'Both branches · Campfire'},
@@ -93,36 +93,80 @@ function quick(){
 }
 function updateLanguage(){
  const lang=$('#language')
- lang.hash=location.hash
- lang.search=pair?'':'?with='+other+(reverse?'&both=1':'')
+ lang.hash=!pair&&selected&&location.hash==='#'+cur?profileHash():location.hash
+ lang.search=!pair&&reverse?'?with='+other+'&both=1':''
 }
+// The fragment records the selected pair, never the spoiler switches.
+const profileHash=()=>cur+(selected?'-'+other:'')
+let selected=false
 const keepUnit=s=>s.replace(/57-([HJ])/g,'57&#8209;$1')
-function render(focus){
+function replaceContent(container,html,focus,preserve){
+ const references=preserve?[...container.querySelectorAll('.source')].map(el=>el.open):[]
+ const top=focus && $(focus)?.getBoundingClientRect().top
+ container.innerHTML=keepUnit(html)
+ if(references.length)container.querySelectorAll('.source').forEach((el,i)=>{if(references[i])el.open=true})
+ if(focus){
+  const target=$(focus)
+  target?.focus({preventScroll:true})
+  if(target && top!=null)scrollBy(0,target.getBoundingClientRect().top-top)
+ }
+}
+function render(focus,preserve=true){
  root.style.setProperty('--tint',pair?'var(--gold)':tint(cur))
  document.title=(pair?t('人物对读','Side by Side'):P[cur].name)+t(' · 心魔在焉人物志',' · Demons Within Character Profiles')
  syncPrivacy()
  updateLanguage()
  $('#privacy').setAttribute('aria-checked',all)
- $('.tabs').innerHTML=a(cur,icon('book')+t('人物资料','Profiles'),!pair)+a('compare-'+topic,icon('pair')+t('人物对读','Side by Side'),pair)
- main.innerHTML=keepUnit(pair?compare():profile())
- if(focus)$(focus)?.focus({preventScroll:true})
+ $('.tabs').innerHTML=a(profileHash(),icon('book')+t('人物资料','Profiles'),!pair)+a('compare-'+topic,icon('pair')+t('人物对读','Side by Side'),pair)
+ replaceContent(main,pair?compare():profile(),focus,preserve)
  progress();quick()
 }
 let last=''
-function route(){
- const [id,section]=location.hash.slice(1).split('-')
- pair=id==='compare'
- if(pair)topic=Number.isInteger(+section)&&topics[+section]?+section:0
- else if(cur!==id){cur=ids.includes(id)?id:'resnick';other=relations(cur)[0];reverse=false}
- if(!last&&!pair){
-  const q=new URLSearchParams(location.search)
-  if(relations(cur).includes(q.get('with'))){other=q.get('with');reverse=q.get('both')==='1'}
-  if(q.has('with'))history.replaceState(null,'',location.pathname+location.hash)
+function revealTopic(){
+ const target=$('.topics').nextElementSibling
+ if(!narrow.matches){
+  $('[data-topic][aria-pressed=true]').focus({preventScroll:true})
+  return
  }
- let next=pair?'compare':cur
- if(last!==next||pair){render();if(pair&&last===next)document.querySelector('[data-topic][aria-pressed=true]').focus({preventScroll:true})}
- if(!pair&&['notes','links','history'].includes(section))document.getElementById(cur+'-'+section).scrollIntoView()
- else if(last!==next||!pair)scrollTo(0,0)
+ if(!target.matches('button'))target.tabIndex=-1
+ target.focus({preventScroll:true})
+ target.scrollIntoView({block:'start'})
+}
+function route(){
+ const [id,part,sub]=location.hash.slice(1).split('-')
+ pair=id==='compare'
+ let section=part
+ const previous=profileHash()
+ if(pair)topic=Number.isInteger(+part)&&topics[+part]?+part:0
+ else{
+  const who=ids.includes(id)?id:'resnick'
+  const peers=relations(who)
+  const q=new URLSearchParams(location.search)
+  const peer=peers.includes(part)?part:null
+  if(who!==cur){cur=who;other=peers[0];selected=false;reverse=false}
+  if(peer){
+   section=sub||'links'
+   if(other!==peer)reverse=false
+   other=peer;selected=true
+  }
+  if(!last&&q.has('with')){
+   if(!peer&&peers.includes(q.get('with'))){
+    other=q.get('with');selected=true
+    if(!section)section='links'
+   }
+   reverse=q.get('both')==='1'&&other===q.get('with')
+   q.delete('with');q.delete('both')
+   const query=q.toString()
+   const suffix=['notes','history'].includes(section)||(!selected&&section==='links')?'-'+section:''
+   history.replaceState(history.state,'',location.pathname+(query?'?'+query:'')+'#'+profileHash()+suffix)
+  }
+ }
+ const next=pair?'compare':cur
+ if(last!==next||pair||previous!==profileHash())render(null,false)
+ else updateLanguage()
+ if(pair&&last===next)revealTopic()
+ else if(!pair&&['notes','links','history'].includes(section))document.getElementById(cur+'-'+section).scrollIntoView()
+ else scrollTo(0,0)
  last=next
 }
 main.onclick=e=>{
@@ -133,13 +177,17 @@ main.onclick=e=>{
   opened.has(key)?opened.delete(key):opened.add(key)
   render('[data-lock="'+key+'"]')
  }else if(b.dataset.topic!=null){
-  location.hash='compare-'+b.dataset.topic
+  if(+b.dataset.topic===topic)revealTopic()
+  else location.hash='compare-'+b.dataset.topic
  }else if(b.dataset.to||b.id==='reverse'){
   if(b.id==='reverse')reverse=!reverse
   else {other=b.dataset.to;reverse=false}
+  selected=true
+  history.replaceState(history.state,'','#'+profileHash())
+  $('.tabs a').hash=profileHash()
+  for(const link of document.querySelectorAll('.shortcuts a'))link.hash=profileHash()+'-'+link.hash.split('-').pop()
   updateLanguage()
-  $('#links').innerHTML=keepUnit(contact())
-  $(b.id?'#reverse':'[data-to="'+other+'"]').focus({preventScroll:true})
+  replaceContent($('#links'),contact(),b.id?'#reverse':'[data-to="'+other+'"]',b.id==='reverse')
   progress();quick()
  }
 }

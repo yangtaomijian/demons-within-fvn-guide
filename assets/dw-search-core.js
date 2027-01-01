@@ -153,6 +153,15 @@
   }
 
   function search(query, preparedRecords, lang) {
+    // Exact navigation queries should not match every record with the same page title.
+    const term = normalize(query);
+    const profiles = 'guide/profiles.html';
+    const destination = /^(人物志|人物资料|character profiles|profiles|cast)$/.test(term) ? profiles :
+      /^(人物对读|side by side|compare|compare characters|character comparisons)$/.test(term) ? profiles + '#compare-0' : '';
+    if (destination) {
+      const match = preparedRecords.find(item => item.record.href === destination);
+      if (match) return [match.record];
+    }
     const parsed = parseQuery(query, lang);
     const units = [...parsed.concepts.map(id => ({ value: id, concept: true })),
       ...parsed.tokens.map(value => ({ value, concept: false }))];
