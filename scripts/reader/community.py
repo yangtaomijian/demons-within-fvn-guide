@@ -19,6 +19,11 @@ SECTIONS = {'sec-garret-early-bath': ['Garret', 'Garret'],
 
 
 def bundles():
+    # Reuse the standalone fixture template and publish its exact script once.
+    fragment = (HERE.parents[1] / 'assets' / f'{SITE}-discussion-ui.html').read_text()
+    article, = re.findall(r'<script>(.*?)</script>', fragment, re.S)
+    payload = article.encode()
+    yield 'discussion-article.' + hashlib.sha256(payload).hexdigest()[:12] + '.js', payload
     sprite, = DATA.glob('characters.*.svg')
     yield sprite.name, sprite.read_bytes()
     russel, = DATA.glob('russel.*.svg')
@@ -65,6 +70,10 @@ def apply(root):
     for name, data in bundles():
         (assets / name).write_bytes(data)
         url = '/assets/reader/' + name
+        if name.startswith('discussion-article.'):
+            inline = '<script>' + data.decode() + '</script>'
+            loader = (f'<script data-article="{url}">' +
+                      (DATA / 'article-loader.js').read_text() + '</script>')
         if name.startswith('badges.'):
             badges = '<script>' + (DATA / 'badges.js').read_text().replace('__BADGE_CSS__', name) + '</script>'
         if name.startswith('visits-thread.'):
@@ -89,6 +98,9 @@ def apply(root):
         text = file.read_text()
         if '/assets/reader/' not in text:
             continue
+        if text.count(inline) != 1:
+            raise ValueError('Missing or changed discussion UI on ' + rel)
+        text = text.replace(inline, loader)
         text = transform(SITE, rel, text)
         labels = config(rel, index, text)
         n = text.count("__CONFIG18__")

@@ -2067,7 +2067,7 @@
   window.addEventListener('popstate', locationChanged);
   more.addEventListener('click', loadMore);
   refresh.addEventListener('click', () => started ? manualRefresh() : start());
-  if (requestedDiscussion() || typeof IntersectionObserver !== 'function') start();
+  if (document.currentScript?.dataset?.requested || requestedDiscussion() || typeof IntersectionObserver !== 'function') start();
   else {
     observer = new IntersectionObserver(entries => {
       if (entries.some(entry => entry.isIntersecting)) start();
