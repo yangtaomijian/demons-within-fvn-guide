@@ -1,25 +1,33 @@
-(() => {if(!document.body.classList.contains('dw-home'))return;const en=document.documentElement.lang.startsWith('en');const main=document.querySelector('main.content'), grid=document.querySelector('.dw-entry-grid');if(!main||!grid)return;grid.insertAdjacentHTML('beforeend',"<svg class=\"memory-lines\" viewBox=\"0 0 1050 480\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><defs><radialGradient id=\"memoryAura\"><stop stop-color=\"#c16bdf\" stop-opacity=\".31\"/><stop offset=\".42\" stop-color=\"#ad4bd0\" stop-opacity=\".13\"/><stop offset=\"1\" stop-color=\"#b65aca\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"desktopEyeBloom\"><stop stop-color=\"#e3a1fa\" stop-opacity=\".32\"/><stop offset=\"1\" stop-color=\"#c267e5\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"525\" cy=\"240\" rx=\"240\" ry=\"205\" fill=\"url(#memoryAura)\"/><g fill=\"none\" stroke=\"currentColor\"><path d=\"M525 240C440 85 320 140 225 104M525 240C610 85 730 140 825 104M525 240C440 395 320 340 225 376M525 240C610 395 730 340 825 376\" stroke-width=\"1\" opacity=\".45\"/><path d=\"M525 70Q720 240 525 410Q330 240 525 70Z\" opacity=\".28\"/><path d=\"M525 99Q682 240 525 381Q368 240 525 99Z\" opacity=\".15\"/><ellipse cx=\"525\" cy=\"240\" rx=\"111\" ry=\"43\" fill=\"url(#desktopEyeBloom)\" stroke=\"none\"/><path class=\"home-eye\" d=\"M445 242Q525 210 605 242Q525 270 445 242Z\"/><g id=\"homeGaze\" class=\"gaze\" stroke=\"none\"><ellipse class=\"home-iris\" cx=\"525\" cy=\"240\" rx=\"11\" ry=\"13\"/><ellipse class=\"home-pupil\" cx=\"525\" cy=\"240\" rx=\"3\" ry=\"10\"/><ellipse class=\"home-glint\" cx=\"522\" cy=\"236\" rx=\"2\" ry=\"3\"/></g><path d=\"M525 129v-14M625 185l12-7M625 297l12 7M525 351v14M425 297l-12 7M425 185l-12-7\" opacity=\".45\"/></g><g fill=\"currentColor\"><circle cx=\"225\" cy=\"104\" r=\"3\"/><circle cx=\"825\" cy=\"104\" r=\"3\"/><circle cx=\"225\" cy=\"376\" r=\"3\"/><circle cx=\"825\" cy=\"376\" r=\"3\"/></g></svg><svg class=\"memory-mobile\" viewBox=\"0 0 390 460\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><defs><radialGradient id=\"mobileAura\"><stop stop-color=\"#d77bff\" stop-opacity=\".65\"/><stop offset=\".35\" stop-color=\"#ad41e1\" stop-opacity=\".33\"/><stop offset=\".7\" stop-color=\"#963cce\" stop-opacity=\".13\"/><stop offset=\"1\" stop-color=\"#8639b3\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"mobileEyeBloom\"><stop stop-color=\"#f1baff\" stop-opacity=\".6\"/><stop offset=\"1\" stop-color=\"#c458f0\" stop-opacity=\"0\"/></radialGradient></defs><g fill=\"none\" stroke=\"currentColor\"><path d=\"M195 230C145 160 150 110 95 84M195 230C245 160 240 110 295 84M195 230C145 300 150 350 95 376M195 230C245 300 240 350 295 376\" opacity=\".3\"/><path d=\"M195 170Q285 230 195 290Q105 230 195 170Z\" opacity=\".3\"/><ellipse cx=\"195\" cy=\"230\" rx=\"110\" ry=\"68\" fill=\"url(#mobileAura)\" stroke=\"none\"/><ellipse cx=\"195\" cy=\"230\" rx=\"69\" ry=\"24\" fill=\"url(#mobileEyeBloom)\" stroke=\"none\"/><path class=\"home-eye\" d=\"M140 230Q195 204 250 230Q195 250 140 230Z\"/><g stroke=\"none\"><ellipse class=\"home-iris\" cx=\"195\" cy=\"229\" rx=\"8\" ry=\"10\"/><ellipse class=\"home-pupil\" cx=\"195\" cy=\"229\" rx=\"2.5\" ry=\"8\"/><ellipse class=\"home-glint\" cx=\"192.5\" cy=\"226\" rx=\"1.6\" ry=\"2.4\"/></g></g></svg>"+'<div class="memory-center" aria-hidden="true">MEMORIUM</div>');const firstPara=Array.from(main.children).find(e=>e.tagName==='P');if(firstPara)main.insertBefore(grid,firstPara);let opening="<section class=\"entrance\" id=\"entrance\" aria-label=\"\u8fdb\u5165\u8bb0\u5fc6\"><svg class=\"depth\" viewBox=\"0 0 1200 680\" preserveAspectRatio=\"xMidYMid meet\" aria-hidden=\"true\"><defs><radialGradient id=\"haze\"><stop stop-color=\"#a86aa7\" stop-opacity=\".12\"/><stop offset=\"1\" stop-color=\"#a86aa7\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"slit\"><stop stop-color=\"#b16cc3\" stop-opacity=\"0\"/><stop offset=\".5\" stop-color=\"#e2b4e4\"/><stop offset=\"1\" stop-color=\"#b16cc3\" stop-opacity=\"0\"/></linearGradient></defs><ellipse cx=\"600\" cy=\"245\" rx=\"330\" ry=\"200\" fill=\"url(#haze)\"/><g class=\"core\" fill=\"none\"><path d=\"M350 245 Q600 75 850 245 Q600 355 350 245Z\" stroke=\"#a47cb6\" opacity=\".18\"/><path d=\"M310 245 Q600 30 890 245\" stroke=\"#8a5da2\" opacity=\".12\"/><path d=\"M440 180l-38-55 80 10M718 139l78-20-43 63M806 286l65 50-81 4M488 339l-65 42 12-71\" stroke=\"#9b73b0\" opacity=\".25\"/><path d=\"M415 245 Q600 225 785 245\" class=\"portal\" stroke=\"url(#slit)\" stroke-width=\"2\"/><path id=\"eyeOpen\" class=\"eye-open\" d=\"M415 245 Q600 225 785 245 Q600 225 415 245Z\"/><path class=\"horn-echo\" d=\"M447 167 C400 144 414 97 444 72 C415 115 435 127 466 122 M753 167 C800 144 786 97 756 72 C785 115 765 127 734 122\" fill=\"none\"/><g id=\"iris\" class=\"iris\"><ellipse cx=\"600\" cy=\"245\" rx=\"22\" ry=\"37\" fill=\"#dc65ee\"/><ellipse cx=\"600\" cy=\"245\" rx=\"6\" ry=\"29\" fill=\"#160e22\"/><ellipse cx=\"592\" cy=\"232\" rx=\"4\" ry=\"7\" fill=\"#edd1ed\" opacity=\".7\"/></g><circle cx=\"600\" cy=\"244\" r=\"3\" fill=\"#efcaf1\" stroke=\"none\"/><path d=\"M600 130v-16M700 188l12-7M700 300l12 7M600 357v16M500 300l-12 7M500 188l-12-7\" stroke=\"#a67caf\" opacity=\".35\"/></g><g fill=\"#c09bcd\" opacity=\".3\"><circle cx=\"310\" cy=\"165\" r=\"1\"/><circle cx=\"400\" cy=\"315\" r=\"1.3\"/><circle cx=\"870\" cy=\"190\" r=\"1\"/><circle cx=\"750\" cy=\"380\" r=\"1\"/><circle cx=\"640\" cy=\"80\" r=\".8\"/><circle cx=\"535\" cy=\"340\" r=\".8\"/></g></svg><div class=\"introtext\"><div class=\"eyebrow\">DEMONS WITHIN \u00b7 \u5fc3\u9b54\u5728\u7109</div><h1>攻略与资料</h1><p>关键选择、人物志、CG 与辞书</p><button class=\"enter\" id=\"enter\">\u8fdb\u5165\u653b\u7565 <span aria-hidden=\"true\">\u2197</span></button></div><div class=\"entrancefoot\"><span>Public 15.0</span><button class=\"quiet\" id=\"still\">\u65e0\u52a8\u6001\u8fdb\u5165</button></div></section>";if(en){for(const [a,b]of Object.entries({'进入记忆':'Guide introduction','攻略与资料':'Guide &amp; Reference','关键选择、人物志、CG 与辞书':'Choices, characters, CGs and Codex entries','进入攻略':'Enter the guide','无动态进入':'Enter without animation'}))opening=opening.replaceAll(a,b)}main.insertAdjacentHTML('beforebegin',opening);const entrance=document.querySelector('#entrance');entrance.classList.add('memory-opening');const skip=document.querySelector('#still');
-const enterButton = entrance.querySelector('#enter');
-enterButton.firstChild.textContent = en ? 'Play intro ' : '播放开场 ';
-skip.textContent = en ? 'Skip to guide' : '直接查看攻略';
-const actions = document.createElement('div');
-actions.className = 'dw-opening-actions';
-enterButton.before(actions);
-actions.append(enterButton, skip);
-// Same-origin, tab-session marker shared by Chinese and English. No persistent preference.
-const introKey='dw.home.intro.seen.v1';let alreadySeen=false,storageOK=true;
-try{alreadySeen=sessionStorage.getItem(introKey)==='1';sessionStorage.setItem(introKey,'1')}catch(_){storageOK=false}
-const reduceMotion=matchMedia('(prefers-reduced-motion:reduce)');
-document.body.classList.add('memory-waiting');let timer,frame;
-let diveLayer=null,diveSkip=null,diveAnimations=[],diveToken=0;
-function clearDive(){diveToken++;for(const a of diveAnimations)a.cancel();diveAnimations=[];diveLayer?.remove();diveSkip?.remove();diveLayer=diveSkip=null;main.style.transform='';main.style.transformOrigin=''}
-function finish(moveFocus=true){clearTimeout(timer);cancelAnimationFrame(frame);clearDive();entrance.classList.add('hidden');document.body.classList.remove('memory-waiting');if(moveFocus){main.setAttribute('tabindex','-1');main.focus({preventScroll:true})}}
+(() => {if(!document.body.classList.contains('dw-home'))return;const en=document.documentElement.lang.startsWith('en');const main=document.querySelector('main.content'), grid=document.querySelector('.dw-entry-grid');if(!main||!grid)return;grid.insertAdjacentHTML('beforeend',"<svg class=\"memory-lines\" viewBox=\"0 0 1050 480\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><defs><radialGradient id=\"memoryAura\"><stop stop-color=\"#c16bdf\" stop-opacity=\".31\"/><stop offset=\".42\" stop-color=\"#ad4bd0\" stop-opacity=\".13\"/><stop offset=\"1\" stop-color=\"#b65aca\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"desktopEyeBloom\"><stop stop-color=\"#e3a1fa\" stop-opacity=\".32\"/><stop offset=\"1\" stop-color=\"#c267e5\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"525\" cy=\"240\" rx=\"240\" ry=\"205\" fill=\"url(#memoryAura)\"/><g fill=\"none\" stroke=\"currentColor\"><path d=\"M525 240C440 85 320 140 225 104M525 240C610 85 730 140 825 104M525 240C440 395 320 340 225 376M525 240C610 395 730 340 825 376\" stroke-width=\"1\" opacity=\".45\"/><path d=\"M525 70Q720 240 525 410Q330 240 525 70Z\" opacity=\".28\"/><path d=\"M525 99Q682 240 525 381Q368 240 525 99Z\" opacity=\".15\"/><ellipse cx=\"525\" cy=\"240\" rx=\"111\" ry=\"43\" fill=\"url(#desktopEyeBloom)\" stroke=\"none\"/><path class=\"home-eye\" d=\"M445 242Q525 210 605 242Q525 270 445 242Z\"/><g id=\"homeGaze\" class=\"gaze\" stroke=\"none\"><ellipse class=\"home-iris\" cx=\"525\" cy=\"240\" rx=\"11\" ry=\"13\"/><ellipse class=\"home-pupil\" cx=\"525\" cy=\"240\" rx=\"3\" ry=\"10\"/><ellipse class=\"home-glint\" cx=\"522\" cy=\"236\" rx=\"2\" ry=\"3\"/></g><path d=\"M525 129v-14M625 185l12-7M625 297l12 7M525 351v14M425 297l-12 7M425 185l-12-7\" opacity=\".45\"/></g><g fill=\"currentColor\"><circle cx=\"225\" cy=\"104\" r=\"3\"/><circle cx=\"825\" cy=\"104\" r=\"3\"/><circle cx=\"225\" cy=\"376\" r=\"3\"/><circle cx=\"825\" cy=\"376\" r=\"3\"/></g></svg><svg class=\"memory-mobile\" viewBox=\"0 0 390 460\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><defs><radialGradient id=\"mobileAura\"><stop stop-color=\"#d77bff\" stop-opacity=\".65\"/><stop offset=\".35\" stop-color=\"#ad41e1\" stop-opacity=\".33\"/><stop offset=\".7\" stop-color=\"#963cce\" stop-opacity=\".13\"/><stop offset=\"1\" stop-color=\"#8639b3\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"mobileEyeBloom\"><stop stop-color=\"#f1baff\" stop-opacity=\".6\"/><stop offset=\"1\" stop-color=\"#c458f0\" stop-opacity=\"0\"/></radialGradient></defs><g fill=\"none\" stroke=\"currentColor\"><path d=\"M195 230C145 160 150 110 95 84M195 230C245 160 240 110 295 84M195 230C145 300 150 350 95 376M195 230C245 300 240 350 295 376\" opacity=\".3\"/><path d=\"M195 170Q285 230 195 290Q105 230 195 170Z\" opacity=\".3\"/><ellipse cx=\"195\" cy=\"230\" rx=\"110\" ry=\"68\" fill=\"url(#mobileAura)\" stroke=\"none\"/><ellipse cx=\"195\" cy=\"230\" rx=\"69\" ry=\"24\" fill=\"url(#mobileEyeBloom)\" stroke=\"none\"/><path class=\"home-eye\" d=\"M140 230Q195 204 250 230Q195 250 140 230Z\"/><g stroke=\"none\"><ellipse class=\"home-iris\" cx=\"195\" cy=\"229\" rx=\"8\" ry=\"10\"/><ellipse class=\"home-pupil\" cx=\"195\" cy=\"229\" rx=\"2.5\" ry=\"8\"/><ellipse class=\"home-glint\" cx=\"192.5\" cy=\"226\" rx=\"1.6\" ry=\"2.4\"/></g></g></svg>"+'<div class="memory-center" aria-hidden="true">MEMORIUM</div>');const firstPara=Array.from(main.children).find(e=>e.tagName==='P');if(firstPara)main.insertBefore(grid,firstPara);
+// Create the opening only when requested. Keep the guide in normal flow.
+const opening = "<section class=\"entrance memory-opening\" id=\"entrance\"><svg class=\"depth\" viewBox=\"0 0 1200 680\" preserveAspectRatio=\"xMidYMid meet\" aria-hidden=\"true\"><defs><radialGradient id=\"haze\"><stop stop-color=\"#a86aa7\" stop-opacity=\".12\"/><stop offset=\"1\" stop-color=\"#a86aa7\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"slit\"><stop stop-color=\"#b16cc3\" stop-opacity=\"0\"/><stop offset=\".5\" stop-color=\"#e2b4e4\"/><stop offset=\"1\" stop-color=\"#b16cc3\" stop-opacity=\"0\"/></linearGradient></defs><ellipse cx=\"600\" cy=\"245\" rx=\"330\" ry=\"200\" fill=\"url(#haze)\"/><g class=\"core\" fill=\"none\"><path d=\"M350 245 Q600 75 850 245 Q600 355 350 245Z\" stroke=\"#a47cb6\" opacity=\".18\"/><path d=\"M310 245 Q600 30 890 245\" stroke=\"#8a5da2\" opacity=\".12\"/><path d=\"M440 180l-38-55 80 10M718 139l78-20-43 63M806 286l65 50-81 4M488 339l-65 42 12-71\" stroke=\"#9b73b0\" opacity=\".25\"/><path d=\"M415 245 Q600 225 785 245\" class=\"portal\" stroke=\"url(#slit)\" stroke-width=\"2\"/><path id=\"eyeOpen\" class=\"eye-open\" d=\"M415 245 Q600 225 785 245 Q600 225 415 245Z\"/><path class=\"horn-echo\" d=\"M447 167 C400 144 414 97 444 72 C415 115 435 127 466 122 M753 167 C800 144 786 97 756 72 C785 115 765 127 734 122\" fill=\"none\"/><g id=\"iris\" class=\"iris\"><ellipse cx=\"600\" cy=\"245\" rx=\"22\" ry=\"37\" fill=\"#dc65ee\"/><ellipse cx=\"600\" cy=\"245\" rx=\"6\" ry=\"29\" fill=\"#160e22\"/><ellipse cx=\"592\" cy=\"232\" rx=\"4\" ry=\"7\" fill=\"#edd1ed\" opacity=\".7\"/></g><circle cx=\"600\" cy=\"244\" r=\"3\" fill=\"#efcaf1\" stroke=\"none\"/><path d=\"M600 130v-16M700 188l12-7M700 300l12 7M600 357v16M500 300l-12 7M500 188l-12-7\" stroke=\"#a67caf\" opacity=\".35\"/></g><g fill=\"#c09bcd\" opacity=\".3\"><circle cx=\"310\" cy=\"165\" r=\"1\"/><circle cx=\"400\" cy=\"315\" r=\"1.3\"/><circle cx=\"870\" cy=\"190\" r=\"1\"/><circle cx=\"750\" cy=\"380\" r=\"1\"/><circle cx=\"640\" cy=\"80\" r=\".8\"/><circle cx=\"535\" cy=\"340\" r=\".8\"/></g></svg><div class=\"introtext\"><div class=\"eyebrow\">DEMONS WITHIN \u00b7 \u5fc3\u9b54\u5728\u7109</div><div class=\"intro-title\">攻略与资料</div><p>关键选择、人物志、CG 与辞书</p></div><div class=\"entrancefoot\"><span>Public 15.0</span></div></section>";
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const play = document.createElement('button');
+play.type = 'button';
+play.className = 'memory-replay';
+play.textContent = en ? 'Play intro' : '播放开场';
+play.setAttribute('aria-haspopup', 'dialog');
+main.prepend(play);
+play.hidden = reduceMotion.matches || !window.HTMLDialogElement?.prototype.showModal;
+let dialog, entrance, frame, timer, diveToken = 0;
+
+function finish() {
+  if (!dialog) return;
+  diveToken++;
+  clearTimeout(timer);
+  cancelAnimationFrame(frame);
+  document.body.classList.remove('memory-waiting');
+  dialog.close();
+  dialog.remove();
+  dialog = entrance = null;
+  if (!play.hidden) play.focus({preventScroll: true});
+}
+
 async function pupilDive(){
- const token=++diveToken;const NS='http://www.w3.org/2000/svg';
- const layer=document.createElement('div');layer.className='memory-camera';diveLayer=layer;
+ const token=++diveToken;
+ const layer=document.createElement('div');layer.className='memory-camera';
  layer.style.background=getComputedStyle(document.body).backgroundColor;
- diveSkip=document.createElement('button');diveSkip.className='memory-dive-skip';diveSkip.textContent=en?'Skip intro':'跳过开场';diveSkip.onclick=finish;
- document.body.append(layer,diveSkip);
+ dialog.append(layer);
  function scene(svg,pupil,focus=.5){
   const matrix=svg.getScreenCTM(),r=pupil.getBoundingClientRect();
   const view=[-matrix.e/matrix.a,-matrix.f/matrix.d,innerWidth/matrix.a,innerHeight/matrix.d];
@@ -31,22 +39,68 @@ async function pupilDive(){
   layer.replaceChildren(clone);return{clone,view,center};
  }
  function move(s,from,to,duration,startAt=0,endAt=1){return new Promise(resolve=>{let start;function tick(now){if(token!==diveToken){resolve(false);return}if(start===undefined)start=now;const t=Math.min(endAt,startAt+(now-start)/duration),e=t*t*(3-2*t);const z=Math.exp(Math.log(from[2])*(1-e)+Math.log(to[2])*e),h=Math.exp(Math.log(from[3])*(1-e)+Math.log(to[3])*e);const nx=((s.center[0]-from[0])/from[2])*(1-e)+((s.center[0]-to[0])/to[2])*e,ny=((s.center[1]-from[1])/from[3])*(1-e)+((s.center[1]-to[1])/to[3])*e;s.clone.setAttribute('viewBox',`${s.center[0]-nx*z} ${s.center[1]-ny*h} ${z} ${h}`);if(t<endAt)frame=requestAnimationFrame(tick);else resolve(true)}frame=requestAnimationFrame(tick)})}
- const first=scene(document.querySelector('.entrance .depth'),document.querySelector('#iris ellipse:nth-child(2)'),.72);
+ const first=scene(entrance.querySelector('.depth'),entrance.querySelector('#iris ellipse:nth-child(2)'),.72);
  const tight=(c)=>[c[0]-.1,c[1]-.1*innerHeight/innerWidth,.2,.2*innerHeight/innerWidth];
  if(!await move(first,first.view,tight(first.center),1350,0,.7)||token!==diveToken)return;
- entrance.classList.add('hidden');document.body.classList.remove('memory-waiting');
- const svg=document.querySelector(innerWidth<=700?'.memory-mobile':'.memory-lines'),pupil=svg.querySelector('.home-pupil');let r=pupil.getBoundingClientRect();window.scrollBy(0,r.top+r.height/2-innerHeight*.52);
+ entrance.hidden = true;
+ const svg = grid.querySelector(innerWidth <= 700 ? '.memory-mobile' : '.memory-lines');
+ const pupil = svg.querySelector('.home-pupil');
+ const rect = pupil.getBoundingClientRect();
+ if (rect.bottom > innerHeight || rect.top < 0) {
+   window.scrollBy({top: rect.top + rect.height / 2 - innerHeight * .52, behavior: 'instant'});
+ }
  const last=scene(svg,pupil);layer.style.background=getComputedStyle(document.body).backgroundColor;
  if(!await move(last,tight(last.center),last.view,1550,.3,1)||token!==diveToken)return;
- const fade=layer.animate([{opacity:1},{opacity:0}],{duration:200,fill:'forwards'});diveAnimations.push(fade);try{await fade.finished;if(token===diveToken)finish()}catch(_){}
+ const fade=layer.animate([{opacity:1},{opacity:0}],{duration:200,fill:'forwards'});
+ await fade.finished;
+ if (token === diveToken) finish();
 }
-function enter(animate){if(!animate||matchMedia('(prefers-reduced-motion:reduce)').matches){finish();return}entrance.classList.add('entering');document.querySelector('#enter').disabled=true;const eye=document.querySelector('#eyeOpen'),iris=document.querySelector('#iris');const start=performance.now();function open(now){const t=Math.min(1,(now-start)/900),e=t*t*(3-2*t);eye.style.opacity=String(Math.min(1,t*5));eye.setAttribute('d',`M415 245 C490 ${225-28*e} 675 ${225-28*e} 785 ${245-10*e} Q600 ${225+100*e} 415 245Z`);iris.style.opacity=String(Math.max(0,(e-.2)/.8));iris.style.transform=`translate(0,${245*(1-e)}px) scale(1,${Math.max(.01,e)})`;if(t<1)frame=requestAnimationFrame(open);else pupilDive()}frame=requestAnimationFrame(open)}
-skip.onclick=finish;document.querySelector('#enter').onclick=()=>enter(true);document.querySelector('#still').onclick=finish;document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!entrance.classList.contains('hidden'))finish()});if(alreadySeen||!storageOK||location.hash||reduceMotion.matches)finish(false);
-const replay=document.createElement('button');replay.type='button';replay.className='memory-replay';replay.textContent=en?'Replay intro':'重看开场';
-replay.addEventListener('click',()=>{clearTimeout(timer);cancelAnimationFrame(frame);clearDive();resetGaze();entrance.classList.remove('hidden','entering','through');document.querySelector('#eyeOpen').style.opacity='0';document.querySelector('#iris').style.opacity='0';document.querySelector('#enter').disabled=false;document.body.classList.add('memory-waiting');window.scrollTo(0,0);document.querySelector('#enter').focus({preventScroll:true})});
-const quick=document.querySelector('.dw-home-fast-path');if(quick)quick.append(replay);else main.prepend(replay);
-window.addEventListener('pageshow',e=>{if(e.persisted)finish(false)});
-reduceMotion.addEventListener('change',e=>{if(e.matches)finish(false)});
+
+function openEye() {
+ entrance.classList.add('entering');
+ const eye = entrance.querySelector('#eyeOpen'), iris = entrance.querySelector('#iris');
+ const active = dialog;
+ const start = performance.now();
+ function open(now) {
+   const t=Math.min(1,(now-start)/900),e=t*t*(3-2*t);
+   eye.style.opacity=String(Math.min(1,t*5));
+   eye.setAttribute('d',`M415 245 C490 ${225-28*e} 675 ${225-28*e} 785 ${245-10*e} Q600 ${225+100*e} 415 245Z`);
+   iris.style.opacity=String(Math.max(0,(e-.2)/.8));
+   iris.style.transform=`translate(0,${245*(1-e)}px) scale(1,${Math.max(.01,e)})`;
+   if (t < 1) frame = requestAnimationFrame(open);
+   else pupilDive().catch(() => {
+     if (dialog === active) finish();
+   });
+ }
+ frame = requestAnimationFrame(open);
+}
+
+play.addEventListener('click', () => {
+  if (dialog || reduceMotion.matches) return;
+  resetGaze();
+  dialog = document.createElement('dialog');
+  dialog.className = 'memory-intro';
+  dialog.setAttribute('aria-label', en ? 'Demons Within intro' : '心魔在焉开场');
+  dialog.innerHTML = en ? opening.replace('攻略与资料', 'Guide &amp; Reference')
+    .replace('关键选择、人物志、CG 与辞书', 'Choices, characters, CGs and Codex entries') : opening;
+  entrance = dialog.querySelector('#entrance');
+  const skip = document.createElement('button');
+  skip.type = 'button';
+  skip.className = 'memory-dive-skip';
+  skip.textContent = en ? 'Skip intro' : '跳过开场';
+  skip.addEventListener('click', finish);
+  dialog.addEventListener('cancel', event => { event.preventDefault(); finish(); });
+  dialog.append(skip);
+  document.body.append(dialog);
+  dialog.showModal();
+  document.body.classList.add('memory-waiting');
+  timer = setTimeout(openEye, 650);
+});
+window.addEventListener('pagehide', finish);
+reduceMotion.addEventListener('change', () => {
+  play.hidden = reduceMotion.matches || !window.HTMLDialogElement?.prototype.showModal;
+  if (play.hidden) finish();
+});
 
 // Event -> transform -> sleep; no permanent animation loop.
 const gaze=document.querySelector('#homeGaze'),room=grid;
