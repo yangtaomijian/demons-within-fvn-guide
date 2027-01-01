@@ -11,6 +11,10 @@ Game release dates and guide updates are listed separately.
 
 ## Characters {#people-updates .update-group .major-update}
 
+### <time datetime="2027-01-02">2 January 2027</time> {#profile-sharing}
+
+- In [Character Profiles](guide/profiles.html), you can share an entire entry or link directly to a section. A link to **Relationships** opens with the same character selected.
+
 ### <time datetime="2027-01-01">1 January 2027</time> {#character-profiles}
 
 - [Character Profiles](guide/profiles.html) covers the lives and relationships of Resnick and eight other characters. Accounts previously grouped by topic now appear in the individual profiles. The full text is searchable, including later events and branch outcomes that were previously hidden.

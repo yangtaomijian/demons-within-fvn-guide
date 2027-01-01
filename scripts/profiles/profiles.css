@@ -258,3 +258,23 @@ dialog .option{color:var(--link);justify-content:space-between}
 @media(max-width:800px){.brand .wordmark{display:inline}}
 @media(max-width:600px){.brand .wordmark{display:none}}
 @media(max-width:405px){.brand .home:before{content:'← ';font-size:17px}}
+
+/* Keep sharing controls out of the reading text and the sticky navigation. */
+#start h1,#start h3[id]{display:flex;align-items:center;gap:12px}
+#start h1>span{min-width:0}
+.folioShare{display:inline-grid;place-items:center;flex:none;width:40px;height:40px;color:var(--dim);border-radius:50%;margin-block:-6px}
+h1 .folioShare{border:1px solid var(--line);color:var(--accent);margin-inline-start:2px}
+h1 .folioShare .icon{width:21px;height:21px}
+h2 .folioShare,h3 .folioShare{margin-inline-start:auto}
+h3 .folioShare{opacity:0;pointer-events:none}
+h3:hover .folioShare,.folioShare:focus-visible{opacity:1;pointer-events:auto}
+.folioShare:is(:hover,:focus-visible,:active){color:var(--accent);background:var(--tint)}
+.shareNotice:not(:empty){position:fixed;bottom:calc(24px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--strong);color:var(--paper);padding:8px 18px;border-radius:24px;font:500 15px/1.5 system-ui;white-space:nowrap;pointer-events:none;z-index:6}
+@media(max-width:800px),(pointer:coarse){
+ .folioShare{width:44px;height:44px}
+ h1 .folioShare{margin-inline-start:auto}
+}
+@media(hover:none),(pointer:coarse){
+ #start h3[id]{display:block}
+ h3 .folioShare{display:none}
+}
