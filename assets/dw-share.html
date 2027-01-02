@@ -62,7 +62,9 @@
     return action(id === (root.rootCommentId || root.id) ? 'comment' : 'reply', url);
   }
   window.__dwShare = Object.freeze({anchor, comment});
-  main.querySelector('#title-block-header .quarto-title')?.append(action('page', pageUrl()));
+  const pageActions = main.querySelector('#title-block-header .scene-controls')
+    || main.querySelector('#title-block-header .quarto-title');
+  pageActions?.append(action('page', pageUrl()));
   for (const h of main.querySelectorAll('section[id] > :is(h2,h3,h4,h5,h6)[data-anchor-id]')) {
     if (h.closest('.dw-entry') || h.dataset.anchorId !== h.parentElement.id) continue;
     anchor(h, h.parentElement.id, 'section');

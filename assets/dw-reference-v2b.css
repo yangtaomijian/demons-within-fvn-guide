@@ -147,3 +147,25 @@ main.content .dw-memory-browse .dw-condition-tabs { margin: 0; }
   main.content .dw-memory-pages button:first-child { grid-column: 1; grid-row: 2; }
   main.content .dw-memory-pages button:last-child { grid-column: 2; grid-row: 2; }
 }
+
+/* The two translations have different graph proportions. Keep the inline slot
+   while Mermaid loads or the viewer borrows the SVG. Never constrain the SVG. */
+@media screen and (scripting: enabled) and (min-width: 768px) {
+  .dw-story-map-scroll pre.mermaid-js { display: none; }
+  .dw-story-map-body:not(:has(.dw-map-controls)) .dw-story-map-scroll {
+    margin-top: calc(44px + 1.15rem);
+  }
+  .dw-story-map-scroll:not(:has(svg.mermaid-js)) {
+    min-height: calc(var(--dw-graph-height, 993px) + 2.475rem);
+  }
+  html[lang^="en"] .dw-story-map-scroll { --dw-graph-height: 949px; }
+  .dw-story-map-scroll pre.mermaid:not(.mermaid-js) { position: absolute; }
+  .dw-map-error .dw-story-map-scroll:not(:has(svg.mermaid-js)) { min-height: 0; }
+}
+@media screen and (scripting: enabled) and (max-width: 767.98px) {
+  .dw-story-overview { display: block; margin: .35rem 0 1rem; }
+  .dw-story-overview:not(:has(.dw-map-mobile-expand))::after {
+    display: block; content: ""; height: 44px; margin-top: .7rem;
+  }
+  main.content .dw-story-overview + details.dw-story-map:not(.dw-map-enhanced) { display: none; }
+}

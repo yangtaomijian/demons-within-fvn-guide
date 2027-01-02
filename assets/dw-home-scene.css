@@ -191,6 +191,9 @@
   gap:8px;
   margin: 4px 0 10px;
 }
+@media (scripting: enabled) {
+  .dw-home .scene-controls { min-height: 44px; }
+}
 #title-block-header .scene-controls .dw-share-page { margin:0; }
 .dw-home .scene-controls .memory-replay {
   display:inline-flex;

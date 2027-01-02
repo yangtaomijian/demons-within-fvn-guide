@@ -120,7 +120,7 @@ html[lang^='zh'] .dw-home .dw-publication-eyebrow { letter-spacing: .08em; }
 .dw-home main.content .quarto-title-block { margin-bottom: 1.35rem !important; }
 .dw-home main.content h1.title { max-width: none; }
 .dw-home h1.title .dw-title-phrase { white-space: nowrap; }
-html[lang^='zh'] .dw-home h1.title .dw-title-phrase { font-family: 'DW Newsreader', Georgia, serif; font-optical-sizing: auto; }
+html[lang^='zh'] .dw-home h1.title .dw-title-phrase { vertical-align: top; font-family: 'DW Newsreader', Georgia, serif; font-optical-sizing: auto; }
 .dw-home .dw-entry-grid { gap: 0 !important; margin-block: 1.7rem 2.4rem; }
 .dw-home .dw-entry {
   position: relative;
@@ -413,5 +413,30 @@ body #dw-page-toc-panel #TOC .guide-toc-branch-toggle[hidden] { display: none !i
   }
   html body.dw-mobile-toc-enabled #dw-page-toc-panel {
     padding-bottom: calc(var(--drawer-bleed) + 1rem) !important;
+  }
+}
+
+/* Reserve the fixed header until Quarto measures it and sets inline padding. */
+@media (scripting: enabled) {
+  html body.nav-fixed { padding-top: 68px; }
+}
+@media (scripting: enabled) and (max-width: 991.98px) {
+  html body.nav-fixed { padding-top: 118px; }
+}
+@media (scripting: enabled) and (max-width: 767.98px) {
+  html body.nav-fixed { padding-top: 123px; }
+}
+@media (scripting: enabled) and (max-width: 359.98px) {
+  html[lang^='en'] body.nav-fixed { padding-top: 144px; }
+}
+
+/* The two icon buttons arrive separately. Keep the title at its final width. */
+@media (scripting: enabled) and (max-width: 600px) {
+  body:not(.dw-home) #title-block-header .quarto-title:has(> h1.title):not(:has(> .dw-share-page)) {
+    padding-inline-end: calc(88px + 1.5rem);
+  }
+  #title-block-header .quarto-title:has(> .dw-share-page):not(:has(> .gr-bookmark))::after {
+    content: "";
+    flex: 0 0 44px;
   }
 }

@@ -1,4 +1,4 @@
-<!-- Publication masthead, homepage title, and guide shortcuts. -->
+<!-- Publication masthead. -->
 <script>
 (() => {
   const start = () => {
@@ -17,42 +17,6 @@
       edition.setAttribute('aria-hidden', 'true');
       title.append(name, edition);
     }
-    if (!document.body.classList.contains('dw-home')) return;
-    const titleBlock = document.querySelector('main.content #title-block-header');
-    if (!titleBlock) return;
-    const heading = titleBlock.querySelector('h1.title');
-    if (heading && !heading.querySelector('.dw-title-phrase')) {
-      const eyebrow = document.createElement('p');
-      eyebrow.className = 'dw-publication-eyebrow';
-      eyebrow.textContent = english ? 'Guide & Reference' : '攻略与资料';
-      heading.before(eyebrow);
-      const phrase = document.createElement('span');
-      phrase.className = 'dw-title-phrase';
-      phrase.textContent = 'Demons Within';
-      heading.replaceChildren();
-      if (english) heading.append(phrase);
-      else heading.append(document.createTextNode('心魔在焉 ('), phrase, document.createTextNode(')'));
-    }
-    if (document.querySelector('.dw-home-fast-path')) return;
-    const nav = document.createElement('nav');
-    nav.className = 'dw-home-fast-path';
-    nav.setAttribute('aria-label', english ? 'Find an answer' : '快速查找');
-    const label = document.createElement('span');
-    label.textContent = english ? 'FIND AN ANSWER' : '快速查找';
-    nav.append(label);
-    const links = english
-      ? [['Key choices', 'guide/choices.html'], ['Full index', 'reference/interventions.html'], ['FAQ', 'guide/faq.html']]
-      : [['关键选择', 'guide/choices.html'], ['全选项', 'reference/interventions.html'], ['常见问题', 'guide/faq.html']];
-    const linkGroup = document.createElement('span');
-    linkGroup.className = 'dw-home-fast-links';
-    for (const [text, href] of links) {
-      const link = document.createElement('a');
-      link.href = href;
-      link.textContent = text;
-      linkGroup.append(link);
-    }
-    nav.append(linkGroup);
-    titleBlock.after(nav);
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();

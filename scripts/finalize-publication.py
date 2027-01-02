@@ -74,6 +74,14 @@ def fingerprint_home_assets() -> None:
         html = page.read_text(encoding="utf-8")
         if 'href="assets/dw-home-scene.css"' not in html or 'src="assets/dw-home-scene.js"' not in html:
             raise RuntimeError(f"{page}: homepage scene asset references missing")
+        # The scene owns these four cards from first paint, even without JS.
+        slot = "<!-- dw-entry-slot -->"
+        start = html.index('<div class="grid dw-entry-grid">')
+        end = html.index("</div>", start) + len("</div>")
+        grid = html[start:end]
+        if html.count(slot) != 1 or grid.count(' dw-entry"') != 4:
+            raise ValueError(f"{page}: check the homepage entry grid")
+        html = (html[:start] + html[end:]).replace(slot, grid)
         html = html.replace('href="assets/dw-home-scene.css"', f'href="{css_url}"')
         html = html.replace('src="assets/dw-home-scene.js"', f'src="{js_url}"')
         page.write_text(html, encoding="utf-8")

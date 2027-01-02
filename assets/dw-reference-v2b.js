@@ -7,13 +7,13 @@
   const words = english ? {
     fit: 'Fit', expand: 'Full Interactive Map',
     close: 'Close map', full: 'Browser fullscreen', rotate: 'Rotate your device for a wider view.',
-    overview: 'Story overview', page: 'Page', previous: 'Previous page', next: 'Next page',
+    page: 'Page', previous: 'Previous page', next: 'Next page',
     browse: 'Browse all unlock conditions',
     category: 'Category', empty: 'Empty slot', position: '3 columns × 4 rows'
   } : {
     fit: '适合窗口', expand: '完整互动图',
     close: '关闭地图', full: '浏览器全屏', rotate: '横向旋转设备可获得更宽视野。',
-    overview: '主线概览', page: '第', previous: '上一页', next: '下一页',
+    page: '第', previous: '上一页', next: '下一页',
     browse: '浏览本类全部解锁条件',
     category: '类别', empty: '空槽', position: '3 列 × 4 行'
   };
@@ -87,28 +87,9 @@
     const scroller = map.querySelector('.dw-story-map-scroll');
     if (!source || !scroller) return;
 
-    // Node labels and targets come from the only full graph; this small order map
-    // describes the linear reading sequence, not a second factual graph.
-    const labels = new Map();
-    const targets = new Map();
-    for (const match of source.matchAll(/^\s*(\w+)\s*(?:\[|\(\[)"([^"\n]+)"/gm)) {
-      labels.set(match[1], match[2].replace(/<br\s*\/?\s*>/gi, ' · '));
-    }
-    for (const match of source.matchAll(/^\s*click\s+(\w+)\s+href\s+"(#[^"]+)"/gm)) {
-      targets.set(match[1], match[2]);
-    }
-    const sequence = [
-      ['first'], ['warehouse'], ['normal', 'captured', 'endings'], ['early'],
-      ['days'], ['bear', 'tiger'], ['merge'], ['wolf', 'wolfEnd'], ['sloth'],
-      ['bath'], ['reprieve'], ['gunther'], ['garret'], ['gluttony'], ['finish']
-    ];
-    const requiredEdges = ['days --> bear', 'days --> tiger', 'bear --> merge',
-      'tiger --> merge', 'captured --> endings', 'wolf -->|No intervention| wolfEnd'];
-    const normalizedSource = source.replace(/\|[^|\n]+\|/g, '').replace(/\s+/g, ' ');
-    const valid = sequence.flat().every(id => labels.has(id)) &&
-      requiredEdges.every(edge => normalizedSource.includes(edge.replace(/\|[^|]+\|/g, ''))) &&
-      [...targets.values()].every(hash => document.getElementById(hash.slice(1)));
-    if (!valid) { console.error('Story overview no longer matches the source graph.'); return; }
+    const overview = map.previousElementSibling;
+    if (!overview?.matches('.dw-story-overview')) return;
+    const targetCount = overview.querySelectorAll('a[href]').length;
 
     // The overview and graph settle after Quarto's async render. An initial
     // native heading landing can move with that layout change at any width.
@@ -146,25 +127,6 @@
         initialTarget.scrollIntoView({block:'start', behavior:'auto'});
       }));
     };
-
-    const overview = el('section', 'dw-story-overview');
-    overview.setAttribute('aria-label', words.overview);
-    const list = el('ol', 'dw-story-overview-list');
-    sequence.forEach((group, index) => {
-      const item = el('li', 'dw-story-overview-step');
-      if (group.length > 1) item.classList.add('dw-story-overview-branches');
-      group.forEach(id => {
-        const target = targets.get(id);
-        const node = el(target ? 'a' : 'span', 'dw-story-overview-node', labels.get(id));
-        if (target) node.href = target;
-        if (id === 'endings' || id === 'wolfEnd') node.classList.add('dw-story-overview-terminal');
-        if (index === sequence.length - 1) node.classList.add('dw-story-overview-final');
-        item.append(node);
-      });
-      list.append(item);
-    });
-    overview.append(list);
-    map.before(overview);
 
     const bar = el('div', 'dw-map-controls');
     const button = (label, action) => {
@@ -503,7 +465,7 @@
         const result = await window.mermaid.mermaidAPI.render('mermaid-1', source, scratch);
         scratch.innerHTML = result.svg;
         const svg = scratch.querySelector('svg');
-        if (!svg || svg.querySelectorAll('a').length < targets.size) throw new Error('Incomplete map');
+        if (!svg || svg.querySelectorAll('a').length < targetCount) throw new Error('Incomplete map');
         host.append(svg);
         svg.classList.add('mermaid-js');
         if (typeof _quartoMermaid !== 'undefined') _quartoMermaid.postProcess(svg);
@@ -517,7 +479,9 @@
         b.textContent = english ? 'Loading map…' : '正在加载地图…';
         b.disabled = true;
       }
+      map.classList.remove('dw-map-error');
       pending = render().then(() => true).catch(() => {
+        map.classList.add('dw-map-error');
         pending = null;
         return false;
       }).then(ok => {

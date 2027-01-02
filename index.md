@@ -8,6 +8,7 @@ twitter-card:
   card-style: summary_large_image
 toc: false
 body-classes: dw-home
+template-partials: [assets/title-block.html]
 comments: false
 css: assets/dw-home-scene.css
 include-after-body:
