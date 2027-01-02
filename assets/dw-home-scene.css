@@ -285,7 +285,13 @@ body.dw-home .memory-scene-shell .dw-entry-grid .dw-entry h2 a:not(.anchorjs-lin
 }
 
 /* Only the optional intro takes over the viewport. The guide stays in place. */
+/* Only the full replay needs a stationary target for the pupil dive. */
+html:has(> body.dw-home.memory-waiting) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
 .dw-home .memory-intro {
+  touch-action: none;
   position: fixed;
   inset: 0;
   width: 100%;
